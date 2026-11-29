@@ -1070,102 +1070,34 @@ Author: crctdd
 Name: GIFMake
 
 Package: com.crctdd.ios27animation
-Version: 0.0.9
+Version: 0.1.5
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
-Installed-Size: 272
+Installed-Size: 204
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
-Filename: ./debs/com.crctdd.ios27animation_0.0.9_iphoneos-arm64e.deb
-Size: 39480
-MD5sum: 9aeb79c629144ceb7bf3f3b5557c65b3
-SHA1: 5ecc88043f45f0559d66267362f1074eec08255c
-SHA256: a623f2058e8a988e61c29189653162c157e702954f53e7c6ebbfdda0647fe60b
+Filename: ./debs/com.crctdd.ios27animation_0.1.5_iphoneos-arm64e.deb
+Size: 21496
+MD5sum: f21fc9f537af3150a3fcd1ba2cdc145f
+SHA1: 3c60a69d4313240b8a88837fe2853a35b4d0d08f
+SHA256: 8f3143b5207b9a5b9985e91aab54241bb83858af77be141f2e89214ed4235e12
 Section: Tweaks
 Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: iOS27 Animation
 
 Package: com.crctdd.ios27animation
-Version: 0.0.9
+Version: 0.1.5
 Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 272
+Installed-Size: 204
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
-Filename: ./debs/com.crctdd.ios27animation_0.0.9_iphoneos-arm64.deb
-Size: 39624
-MD5sum: ede1433ef3bb63c9ce2df8e39ba03b4e
-SHA1: 7ab30fc5f9ffa2471a77ad93b43d5bea5e21fd0a
-SHA256: 93bc7d926059eb861f1fb472bfd89be75862d718b0891b330e5bded508e91e8c
-Section: Tweaks
-Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: iOS27 Animation
-
-Package: com.crctdd.ios27animation
-Version: 0.1.2
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 272
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
-Filename: ./debs/com.crctdd.ios27animation_0.1.2_iphoneos-arm64e.deb
-Size: 40196
-MD5sum: f7370e515da983d1cb430fe5280616e3
-SHA1: 4119d6fb77825cb6631a52cd8bb5382331fb9073
-SHA256: 5ed881d3e60c2c2e29b19f00df33318741dd2a9a3b7452cfaa178684818532b4
-Section: Tweaks
-Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: iOS27 Animation
-
-Package: com.crctdd.ios27animation
-Version: 0.1.2
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 272
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
-Filename: ./debs/com.crctdd.ios27animation_0.1.2_iphoneos-arm64.deb
-Size: 40376
-MD5sum: ab39c72108d0659c98a8077391e8a593
-SHA1: b1e6405795a8ec7187ecc5782982273e7b5bb01c
-SHA256: cb7d0ed0bd3044cd71b53fe9f9059a9db06deb72a5944f08e20f74bce1f25c08
-Section: Tweaks
-Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: iOS27 Animation
-
-Package: com.crctdd.ios27animation
-Version: 0.1.3
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 272
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
-Filename: ./debs/com.crctdd.ios27animation_0.1.3_iphoneos-arm64.deb
-Size: 40360
-MD5sum: 5d965644afa567355a62cbfdc8cc66a6
-SHA1: 832a45ece3d88a07433d3ff9378d3074f0c167eb
-SHA256: 9f675af3e01f6516038e25f300d79d3eb19da45cee29b01dafe3a4b8b4cf58f6
-Section: Tweaks
-Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: iOS27 Animation
-
-Package: com.crctdd.ios27animation
-Version: 0.1.3
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 272
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
-Filename: ./debs/com.crctdd.ios27animation_0.1.3_iphoneos-arm64e.deb
-Size: 40292
-MD5sum: ac20f30e938f19aa4a8ffb9f650b3c2d
-SHA1: dc254435195e825655c363a44c19219d1b7730e5
-SHA256: a15286c8bfa8c978aa876986fb5d6981aa247a5a9fbaed3b95514f2a14792ad2
+Filename: ./debs/com.crctdd.ios27animation_0.1.5_iphoneos-arm64.deb
+Size: 21568
+MD5sum: 912d0f696ab303eb0c6d4d316d8138ea
+SHA1: 8e2ea2931d68362f9b6b060c2b8b008acccff802
+SHA256: 9d40cb64a5699a5dba2483439c708073b1b9fd895bc419267e6abf30d261eab4
 Section: Tweaks
 Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Author: crctdd
