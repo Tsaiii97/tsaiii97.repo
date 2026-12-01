@@ -3088,6 +3088,23 @@ Tag: purpose::uikit, compatible::ios14
 Author: doimty
 Name: URL Scheme Guard Core
 
+Package: com.doimty.urlschemeguard
+Version: 0.6.2
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1216
+Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
+Filename: ./debs/com.doimty.urlschemeguard_0.6.2_iphoneos-arm64e.deb
+Size: 195114
+MD5sum: 20a604c66f2d87d94929db71dfa243fc
+SHA1: 5035a5ba1157b5eb8be9419c1059b14bb2a06397
+SHA256: 38b009bc19030bb604aa5488706b47427895a860c3059c00ee17a860b3a53c8c
+Section: Tweaks
+Description: Rule-driven URL scheme interception core. Blocks or redirects URL schemes globally or per calling app, enforced in both the calling app and the Launch Services daemon (lsd). Includes a Settings pane with installed-app and URL-scheme discovery.
+Tag: purpose::uikit, compatible::ios14
+Author: doimty
+Name: URL Scheme Guard Core
+
 Package: com.doimty.vedette
 Version: 1.1.12-3
 Architecture: iphoneos-arm64e
