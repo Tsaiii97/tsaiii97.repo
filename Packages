@@ -1237,6 +1237,40 @@ Description: 优化并释放部分运行内存。(支持iOS 15-17)
 Author: crctdd
 Name: MemTrim
 
+Package: com.crctdd.memtrim
+Version: 0.0.5
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 992
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.memtrim_0.0.5_iphoneos-arm64e.deb
+Size: 145210
+MD5sum: d03d8112c881a293a8beeb2278f6cb18
+SHA1: 4b20c0128d11659e64290f356b755837e86f6884
+SHA256: a3506c23cb43a78b2ad6b2d10f291c9a4434c1c5c1249b819f1340aab4281024
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Name: MemTrim
+
+Package: com.crctdd.memtrim
+Version: 0.0.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 992
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.memtrim_0.0.5_iphoneos-arm64.deb
+Size: 147186
+MD5sum: 1dfd0e40d2c8f62adc59e3e4a7ac9d1f
+SHA1: d78f41c3faa9f307127991f11a8ac0aa45841219
+SHA256: 3230972762fe03ac7844169c7c6c982ce31383ece26808776cf9dcb0d8206712
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Name: MemTrim
+
 Package: com.crctdd.mobileslideshowhook
 Version: 0.0.1
 Architecture: iphoneos-arm64e
