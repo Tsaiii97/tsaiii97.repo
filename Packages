@@ -3748,6 +3748,76 @@ Description: A modified TrollStore by iosdump for jailbroken iOS
 Author: opa334&iosdump
 Name: TrollStore Lite
 
+Package: com.openminis.app.root
+Version: 1.15+ci47257278351+ios15.0
+Architecture: iphoneos-arm64
+Maintainer: OpenMinis
+Installed-Size: 236098
+Depends: firmware (>= 15.0), uikittools, com.openminis.automation (>= 1.15.8)
+Filename: ./debs/com.openminis.app.root_1.15+ci47257278351+ios15.0_iphoneos-arm64.deb
+Size: 91461538
+MD5sum: 1b86d0d10426b8baf3dfc5344f63e2fc
+SHA1: 7dccdfeaca969b651cdeab461747c744c8004f32
+SHA256: e81c9a61c59aec3a5b482bff35767864ee699e1c18198ab5f1f02472d8f9f203
+Section: Applications
+Description: Minis with device tools on jailbroken iOS
+Name: Minis Root
+X-Minis-Actions-Run: 47257278351
+X-Minis-Install-Floor: 15.0
+X-Minis-Jailbreak-Scheme: rootless
+X-Minis-Package-Schema: 1
+X-Minis-Source-Commit: df4a57296441ce176757b2226dabcdf8f4811a94
+
+Package: com.openminis.app.root
+Version: 1.15+ci47257278351+ios15.0
+Architecture: iphoneos-arm64e
+Maintainer: OpenMinis
+Installed-Size: 236098
+Depends: firmware (>= 15.0), uikittools, roothide, com.openminis.automation (>= 1.15.8)
+Filename: ./debs/com.openminis.app.root_1.15+ci47257278351+ios15.0_iphoneos-arm64e.deb
+Size: 91455374
+MD5sum: 90eae3f5749e48cebdf749114d12226a
+SHA1: 8abce9cd3c1178dc93fa00cfbbd71aae0e489e09
+SHA256: 81b8166273cd9a6365b286dcd4064672e2a90973ac4b10026a8ffeee13d32365
+Section: Applications
+Description: Minis with device tools on jailbroken iOS
+Name: Minis Root
+X-Minis-Actions-Run: 47257278351
+X-Minis-Install-Floor: 15.0
+X-Minis-Jailbreak-Scheme: roothide
+X-Minis-Package-Schema: 1
+X-Minis-Source-Commit: df4a57296441ce176757b2226dabcdf8f4811a94
+
+Package: com.openminis.automation
+Version: 1.15.8
+Architecture: iphoneos-arm64
+Maintainer: OpenMinis
+Installed-Size: 1859
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/com.openminis.automation_1.15.8_iphoneos-arm64.deb
+Size: 629610
+MD5sum: 6bb4ba43674d134ed2042688ec45d8b8
+SHA1: 43fc54e678fe1d8fc9029ebed3d9450e18ecef25
+SHA256: d1c3b2a0d94e83aaab8a61b391387aa41b443bcc3fcb53c525bd7e6e2160b05b
+Section: Tweaks
+Description: Explicitly authorized local device automation for Minis Root
+Name: Minis Automation
+
+Package: com.openminis.automation
+Version: 1.15.8
+Architecture: iphoneos-arm64e
+Maintainer: OpenMinis
+Installed-Size: 1859
+Depends: firmware (>= 15.0), mobilesubstrate, roothide
+Filename: ./debs/com.openminis.automation_1.15.8_iphoneos-arm64e.deb
+Size: 631850
+MD5sum: 82ae5d1cdd6d52593ad50663bbad52ea
+SHA1: a911b811144d7448b1185753253fe38999f4c210
+SHA256: 52ce7f5dcbec9bf3af5a13df93780337ff9c9095cd2e56d6585724fc3b069956
+Section: Tweaks
+Description: Explicitly authorized local device automation for Minis Root
+Name: Minis Automation
+
 Package: com.roothide.manager
 Version: 1.3.9
 Architecture: iphoneos-arm64e
