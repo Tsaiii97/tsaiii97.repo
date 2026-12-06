@@ -3312,6 +3312,21 @@ Description: High-refresh policy tweak for supported iPhone Pro models, with app
 Author: doimty
 Name: ProMotion 120Hz
 
+Package: com.doimty.reynardaddonredirect
+Version: 0.0.2
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Depends: mobilesubstrate
+Filename: ./debs/com.doimty.reynardaddonredirect_0.0.2_iphoneos-arm64e.deb
+Size: 6040
+MD5sum: 29a8a6d09de592b97b2b67c90793585a
+SHA1: 5089077c1bb961e2703dbabc6d5a90a9cb3c1cbc
+SHA256: 6e6a52c51c5e874551baca928d75907eb35fe714b3f1edd5d7e0e98582ef4369
+Section: Tweaks
+Description: Experimental AddonSettings module redirect for Reynard
+Author: doimty
+Name: ReynardAddonRedirect
+
 Package: com.doimty.urlschemeguard
 Version: 0.5.6
 Architecture: iphoneos-arm64e
