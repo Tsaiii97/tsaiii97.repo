@@ -3105,6 +3105,70 @@ Description: 锁屏时保持 WiFi 连接；热点无客户端时不自动关闭�
 Author: doimty
 Name: Fiona
 
+Package: com.doimty.fiona
+Version: 0.4-2
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.doimty.fiona_0.4-2_iphoneos-arm64.deb
+Size: 5838
+MD5sum: c4238b6ee6eefa513cbe30337818723d
+SHA1: e4d82a26b517950c8323dbb20fad6dbfbb81c662
+SHA256: 1079367fb65f28c1b08679e58b6e52793ffa33c534e9fba99c46512a462c96aa
+Section: Tweaks
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Author: doimty
+Name: Fiona
+
+Package: com.doimty.fiona
+Version: 0.4-2
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.doimty.fiona_0.4-2_iphoneos-arm64e.deb
+Size: 5770
+MD5sum: 5f3e6fac587221f03a469275763b8737
+SHA1: dfe3c8c7a570c4ab4acc020cdbbd1f9b7361e667
+SHA256: 04d34b5dc2f760773a89cfcf0b4ba4fbd83291a4086753aa27e9e25e6c8a6dfb
+Section: Tweaks
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Author: doimty
+Name: Fiona
+
+Package: com.doimty.fiona
+Version: 0.4-3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.doimty.fiona_0.4-3_iphoneos-arm64e.deb
+Size: 5564
+MD5sum: d30cd22f133a1f501d4f446a7ff8a302
+SHA1: 188b243535f893e061c5d529716b67bca4baefba
+SHA256: fdb22fe1fc214608c74c5775d8558327a431f50d252f907c3ec1dcd8bc217a27
+Section: Tweaks
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Author: doimty
+Name: Fiona
+
+Package: com.doimty.fiona
+Version: 0.4-3
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.doimty.fiona_0.4-3_iphoneos-arm64.deb
+Size: 5626
+MD5sum: 4cce7de9f9253bd9e4847c7a2bc48cf1
+SHA1: 2d440c5032baf2fb4b588bd7cc86728129778d6a
+SHA256: 4d526512be2bd3e53e4911a1fb61d2c7bb16b26440f736b27d992501b717a8dd
+Section: Tweaks
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Author: doimty
+Name: Fiona
+
 Package: com.doimty.fixrepairsystempower
 Version: 0.0.8
 Architecture: iphoneos-arm64e
@@ -3397,6 +3461,22 @@ Description: High-refresh policy tweak for supported iPhone Pro models, with app
 Author: doimty
 Name: ProMotion 120Hz
 
+Package: com.doimty.reynard120
+Version: 0.2.0
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Depends: mobilesubstrate
+Filename: ./debs/com.doimty.reynard120_0.2.0_iphoneos-arm64e.deb
+Size: 9758
+MD5sum: 2f6100ba591ddf6181009543cf8aa308
+SHA1: fb285ae50218d60b08e01287ad75ec87f430ecab
+SHA256: 37382498ecdc5cc1ddb5323067780860e4dbc2df087894bba218806899b7e933
+Section: Tweaks
+Description: Unlock 120Hz page rendering in Reynard Browser. Injects only into Reynard's Gecko GPU helper process (Helper.appex), lifts the 60Hz minimum-frame-duration cap there and keeps a 120Hz display link alive while it renders.
+Tag: supports::roothide
+Author: doimty
+Name: Reynard120
+
 Package: com.doimty.reynardaddonredirect
 Version: 0.0.2
 Architecture: iphoneos-arm64e
@@ -3441,6 +3521,21 @@ Section: Tweaks
 Description: Let Reynard install unsigned extensions (roothide)
 Author: doimty
 Name: ReynardAddonRedirect
+
+Package: com.doimty.reynardupdateblock
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 168
+Filename: ./debs/com.doimty.reynardupdateblock_0.0.1_iphoneos-arm64e.deb
+Size: 4758
+MD5sum: 3e4f10515b4f854472ed4c9eb0df4026
+SHA1: 31544ad474df2b95a5082ce88fee57d51fce8c47
+SHA256: ac04195607839fd7c8d664c65a7cd190db9ee43d6c31919397b462c6d7a3c4f6
+Section: Tweaks
+Description: Blocks Reynard browser update checks and update notifications.
+Author: doimty
+Name: Reynard Update Block
 
 Package: com.doimty.urlschemeguard
 Version: 0.5.6
