@@ -4582,6 +4582,46 @@ Description: Force 2G/3G/4G/5G connection from the Control Center (Roothide buil
 Author: NoisyFlake, Nixuge, 灰灰
 Name: NetworkManagerReborn Roothide
 
+Package: org.coolstar.libhooker
+Version: 1.6.9-27
+Architecture: iphoneos-arm64e
+Maintainer: libhooker roothide port contributors
+Installed-Size: 580
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Filename: ./debs/org.coolstar.libhooker_1.6.9-27_iphoneos-arm64e.deb
+Size: 53010
+MD5sum: 28b69e50207e59c4bebee570801c4acd
+SHA1: a31e87503ab001ca7a34219404c5bc3e50b49dfe
+SHA256: ec8caa1b38ad8924c34e24ebea830f6b13fd4b2c25250584104734944a966e59
+Section: Tweak Injection
+Priority: optional
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Author: CoolStar and contributors
+Icon: https://apt.002599.xyz/web/icon/org.coolstar.libhooker.png
+Name: libhooker
+Sileodepiction: https://apt.002599.xyz/web/org.coolstar.libhooker
+
+Package: org.coolstar.libhooker-configurator
+Version: 1.5.1
+Architecture: iphoneos-arm64e
+Maintainer: RootHide addon maintainers
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-23)
+Filename: ./debs/org.coolstar.libhooker-configurator_1.5.1_iphoneos-arm64e.deb
+Size: 299176
+MD5sum: 57dd01caec0bf86aaf84252184cbb07e
+SHA1: 27ba9ec0ad412884b934f6e85a641d06a35b58bd
+SHA256: 864115930d630ed0afb127a81b51b0fd662406e684a93c3034dad9ab281f1fbf
+Section: Tweaks
+Priority: optional
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Author: CoolStar
+Name: libhooker Configurator
+
 Package: re.frida.server
 Version: 16.1.4
 Architecture: iphoneos-arm64e
