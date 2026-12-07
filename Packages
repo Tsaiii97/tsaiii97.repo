@@ -3412,6 +3412,36 @@ Description: Experimental AddonSettings module redirect for Reynard
 Author: doimty
 Name: ReynardAddonRedirect
 
+Package: com.doimty.reynardaddonredirect
+Version: 0.0.6
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Depends: mobilesubstrate
+Filename: ./debs/com.doimty.reynardaddonredirect_0.0.6_iphoneos-arm64e.deb
+Size: 6188
+MD5sum: 982310007eebeb2127ef8660f023a371
+SHA1: 0784b20597c149daecc1aaf9c99d302e43b4f097
+SHA256: 57f22d0c1aeb75a67fc40d1638075151f39877c74a7edcb5119c570ef0ba2d81
+Section: Tweaks
+Description: Experimental AddonSettings module redirect for Reynard
+Author: doimty
+Name: ReynardAddonRedirect
+
+Package: com.doimty.reynardaddonredirect
+Version: 0.0.8
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Depends: mobilesubstrate
+Filename: ./debs/com.doimty.reynardaddonredirect_0.0.8_iphoneos-arm64e.deb
+Size: 8958
+MD5sum: 1c2fdf57732b22384dedf8b0d5c2c378
+SHA1: 193a849b076ed3cc5cd7ba514f1eedf0be28bd84
+SHA256: e4f1a9b8d13e1195eed48b0f418f545f7ef99a38f82560d183c372b2c1012bba
+Section: Tweaks
+Description: Let Reynard install unsigned extensions (roothide)
+Author: doimty
+Name: ReynardAddonRedirect
+
 Package: com.doimty.urlschemeguard
 Version: 0.5.6
 Architecture: iphoneos-arm64e
@@ -3582,6 +3612,26 @@ SHA256: cb99bdc07ee6fef7eeeeddebd93bd7a784c05a84362784ce06d00b96a8ef32eb
 Section: Tweaks
 Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
 Author: udevs
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1880
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: ./debs/com.doimty.vedette_1.2.0_iphoneos-arm64e.deb
+Size: 333828
+MD5sum: 32d1f76589b6d53e48c5fe728fb876ef
+SHA1: 1b3991002acd310a1cab5b53bd305329b4342e9d
+SHA256: 1c10c00246d1f8fba8e594c260efaa03bf480768b147834d299571d174beb32d
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: doimty
 Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
 Icon: https://doimty.github.io/icons/com.doimty.vedette.png
 Name: Vedette
