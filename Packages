@@ -3530,22 +3530,6 @@ Description: Cover system directories with writable mirrors (bindfs), managed by
 Author: doimty
 Name: MntKit
 
-Package: com.doimty.mntkit
-Version: 3.2.0
-Architecture: iphoneos-arm64e
-Maintainer: doimty
-Installed-Size: 2876
-Depends: firmware (>= 15.0), roothide, unrar
-Filename: ./debs/com.doimty.mntkit_3.2.0_iphoneos-arm64e.deb
-Size: 1023370
-MD5sum: 8055ca7e7b5d33e23768cc03518b6b16
-SHA1: f0f92407e8e6bbb0f9b04b0def4ac23146abe147
-SHA256: 1743f2700bb0d2f7fa9d531965178e172dbdcf2e1354b990c67872001faa9993
-Section: Tweaks
-Description: Cover system directories with writable mirrors (bindfs), managed by a root daemon.
-Author: doimty
-Name: MntKit
-
 Package: com.doimty.nrmanager
 Version: 1.7.5
 Architecture: iphoneos-arm64
