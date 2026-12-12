@@ -351,6 +351,38 @@ Description: 增强蓝牙活跃性；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: BluetoothActive
 
+Package: com.crctdd.ccdnd
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 184
+Depends: firmware (>= 15.0), firmware (<< 18.0), com.opa334.ccsupport
+Filename: ./debs/com.crctdd.ccdnd_0.0.1_iphoneos-arm64e.deb
+Size: 16972
+MD5sum: 98b41b751cc9e7c52e7086b5ad907eb6
+SHA1: 638054ec8387f2453d3f365d93c206ef6517b4ed
+SHA256: 862c967f4b40463e06728abf02101bb21b82b55226bf7385e28c97915e406e05
+Section: Tweaks
+Description: 控制中心增加勿扰模式单模块。(支持iOS 15-17)
+Author: crctdd
+Name: CCDND
+
+Package: com.crctdd.ccdnd
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 184
+Depends: firmware (>= 15.0), firmware (<< 18.0), com.opa334.ccsupport
+Filename: ./debs/com.crctdd.ccdnd_0.0.1_iphoneos-arm64.deb
+Size: 17036
+MD5sum: e7465fc188c13929a2410d5252e0e721
+SHA1: d2c5a8a1a4147e78eb243d41ba9b2ace52bac9aa
+SHA256: 8c5d6a1c3a47d49072a9711f7859cca151b8855c196b3b1606959474d6fe666b
+Section: Tweaks
+Description: 控制中心增加勿扰模式单模块。(支持iOS 15-17)
+Author: crctdd
+Name: CCDND
+
 Package: com.crctdd.choicy-patch
 Version: 0.0.2
 Architecture: iphoneos-arm64e
@@ -3546,6 +3578,22 @@ Description: Cover system directories with writable mirrors (bindfs), managed by
 Author: doimty
 Name: MntKit
 
+Package: com.doimty.mntkit
+Version: 3.2.1
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 3140
+Depends: firmware (>= 15.0), roothide, unrar
+Filename: ./debs/com.doimty.mntkit_3.2.1_iphoneos-arm64e.deb
+Size: 1115454
+MD5sum: a19355abcb5d22ff2756eeaf8f7267f9
+SHA1: f2b927b1f70a54cd640b76ecf9f4435fc0ee3edd
+SHA256: 679459f5ed32548b5f8ca57efabcce6f2129c5d832e7bb4b1aea3652d044d6ab
+Section: Tweaks
+Description: Cover system directories with writable mirrors (bindfs), managed by a root daemon.
+Author: doimty
+Name: MntKit
+
 Package: com.doimty.nrmanager
 Version: 1.7.5
 Architecture: iphoneos-arm64
@@ -3891,6 +3939,23 @@ Tag: purpose::uikit, compatible::ios14
 Author: doimty
 Name: URL Scheme Guard Core
 
+Package: com.doimty.urlschemeguard
+Version: 0.6.3.1
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1704
+Depends: firmware (>= 14.0), roothide (>= 0.0.1), ellekit | mobilesubstrate, preferenceloader
+Filename: ./debs/com.doimty.urlschemeguard_0.6.3.1_iphoneos-arm64e.deb
+Size: 311938
+MD5sum: de1054b9ef37fc2cdc9f00933b223f49
+SHA1: 4f77add3011781e2058f1c73984f22c43b5ea7ab
+SHA256: 05e1efb80c31287a94de14617858c57b0e8d3fbb291dedae5b8f842ce9c8718c
+Section: Tweaks
+Description: Rule-driven URL scheme interception core. Blocks or redirects URL schemes globally or per calling app, enforced in both the calling app and the Launch Services daemon (lsd). Includes a Settings pane with installed-app and URL-scheme discovery.
+Tag: purpose::uikit, compatible::ios14
+Author: doimty
+Name: URL Scheme Guard Core
+
 Package: com.doimty.vedette
 Version: 1.1.12-3
 Architecture: iphoneos-arm64e
@@ -4044,6 +4109,86 @@ Size: 333828
 MD5sum: 32d1f76589b6d53e48c5fe728fb876ef
 SHA1: 1b3991002acd310a1cab5b53bd305329b4342e9d
 SHA256: 1c10c00246d1f8fba8e594c260efaa03bf480768b147834d299571d174beb32d
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: doimty
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.2.3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1976
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: ./debs/com.doimty.vedette_1.2.3_iphoneos-arm64e.deb
+Size: 394788
+MD5sum: 0502afbfb2594fcde72e5e7b79542a80
+SHA1: 3d62165308e4d309b6d54e4b8e44754eded11624
+SHA256: a54157e5852cd4a60e3e6c038848ebb2afaafc07a4a1c69419e0185c663f7bd9
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: doimty
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.2.3
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1996
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: ./debs/com.doimty.vedette_1.2.3_iphoneos-arm64.deb
+Size: 401044
+MD5sum: a6b1048f26aaffdffb89b8c7288e0534
+SHA1: 7205be66c5e64f6f00b5af45412094ec147c408d
+SHA256: 3d997e772f3191fa5673b3d9b1d854b94eb8b92066f2a78b187aeafbbe18ae92
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: doimty
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.2.4
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1996
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: ./debs/com.doimty.vedette_1.2.4_iphoneos-arm64e.deb
+Size: 402120
+MD5sum: 65a8ebe66de1c9682efcc042f6d9d864
+SHA1: 328f0d05c7590f1d77bf1f91181dc37bd7340ee6
+SHA256: b656b8ba5119b9cf8b6c4c4bf6bf309b63a73125e7f9195e9e118a7eb7d8abb7
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: doimty
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.2.5
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 1996
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: ./debs/com.doimty.vedette_1.2.5_iphoneos-arm64e.deb
+Size: 402172
+MD5sum: 1d4bcc7af77778d13263694f84873ad5
+SHA1: fd77b8ca454fa313cbe5f7d4dde0ad5c88e6daf1
+SHA256: 509edd75ccced3bf093a068e87f8df114d70f8725e8f28662c1239715a1b2931
 Section: Tweaks
 Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
 Author: doimty
