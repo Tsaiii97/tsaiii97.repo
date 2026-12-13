@@ -3562,6 +3562,65 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
 Author: be-huge & doimty
 Name: insulation
 
+Package: com.doimty.insulation
+Version: 0.1.43.7
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 968
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_0.1.43.7_iphoneos-arm64e.deb
+Size: 117046
+MD5sum: bbae9df22d2e71c980fa4cc13929835c
+SHA1: 30bc93d63af6583fa63b2d90a60a771568694224
+SHA256: 9036928e769eaf3f8aa6e34c358aff6646af64842087c641efb56d6126870e19
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 968
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_1.0.0_iphoneos-arm64e.deb
+Size: 116666
+MD5sum: 0a602d4265eaef0cddf67921c580a68c
+SHA1: 7d945eea2d6c561f7895f096fd147ea91b2328e0
+SHA256: da68a3a4604a185aeb7159e68e8d75387a435186f70f0257c16d1fd8df9b4041
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 968
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_1.0.0_iphoneos-arm64.deb
+Size: 119452
+MD5sum: bb585fccfd6f09824945b35d8fbcb3d8
+SHA1: 1c923524f9737c972e736ada5a760dcedfef8305
+SHA256: 5fbba4b381a80a4eb4d256fb22600bd5d2046f74a2903ceba682814d5ddb4ffc
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
 Package: com.doimty.mntkit
 Version: 2.1.0
 Architecture: iphoneos-arm64e
@@ -3826,6 +3885,60 @@ SHA1: a51341b5d5fe0025947e29df16af83aba76a25d2
 SHA256: f2ffc199dcabebbaca5b82537e5ff1edf133e6a033813c334d016ef2de25d950
 Section: Tweaks
 Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.
+Author: doimty
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.16-1
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 108
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/com.doimty.promotion_1.0.16-1_iphoneos-arm64e.deb
+Size: 19056
+MD5sum: 591e9717a24d8321a7d97f63236630c4
+SHA1: 71012e53154307eb452ec66172dd7da2ba8aaf91
+SHA256: 0ff8742b2bd0deac81cf09a38e94629f757544a565c6b776c84c724cdbd83aa2
+Section: Tweaks
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests, a persistent SpringBoard keepalive, and automatic game-aware pacing.
+Tag: supports::roothide
+Author: doimty
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.17-3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 432
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz, com.ps.replaykitmax, com.tsangbaby.replaykitmax
+Filename: ./debs/com.doimty.promotion_1.0.17-3_iphoneos-arm64e.deb
+Size: 42420
+MD5sum: a52c5e5a99567f4346838c9f6e71a360
+SHA1: ff7ff324c8bf771e194b42214f5ff768fb20c02d
+SHA256: 00ac92f853cbe60fa78ebf1a6c4bb0396b5c56bce112b8a33e656d4d6f3bca8d
+Section: Tweaks
+Description: Requests 120 Hz for apps and system UI on supported iPhone Pro models, keeps a persistent SpringBoard display link active, and records the screen at up to 120 FPS (replayd module from Tsangbaby ReplayKit Max).
+Tag: supports::roothide
+Author: doimty
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.1.0-2
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 192
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz, com.ps.replaykitmax, com.tsangbaby.replaykitmax
+Filename: ./debs/com.doimty.promotion_1.1.0-2_iphoneos-arm64e.deb
+Size: 29360
+MD5sum: cb2db69f3db4eccf7626904dda488597
+SHA1: 9d39b78b3cce9ea6cfbeb9cc8b058064364c4268
+SHA256: 5ef92a30547222f31e31aa234432832831387138cdbd719c0710f692f334f91c
+Section: Tweaks
+Description: Requests 120 Hz for apps and system UI on supported iPhone Pro models, keeps a persistent SpringBoard display link active, and records the screen at up to 120 FPS (replayd module from Tsangbaby ReplayKit Max).
+Tag: supports::roothide
 Author: doimty
 Name: ProMotion 120Hz
 
