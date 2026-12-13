@@ -5257,6 +5257,28 @@ Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
 Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
 Name: libhooker
 
+Package: org.coolstar.libhooker
+Version: 1.7.0
+Architecture: iphoneos-arm64e
+Maintainer: Doimty
+Installed-Size: 812
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Filename: ./debs/org.coolstar.libhooker_1.7.0_iphoneos-arm64e.deb
+Size: 61416
+MD5sum: bce6fadfd30ff4147f34adbc95b74c9e
+SHA1: f94ddf9949a4f771107cbef3e8704f8e5f21bcbe
+SHA256: 37829655a3f8a2a75fda670be5521a2c28f085e2a6be7328fcee3d8da4245ad8
+Section: Tweak Injection
+Priority: optional
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Author: CoolStar (libhooker), Doimty (roothide port)
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
+Name: libhooker
+
 Package: org.coolstar.libhooker-configurator
 Version: 1.5.1
 Architecture: iphoneos-arm64e
@@ -5303,6 +5325,24 @@ Size: 436260
 MD5sum: 8ac273de515c674e56cc1f0b8b2b77d1
 SHA1: 584e19a78264dd76924b3ef53057170975ffdfa4
 SHA256: 19660cbf21d263252472a01f5e2c74be2affb2379fcf7e5315ff81e851f3baa3
+Section: Tweaks
+Priority: optional
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+Name: libhooker Configurator
+
+Package: org.coolstar.libhooker-configurator
+Version: 1.6.3.4
+Architecture: iphoneos-arm64e
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.7.0)
+Filename: ./debs/org.coolstar.libhooker-configurator_1.6.3.4_iphoneos-arm64e.deb
+Size: 742532
+MD5sum: 435298788c09fbd5a6e1844c3fc4facb
+SHA1: 520e7db403b3ef434a09e3d7c964480e6e4d6041
+SHA256: a57c1526df6fdcde6312092925beee92bc50b616cbdc47c5a82a9f92d207b749
 Section: Tweaks
 Priority: optional
 Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
@@ -5456,6 +5496,25 @@ Section: RootHide Patches
 Description: RootHide Dynamic Patches For Filza
 Author: roothide
 Name: Patches for Filza 64bit
+
+Package: ru.domo.cocoatop64
+Version: 3.0.14
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 4420
+Depends: firmware (>= 12.0) | org.swift.libswift
+Conflicts: ru.domo.cocoatop
+Breaks: ru.domo.cocoatop
+Replaces: ru.domo.cocoatop
+Filename: ./debs/ru.domo.cocoatop64_3.0.14_iphoneos-arm64e.deb
+Size: 2250080
+MD5sum: 24c5836c64d142240bc12e8fe3f6cacb
+SHA1: 0566d0e2b317ec30261d5ff36e7a16b9d09e20fa
+SHA256: e679a15cf1e98295ea4b29855bb4658bf57d97d8ebe6574b6c59dbb5c9f3f167
+Section: Applications
+Description: Process Viewer for iOS GUI (jailbreak build, roothide).
+Author: Domo, SXX
+Name: CocoaTop
 
 Package: ws.hbang.newterm3
 Version: 3.0~beta1
