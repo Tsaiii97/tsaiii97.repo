@@ -1743,6 +1743,38 @@ Description: 优化Safari浏览器网页流畅度。(仅在 Dopamine roothide iO
 Author: crctdd
 Name: Optimize Safari
 
+Package: com.crctdd.optimize-safari
+Version: 0.0.5
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 240
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/com.crctdd.optimize-safari_0.0.5_iphoneos-arm64e.deb
+Size: 23710
+MD5sum: 906d9737d504801468e4120acc20cac2
+SHA1: 1fa582454d591fa066008311b1e21c3f194bc5ad
+SHA256: 4d5ae6e96f95f374dec8c617e55e331686b164d7a8d0d6d6a48f32e62235f248
+Section: Tweaks
+Description: 优化Safari浏览器网页，长按标签页按钮可打开设置。(支持iOS 15-17)
+Author: crctdd
+Name: Optimize Safari
+
+Package: com.crctdd.optimize-safari
+Version: 0.0.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 240
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/com.crctdd.optimize-safari_0.0.5_iphoneos-arm64.deb
+Size: 23768
+MD5sum: 4dc47be3a3bbbcf548ca5abf7ef13d3c
+SHA1: 01196f63eb57984eb98a05ba00a3c4ca4f009899
+SHA256: bb5cba028bda25f9d4a204e628b5e6cec0e089d6d2a4921f58f7c18e6bfe32e2
+Section: Tweaks
+Description: 优化Safari浏览器网页，长按标签页按钮可打开设置。(支持iOS 15-17)
+Author: crctdd
+Name: Optimize Safari
+
 Package: com.crctdd.optimizesystem
 Version: 0.0.1
 Architecture: iphoneos-arm64e
@@ -1834,6 +1866,44 @@ Size: 2882818
 MD5sum: 779baafaba0e1ea73c4664bcfe9c912b
 SHA1: 402a18e19c984c0b3949fb0435de1fe6a83d87a3
 SHA256: 88c1a9f3ebf8450a17ebcbd6677c509d604375a9c3cac288dbb7d65dd9b7c161
+Section: Tweaks
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Author: crctdd
+Name: PyVideo
+
+Package: com.crctdd.pyvideo
+Version: 0.0.7
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 6532
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: ./debs/com.crctdd.pyvideo_0.0.7_iphoneos-arm64.deb
+Size: 2889360
+MD5sum: 2b4ec18f471473eac0339d965cd7350a
+SHA1: a8137cf524ff1021be04ad5b35fe4eb21b2fd930
+SHA256: 8f5c5aec9dd4dbd9021345871f1c95209ae18268b21ef0604f530bb00ad1cab9
+Section: Tweaks
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Author: crctdd
+Name: PyVideo
+
+Package: com.crctdd.pyvideo
+Version: 0.0.7
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 6528
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: ./debs/com.crctdd.pyvideo_0.0.7_iphoneos-arm64e.deb
+Size: 2885236
+MD5sum: 041b99dbc11459fde2163084a170120b
+SHA1: bf466e61e2c8a9448603fe61d0d7a2d7bd619ce8
+SHA256: a6e6e3162acd83b412cd634507269ee41b3c120b1fb4ce49649dc6ca88124a83
 Section: Tweaks
 Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
  \
