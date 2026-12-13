@@ -3942,6 +3942,42 @@ Tag: supports::roothide
 Author: doimty
 Name: ProMotion 120Hz
 
+Package: com.doimty.promotion
+Version: 1.1.0-3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 192
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz, com.ps.replaykitmax, com.tsangbaby.replaykitmax
+Filename: ./debs/com.doimty.promotion_1.1.0-3_iphoneos-arm64e.deb
+Size: 29272
+MD5sum: 9498ae145bf41c2992129180c9a3ebf5
+SHA1: d5fd56459971cf434b213dbf067a9d153d532756
+SHA256: 75b7ee60e293fcfe20065f0973f36398987577432cfe76674b93995501f0be37
+Section: Tweaks
+Description: Requests 120 Hz for apps and system UI on supported iPhone Pro models, keeps a persistent SpringBoard display link active, and records the screen at up to 120 FPS (replayd module from Tsangbaby ReplayKit Max).
+Tag: supports::roothide
+Author: doimty
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.1.0-4
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 188
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz, com.ps.replaykitmax, com.tsangbaby.replaykitmax
+Filename: ./debs/com.doimty.promotion_1.1.0-4_iphoneos-arm64e.deb
+Size: 27980
+MD5sum: fb1eecb1821bd89525eb8394880088e3
+SHA1: 21baf65b4bff74b648b6372cd674a070936ed626
+SHA256: e2df286a08981921406a3c823c2105445ce185e3ef486c88e31aa48e071c16f2
+Section: Tweaks
+Description: Requests 120 Hz for apps and system UI on supported iPhone Pro models, keeps a persistent SpringBoard display link active, and records the screen at up to 120 FPS (replayd module from Tsangbaby ReplayKit Max).
+Tag: supports::roothide
+Author: doimty
+Name: ProMotion 120Hz
+
 Package: com.doimty.reynard120
 Version: 0.2.0
 Architecture: iphoneos-arm64e
