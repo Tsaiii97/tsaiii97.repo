@@ -3339,6 +3339,38 @@ Description: 通过悬浮触发点，将点击映射到指定位置，内置多�
 Author: crctdd
 Name: TapLink
 
+Package: com.crctdd.taplink
+Version: 0.0.9
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1112
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.taplink_0.0.9_iphoneos-arm64.deb
+Size: 195348
+MD5sum: 25b83231003a70a81ab4abdc43cc079b
+SHA1: f406160534b824e97a3c6264d452ae4415a54461
+SHA256: 527ae429b1498274f7d43ee94db629b00a4a03c5d020606a310bd91279085bfe
+Section: Tweaks
+Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
+Author: crctdd
+Name: TapLink
+
+Package: com.crctdd.taplink
+Version: 0.0.9
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1112
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.taplink_0.0.9_iphoneos-arm64e.deb
+Size: 195486
+MD5sum: 87a211d210c5703e47d3902640ec44ab
+SHA1: dd17106c709cf93a5e9539de230b649a288d9091
+SHA256: ec84066b477d7097e3244f79c38fa2a46b1b71044b6692a8af56d9ad6b4022b1
+Section: Tweaks
+Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
+Author: crctdd
+Name: TapLink
+
 Package: com.doimty.fiona
 Version: 0.2
 Architecture: iphoneos-arm64
@@ -4427,26 +4459,6 @@ Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
 Icon: https://doimty.github.io/icons/com.doimty.vedette.png
 Name: Vedette
 
-Package: com.doimty.vedette
-Version: 1.2.5
-Architecture: iphoneos-arm64e
-Maintainer: doimty
-Installed-Size: 1996
-Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
-Conflicts: com.udevs.vedette
-Replaces: com.udevs.vedette
-Filename: ./debs/com.doimty.vedette_1.2.5_iphoneos-arm64e.deb
-Size: 402172
-MD5sum: 1d4bcc7af77778d13263694f84873ad5
-SHA1: fd77b8ca454fa313cbe5f7d4dde0ad5c88e6daf1
-SHA256: 509edd75ccced3bf093a068e87f8df114d70f8725e8f28662c1239715a1b2931
-Section: Tweaks
-Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
-Author: doimty
-Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
-Icon: https://doimty.github.io/icons/com.doimty.vedette.png
-Name: Vedette
-
 Package: com.hang.squidgesturepro-ios17fix
 Version: 2.3
 Architecture: iphoneos-arm64e
@@ -5445,6 +5457,24 @@ Size: 742532
 MD5sum: 435298788c09fbd5a6e1844c3fc4facb
 SHA1: 520e7db403b3ef434a09e3d7c964480e6e4d6041
 SHA256: a57c1526df6fdcde6312092925beee92bc50b616cbdc47c5a82a9f92d207b749
+Section: Tweaks
+Priority: optional
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+Name: libhooker Configurator
+
+Package: org.coolstar.libhooker-configurator
+Version: 1.6.3.5
+Architecture: iphoneos-arm64e
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.7.0)
+Filename: ./debs/org.coolstar.libhooker-configurator_1.6.3.5_iphoneos-arm64e.deb
+Size: 754516
+MD5sum: 11876577cecfafebbfd2b985c816e530
+SHA1: 6cbe5cc74aca0712e2e5e030bfd338830a2230d1
+SHA256: da234ee0dbe395e6e17e86eab64cce486fb6bf92de043e8c480602f3e65471df
 Section: Tweaks
 Priority: optional
 Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
