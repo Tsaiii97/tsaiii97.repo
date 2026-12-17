@@ -1680,6 +1680,38 @@ Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
 Name: ShortBar
 
+Package: com.crctdd.shorbar
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 872
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.shorbar_1.0.8_iphoneos-arm64.deb
+Size: 157220
+MD5sum: a0b38d0a6e369c9c18f7f51517db8b21
+SHA1: b6960f9b8dc781fded8bd67458390590df697d94
+SHA256: c0054a021e9a438b608221ed7b7e4fd8a0389e91365243eecd4be2cdb5d5d9d0
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Name: ShortBar
+
+Package: com.crctdd.shorbar
+Version: 1.0.8
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 904
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.shorbar_1.0.8_iphoneos-arm64e.deb
+Size: 157896
+MD5sum: b50c9fbb2dddb9eb9f001f17f52353d7
+SHA1: ba38c7fb48b2db29e56f9e0f4d82ccd0958ae0e9
+SHA256: 708d18ed5a39640f8e7690a18b1c25d679b94dfdb60a6580adc05553be026071
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Name: ShortBar
+
 Package: com.crctdd.stayalivelite
 Version: 0.4.3
 Architecture: iphoneos-arm64e
@@ -3137,6 +3169,26 @@ Size: 441572
 MD5sum: d4bb64a49b93632daee5393dc20f587b
 SHA1: 06b1a12cf882d6ee5e379eaa5e1fe6c8efe3fbe2
 SHA256: 9e5cebd0afe487c1959c103dcebbab508cbc93c90309bfb2abb14d961f2340eb
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: doimty
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.2.8
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 2352
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette, com.crctdd.dasx, cn.zqbb.stopautolaunchapps
+Replaces: com.udevs.vedette, com.crctdd.dasx
+Filename: ./debs/com.doimty.vedette_1.2.8_iphoneos-arm64e.deb
+Size: 446232
+MD5sum: 488caef9bbf4f0d0c2c0e147acb518a4
+SHA1: 52468b5d374f3e6ec91d17e4bb1cf5fce6451dfd
+SHA256: e881b5897bb544ae299fa57114f36ce5ef6e43cb11a10ba84e874a42378a55e9
 Section: Tweaks
 Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
 Author: doimty
