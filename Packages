@@ -286,6 +286,38 @@ Description: 控制中心增加勿扰模式单模块。(支持iOS 15-17)
 Author: crctdd
 Name: CCDND
 
+Package: com.crctdd.ccmute
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 17.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.ccmute_0.0.1_iphoneos-arm64.deb
+Size: 3748
+MD5sum: 022073d393b7084eb9984fcde79fdc19
+SHA1: 515cca577e3614d407b027c678ec7cd4c8205e54
+SHA256: d359e4a9f8ef9aa1eab961cb1554af9609f71603c40d438282c682f562956f3f
+Section: Tweaks
+Description: 让带物理静音拨片的机型(如 14 Pro Max)也能用控制中心静音模块切换响铃/静音；无设置项。(支持iOS 17)
+Author: crctdd
+Name: CCMute
+
+Package: com.crctdd.ccmute
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 17.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.ccmute_0.0.1_iphoneos-arm64e.deb
+Size: 3694
+MD5sum: 622ee88641200459c78742cce0997a94
+SHA1: ac447759ad46248939cc63df3418048fa184ebde
+SHA256: 17d1b02098fc6c8ff7da8972f74b64c0568f718829c0ca6faad5c173c6a5d0cd
+Section: Tweaks
+Description: 让带物理静音拨片的机型(如 14 Pro Max)也能用控制中心静音模块切换响铃/静音；无设置项。(支持iOS 17)
+Author: crctdd
+Name: CCMute
+
 Package: com.crctdd.choicy-patch
 Version: 0.0.2
 Architecture: iphoneos-arm64
@@ -1083,6 +1115,38 @@ Section: Tweaks
 Description: 系统键盘圆角；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: 系统键盘圆角
+
+Package: com.crctdd.kzzxyxmk
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.kzzxyxmk_0.0.1_iphoneos-arm64e.deb
+Size: 13020
+MD5sum: 5075bfae97f40ebe0ec51f9c09e27e90
+SHA1: f02797377d986f535dda4be62cffeed910ba05fd
+SHA256: 35d3708d99534370f6e9db32dc3a2c64bf10773997af701ed91b56f18a8a43d7
+Section: Tweaks
+Description: 控制中心圆形模块；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 控制中心圆形模块
+
+Package: com.crctdd.kzzxyxmk
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.kzzxyxmk_0.0.1_iphoneos-arm64.deb
+Size: 13050
+MD5sum: c1c2f4f2416b332d25c602aebb21348e
+SHA1: 4eb5ddca97a386d2d5bb908274a806971385815a
+SHA256: b587884c6d44aa826e3c69cad44871b0fb0ab883076f465916f2c8452f4976db
+Section: Tweaks
+Description: 控制中心圆形模块；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 控制中心圆形模块
 
 Package: com.crctdd.memtrim
 Version: 0.0.1
