@@ -2324,38 +2324,6 @@ Description: 通过悬浮触发点，将点击映射到指定位置，内置多�
 Author: crctdd
 Name: TapLink
 
-Package: com.crctdd.yxzs
-Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 168
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.yxzs_0.0.1_iphoneos-arm64e.deb
-Size: 8928
-MD5sum: 9813d6ec514f48049a59c4d34120e501
-SHA1: b35f2cc4188425e0d6ab1afd529a9becae63d93f
-SHA256: a0c4ab0201664a94cda8a30abfbee2a39e9eeefd078371d33f2b5b60ff4d93e8
-Section: Tweaks
-Description: App运行指示，隐藏App / 小组件名称；无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: 运行指示
-
-Package: com.crctdd.yxzs
-Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 168
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.yxzs_0.0.1_iphoneos-arm64.deb
-Size: 8970
-MD5sum: 3a7308bc8d3d91f6e6757a5c1c091146
-SHA1: 84f136aadf49f6f638d6d384fbfee9bf3385d64c
-SHA256: 07271d73bb5a8b61f3d3c4b914e19229fbb40fca10a18d1be05b2643c5be6cfe
-Section: Tweaks
-Description: App运行指示，隐藏App / 小组件名称；无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: 运行指示
-
 Package: com.doimty.fiona
 Version: 0.2
 Architecture: iphoneos-arm64e
