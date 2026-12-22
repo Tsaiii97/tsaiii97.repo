@@ -986,6 +986,70 @@ Description: 终端cd 图片目录，回车，gifmake，回车，可获得一张
 Author: crctdd
 Name: GIFMake
 
+Package: com.crctdd.icon105
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.icon105_0.0.1_iphoneos-arm64e.deb
+Size: 4458
+MD5sum: fd97923d7310636fd5700a644132ba23
+SHA1: 9a241b5d36bc0454ba50b2645b3f19fb2d2f728c
+SHA256: 8379e33a48c82ea89bdbc1c9a6085639bdb72d409ed23cb13b78cd6bc0cb69b6
+Section: Tweaks
+Description: 将桌面图标放大至1.05倍；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 图标放大1.05
+
+Package: com.crctdd.icon105
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.icon105_0.0.1_iphoneos-arm64.deb
+Size: 4524
+MD5sum: 9f7f94d2eb3d79ec338c99be6437191b
+SHA1: 20556dad4e97d28a4eff7164818187da65ce19f4
+SHA256: af36cf9f82c784a51e35174b84cbbb352245146637197389bbcc456f7ba909e5
+Section: Tweaks
+Description: 将桌面图标放大至1.05倍；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 图标放大1.05
+
+Package: com.crctdd.icon11
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.icon11_0.0.1_iphoneos-arm64e.deb
+Size: 4456
+MD5sum: f00f493c6a7c7e94ab60a61003d143b9
+SHA1: 35ba7b54c1bb89e1e850b5eb54c18fd23d4e44fe
+SHA256: c5cc7b502bd129dce52644c12f49ce5a64bda2b8e1560accbc2cd930e8e67c10
+Section: Tweaks
+Description: 将桌面图标放大至1.1倍；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 图标放大1.1
+
+Package: com.crctdd.icon11
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.icon11_0.0.1_iphoneos-arm64.deb
+Size: 4518
+MD5sum: ee5fcbd560e37aac4b83fa125217d421
+SHA1: 52b602f4b260675858192ae570b5b89da7c5fc68
+SHA256: 9b4aaf3586283e7bdbff3e81345beef8d7424f1405b241775a25f6b5e025f326
+Section: Tweaks
+Description: 将桌面图标放大至1.1倍；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 图标放大1.1
+
 Package: com.crctdd.invisinotif
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -2259,6 +2323,38 @@ Section: Tweaks
 Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
 Author: crctdd
 Name: TapLink
+
+Package: com.crctdd.yxzs
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.yxzs_0.0.1_iphoneos-arm64e.deb
+Size: 8928
+MD5sum: 9813d6ec514f48049a59c4d34120e501
+SHA1: b35f2cc4188425e0d6ab1afd529a9becae63d93f
+SHA256: a0c4ab0201664a94cda8a30abfbee2a39e9eeefd078371d33f2b5b60ff4d93e8
+Section: Tweaks
+Description: App运行指示，隐藏App / 小组件名称；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 运行指示
+
+Package: com.crctdd.yxzs
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.yxzs_0.0.1_iphoneos-arm64.deb
+Size: 8970
+MD5sum: 3a7308bc8d3d91f6e6757a5c1c091146
+SHA1: 84f136aadf49f6f638d6d384fbfee9bf3385d64c
+SHA256: 07271d73bb5a8b61f3d3c4b914e19229fbb40fca10a18d1be05b2643c5be6cfe
+Section: Tweaks
+Description: App运行指示，隐藏App / 小组件名称；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 运行指示
 
 Package: com.doimty.fiona
 Version: 0.2
@@ -4095,6 +4191,78 @@ Section: Utilities
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 Author: TIGI Software
 Name: Filza File Manager 64-bit
+
+Package: com.tsangbaby.merrychristmas
+Version: 0.4.2
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.tsangbaby.merrychristmas_0.4.2_iphoneos-arm64e.deb
+Size: 565104
+MD5sum: 120f5029c774b1ea50993c04d660e621
+SHA1: 3bfc80925d86595261ba4d6176a87ae387076294
+SHA256: 948edb55ee574f440bd6065eff03a89297d178bec55394abdf7be8aff7bee78c
+Section: Tweaks
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
+Name: MerryChristmas
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
+
+Package: com.tsangbaby.merrychristmas
+Version: 0.4.3
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.tsangbaby.merrychristmas_0.4.3_iphoneos-arm64e.deb
+Size: 102860
+MD5sum: b9a7f7dd10ef1279c772a19411c30f34
+SHA1: 957747f74d2781d42e97e82cdd33cceae6aaf844
+SHA256: 407a51b037976c0c0923037226691e3615ec9d8f054d9d8306d772f8aa9d03c6
+Section: Tweaks
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
+Name: MerryChristmas
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
+
+Package: com.tsangbaby.merrychristmas
+Version: 0.6.0
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.tsangbaby.merrychristmas_0.6.0_iphoneos-arm64e.deb
+Size: 112376
+MD5sum: 77342c78ca70e1ced4f41f49ae93374f
+SHA1: f4d77d8d81ca2e32f919682b5c70d5879f2dce85
+SHA256: 081c82c3075a596df24260ca50d55d817fa5c1621337d2ebd010d563b63c3d3a
+Section: Tweaks
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
+Name: MerryChristmas
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
+
+Package: com.tsangbaby.merrychristmas
+Version: 0.6.0
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.tsangbaby.merrychristmas_0.6.0_iphoneos-arm64.deb
+Size: 175608
+MD5sum: 2a0b602a8493ed762acb59d5fdce564f
+SHA1: 83c2302017551e4be4169ab8bb2a816a21b30f07
+SHA256: 5a5272fb57c9975cb1805a458a401dc8cd371afe820f2044f1d00dcd7c1cf939
+Section: Tweaks
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
+Name: MerryChristmas
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
 
 Package: com.tsangbaby.pp
 Version: 1.1.7
