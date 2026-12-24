@@ -1695,6 +1695,41 @@ Description: 优化Safari浏览器网页，长按标签页按钮可打开设置�
 Author: crctdd
 Name: Optimize Safari
 
+Package: com.crctdd.optimizesystem
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 456
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.doimty.fixrepairsystempower
+Filename: ./debs/com.crctdd.optimizesystem_0.0.1_iphoneos-arm64.deb
+Size: 55628
+MD5sum: 25f182b5017e6612a37a4154bdec38aa
+SHA1: 92a0dd97752d9894f22fdf88148cb4cce95d51a3
+SHA256: 62876fefe95068716fcd0aea605737264a2146557bf1323abdd6984f0f157828
+Section: Tweaks
+Description: 各种优化 (支持iOS 15-17)
+Author: crctdd
+Name: Optimize System
+
+Package: com.crctdd.optimizesystem
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 456
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.doimty.fixrepairsystempower
+Filename: ./debs/com.crctdd.optimizesystem_0.0.1_iphoneos-arm64e.deb
+Size: 55680
+MD5sum: b952ba739dc69e55d7999a20ff842185
+SHA1: 8a220ad720f34cdc1ef755cc9a10fe0b469eab2d
+SHA256: ffff498140b42e3abf648cf8bf9e708f8374fba435af8c508be70ec29e38fc3b
+Section: Tweaks
+Description: 各种优化 (支持iOS 15-17)
+Tag: supports::roothide
+Author: crctdd
+Name: Optimize System
+
 Package: com.crctdd.pyvideo
 Version: 0.0.7
 Architecture: iphoneos-arm64e
@@ -2775,6 +2810,38 @@ Size: 1137690
 MD5sum: 91b19066a6b221b346e6503c679341e6
 SHA1: 3e9155cbac19c1745da514ff164eb6d9a5677cc3
 SHA256: 2381c7376b119448ba0720cb0512789e035019e49a68dd8d2a7fd70f4b53104e
+Section: Tweaks
+Description: Cover system directories with writable mirrors (bindfs), managed by a root daemon.
+Author: doimty
+Name: MntKit
+
+Package: com.doimty.mntkit
+Version: 3.2.3
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 2388
+Depends: firmware (>= 15.0), unrar
+Filename: ./debs/com.doimty.mntkit_3.2.3_iphoneos-arm64.deb
+Size: 568200
+MD5sum: 1a68fd84a6545fe177bd03e2e27eb352
+SHA1: 5de80b21e6213a822c6c875720d022f3e0278d3b
+SHA256: 3207998034aeee584d1bafe91ac9c4f13d68f9e8ce4754f41fb72801744b5410
+Section: Tweaks
+Description: Cover system directories with writable mirrors (bindfs), managed by a root daemon.
+Author: doimty
+Name: MntKit
+
+Package: com.doimty.mntkit
+Version: 3.2.3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 2388
+Depends: firmware (>= 15.0), roothide, unrar
+Filename: ./debs/com.doimty.mntkit_3.2.3_iphoneos-arm64e.deb
+Size: 569216
+MD5sum: 8ca1218c0135739c44e2d0c1365e23d6
+SHA1: a27a516f45f596259d93649bed835ab6a6e9d3b4
+SHA256: e7d52f41530d0721fb4c4873aac9927dcfd29907bbd4b5a9a699b36e382267ba
 Section: Tweaks
 Description: Cover system directories with writable mirrors (bindfs), managed by a root daemon.
 Author: doimty
@@ -4261,6 +4328,42 @@ Size: 175608
 MD5sum: 2a0b602a8493ed762acb59d5fdce564f
 SHA1: 83c2302017551e4be4169ab8bb2a816a21b30f07
 SHA256: 5a5272fb57c9975cb1805a458a401dc8cd371afe820f2044f1d00dcd7c1cf939
+Section: Tweaks
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
+Name: MerryChristmas
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
+
+Package: com.tsangbaby.merrychristmas
+Version: 0.6.2
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.tsangbaby.merrychristmas_0.6.2_iphoneos-arm64e.deb
+Size: 179980
+MD5sum: e82b5769783fbf65cdcabdf995be0e19
+SHA1: 6ae3c226d0d214abe340e26aff559a2af6aa5d42
+SHA256: f8cf35387f3769419a458da5a59451b8b5a0d838c4974a7bc6d4ff043f65ed24
+Section: Tweaks
+Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
+ 主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/MerryChristmas.png
+Name: MerryChristmas
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychristmas/depiction.json
+
+Package: com.tsangbaby.merrychristmas
+Version: 0.6.2
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.tsangbaby.merrychristmas_0.6.2_iphoneos-arm64.deb
+Size: 179288
+MD5sum: 21e113f2b7a8fb9de20141ee6c4c7c6f
+SHA1: 2751e4ab1246a55c7ec93807eb5595485719ede2
+SHA256: aa84f30d41ffba5f64ff5868c62367a116e389597f9c2a5fae249cabcd24f956
 Section: Tweaks
 Description: 主屏圣诞树：主屏图标拼成一棵会自转的 3D 圣诞树，带星星、彩灯、闪粉、飘雪和烟花。
  主屏空白处双指长按开始，单击停止，长按打开圣诞主题设置面板。
