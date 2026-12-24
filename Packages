@@ -1674,6 +1674,24 @@ Name: Optimize Safari
 
 Package: com.crctdd.optimizesystem
 Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 456
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.doimty.fixrepairsystempower
+Filename: ./debs/com.crctdd.optimizesystem_0.0.1_iphoneos-arm64.deb
+Size: 55566
+MD5sum: ea22a8e3c608ea694cd45a31d7ebbf27
+SHA1: 3118ec92dc6c303320c607b9a01f0e29e351f706
+SHA256: 75e0806dc2c84e8b7e50da518cebf23ea7edb90a955814bed2db50a2ba4006dc
+Section: Tweaks
+Description: 各种优化 (支持iOS 15-17)
+Tag: supports::roothide
+Author: crctdd
+Name: Optimize System
+
+Package: com.crctdd.optimizesystem
+Version: 0.0.1
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 456
@@ -2323,6 +2341,38 @@ Section: Tweaks
 Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
 Author: crctdd
 Name: TapLink
+
+Package: com.crctdd.yxzs
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.yxzs_0.0.1_iphoneos-arm64e.deb
+Size: 12254
+MD5sum: 362e1309f4c637a1282f2a2b96e191cc
+SHA1: 86e6493920ebbe5d7e436ef48867612ddc18c93f
+SHA256: 77d69c8e7f010712b346d3066138a16a50cb1b2e96fa6cea88c23e99daf726aa
+Section: Tweaks
+Description: App运行指示，隐藏App / 小组件名称；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 运行指示
+
+Package: com.crctdd.yxzs
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.yxzs_0.0.1_iphoneos-arm64.deb
+Size: 12320
+MD5sum: 6e53296a51e5046c5a02b35879d104ec
+SHA1: 63684d3717982cd811300455c11be63d34ae31b6
+SHA256: 7f70c402361f3d549d0bdb1098a952ecf93b2b0e7c19d22033376ea38d6e8c86
+Section: Tweaks
+Description: App运行指示，隐藏App / 小组件名称；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 运行指示
 
 Package: com.doimty.fiona
 Version: 0.2
