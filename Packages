@@ -190,6 +190,29 @@ Description: 分屏，不必太复杂，一切从简即可。
 Author: be-huge
 Name: floatingView
 
+Package: com.cannathea.afc2d-arm64e
+Version: 1.1.7-21
+Architecture: iphoneos-arm64e
+Maintainer: Cannathea <csupport@cannathea.com>
+Installed-Size: 212
+Pre-Depends: dpkg (>= 1.14.25-8)
+Depends: cy+cpu.arm64, mobilesubstrate, firmware (>= 11.0), ldid | firmware (>= 15.0)
+Conflicts: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Replaces: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Provides: com.saurik.afc2d, net.angelxwind.afc2d-arm64, com.mrmadtw.afc2forios11, repo.feng.afc2add11, us.scw.afctwoadd, net.angelxwind.afc2ios70, afc2.25pp, afc2.25pp7, afc2.91, app.taig.afc2
+Filename: ./debs/com.cannathea.afc2d-arm64e_1.1.7-21_iphoneos-arm64e.deb
+Size: 12778
+MD5sum: 4e462efe49097a6fe5f7a0699cc201d4
+SHA1: f16bbbc395ff09169d946b832152822f31967f24
+SHA256: a7ff4383a5cd8356144fbb136b5ca41006de34a90e59abad85621b592fd6cf32
+Section: System
+Homepage: https://cannathea.com/
+Description: Allow full file-system access over USB for all arm64 devices, especially useful for those on RootHide. by Shadow-
+Tag: purpose::daemon, role::enduser
+Author: saurik, Cannathea, i_82, Shadow-
+Depiction: https://cydia.akemi.ai/?page/com.cannathea.afc2d-arm64
+Name: Apple File Conduit "2" (RootHide)
+
 Package: com.crctdd.autocopyverify
 Version: 0.0.5
 Architecture: iphoneos-arm64
@@ -1671,42 +1694,6 @@ Section: Tweaks
 Description: 优化Safari浏览器网页，长按标签页按钮可打开设置。(支持iOS 15-17)
 Author: crctdd
 Name: Optimize Safari
-
-Package: com.crctdd.optimizesystem
-Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 456
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.doimty.fixrepairsystempower
-Filename: ./debs/com.crctdd.optimizesystem_0.0.1_iphoneos-arm64.deb
-Size: 55566
-MD5sum: ea22a8e3c608ea694cd45a31d7ebbf27
-SHA1: 3118ec92dc6c303320c607b9a01f0e29e351f706
-SHA256: 75e0806dc2c84e8b7e50da518cebf23ea7edb90a955814bed2db50a2ba4006dc
-Section: Tweaks
-Description: 各种优化 (支持iOS 15-17)
-Tag: supports::roothide
-Author: crctdd
-Name: Optimize System
-
-Package: com.crctdd.optimizesystem
-Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 456
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.doimty.fixrepairsystempower
-Filename: ./debs/com.crctdd.optimizesystem_0.0.1_iphoneos-arm64e.deb
-Size: 55732
-MD5sum: 92f7659041ab7f3a1b9488850bc3751b
-SHA1: 250723a40ab8eac1b11c3b068cc70801c7c807dd
-SHA256: a8626fdf9e0f1393a5122b0584ec6bfeba3de58000fe27ecc1a34d01e450107e
-Section: Tweaks
-Description: 各种优化 (支持iOS 15-17)
-Tag: supports::roothide
-Author: crctdd
-Name: Optimize System
 
 Package: com.crctdd.pyvideo
 Version: 0.0.7
