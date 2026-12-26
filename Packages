@@ -4602,6 +4602,66 @@ Description: MCP server for AI-driven iOS device control. Supports HID buttons, 
 Author: witchan
 Name: iOS MCP
 
+Package: dev.px86.encore-lite
+Version: 0.4.9
+Architecture: iphoneos-arm
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15391
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: ./debs/dev.px86.encore-lite_0.4.9_iphoneos-arm.deb
+Size: 2681180
+MD5sum: d8db65ddaafd8c54bda16f436641791b
+SHA1: 675a78d861beb8a8f5c677f0f447556816940146
+SHA256: 436703cee7ed63b15e70eb09bde6ff7820fb3f414f01b3ec42e595918a5ca99b
+Section: Tweaks
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.4.9
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15408
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: ./debs/dev.px86.encore-lite_0.4.9_iphoneos-arm64e.deb
+Size: 2686044
+MD5sum: f7a6af2b121360915935921b31a48200
+SHA1: d61934a04913ef56d87e3933ca89b456a7121000
+SHA256: 1730288426dfc566831e7fb7efb3ba5ef76f0c87f4a81bf534f0fb63f59b9a90
+Section: Tweaks
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.4.9
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15407
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: ./debs/dev.px86.encore-lite_0.4.9_iphoneos-arm64.deb
+Size: 2685776
+MD5sum: 651905bc470ba700820b453764f50fc5
+SHA1: 3503722809fbae4a3b2496c528fc0ad4de578477
+SHA256: 22acf1e1581e3f0f9335e5d3a532ff39abe8853bccafe7ebb3e02b6175000512
+Section: Tweaks
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
 Package: ellekit
 Version: 1.2
 Architecture: iphoneos-arm64e
