@@ -2221,6 +2221,38 @@ Description: (自用 上传越狱源仅备份) 终端切换Surge流量模式。�
 Author: crctdd
 Name: SurgeCTL
 
+Package: com.crctdd.tailscale-back-13p
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 148
+Depends: firmware (>= 15.0), firmware (<< 18.0), openssh-client
+Filename: ./debs/com.crctdd.tailscale-back-13p_0.0.1_iphoneos-arm64e.deb
+Size: 13388
+MD5sum: 68f79e058d8f3b8490e771dd65666d16
+SHA1: 7fa09f168030a6dfdc19ee7cad2c154a93cd0368
+SHA256: a0d5c480939c2d258d5ee0451b2822902584945eafe40bb6aeff893ceadd82d0
+Section: Utilities
+Description: 让 Mac 随时能 SSH 到 iPhone 13 Pro。开机自启动并保持一条反向 SSH 隧道 (Mac 127.0.0.1:2223 → 手机 22)，绕过 Surge Tailscale 无法入站的限制。每15秒心跳一次，断线或切换 Wi‑Fi/蜂窝/开关Surge 后自动重连；无设置项。终端命令：开启 tsback on / 关闭 tsback off / 查询 tsback cx。(仅作者自用，上传越狱源仅做备份，其他人勿下载)
+Author: crctdd
+Name: Tailscale Back (13p)
+
+Package: com.crctdd.tailscale-back-14pm
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 148
+Depends: firmware (>= 15.0), firmware (<< 18.0), openssh-client
+Filename: ./debs/com.crctdd.tailscale-back-14pm_0.0.1_iphoneos-arm64e.deb
+Size: 13370
+MD5sum: 18d224b8a299c3fa8731ee8f9051ca62
+SHA1: 23968546f1af329d123c410e54c143475a3044e1
+SHA256: 009c8828bcb6190dc7fe1218a63c7a0c8af94b504b445f3232a7261575db1cf6
+Section: Utilities
+Description: 让 Mac 随时能 SSH 到 iPhone 14 ProMax。开机自启动并保持一条反向 SSH 隧道 (Mac 127.0.0.1:2222 → 手机 22)，绕过 Surge Tailscale 无法入站的限制。每15秒心跳一次，断线或切换 Wi‑Fi/蜂窝/开关Surge 后自动重连；无设置项。终端命令：开启 tsback on / 关闭 tsback off / 查询 tsback cx。(仅作者自用，上传越狱源仅做备份，其他人勿下载)
+Author: crctdd
+Name: Tailscale Back (14pm)
+
 Package: com.crctdd.tailscale-zh
 Version: 0.0.1
 Architecture: iphoneos-arm64e
