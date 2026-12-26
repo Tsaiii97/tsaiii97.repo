@@ -54,17 +54,3 @@ jobs:
           # 使用 PAT 进行身份验证
           git remote set-url origin https://x-access-token:${PAT_TOKEN}@github.com/${GITHUB_REPOSITORY}.git
           git push origin main  # 根据实际分支名称修改，例如 main 或 master
-
-      - name: Download remove_all_actions
-        if: success()
-        run: |
-          sudo curl -L -o '/usr/bin/remove_all_actions' 'https://raw.githubusercontent.com/invalidunit/action/main/remove_all_actions'
-          sudo chmod -R 0755 '/usr/bin/remove_all_actions'
-
-      - name: Remove All Old Actions
-        if: success()
-        env:
-          GITHUB_TOKEN: ${{ secrets.PAT_TOKEN }}  # 使用 PAT 替代默认的 GITHUB_TOKEN
-          GH_REPO: ${{ github.repository }}
-        run: |
-          remove_all_actions
