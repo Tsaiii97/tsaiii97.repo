@@ -3839,6 +3839,54 @@ Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validati
 Author: iCraze
 Name: BoringSSLCertFix
 
+Package: com.icraze.fuckoffairdrop
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.icraze.fuckoffairdrop_1.0_iphoneos-arm.deb
+Size: 2572
+MD5sum: 2b51eaee2038ae07b37d2a208a6f0815
+SHA1: c4df2a3455ce1cebe97d2c225aa7970239e50937
+SHA256: 3183a9f16c11bf5c9d41c6a8a60abd7214a73fc0fff49d6671731fa3fa28fac2
+Section: Tweaks
+Description: Stop AirDrop from automatically installing .ipa files
+Author: iCraze
+Name: Fuck Off AirDrop
+
+Package: com.icraze.fuckoffairdrop
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.icraze.fuckoffairdrop_1.0_iphoneos-arm64e.deb
+Size: 2874
+MD5sum: 51dd62db38d427b833a07f9bc9991d05
+SHA1: 1d90b10189940a59b62b6043a65147969610d29f
+SHA256: 8bf600f7e2f34b657cb0b4d6e30d16ad99384e1edd577f951c27bdaecf97f5c8
+Section: Tweaks
+Description: Stop AirDrop from automatically installing .ipa files
+Author: iCraze
+Name: Fuck Off AirDrop
+
+Package: com.icraze.fuckoffairdrop
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.icraze.fuckoffairdrop_1.0_iphoneos-arm64.deb
+Size: 2656
+MD5sum: 359ff2c8439d811274f3cddd099a15a2
+SHA1: 6140eec5f9fa1137b56fc958834188435d77c4e4
+SHA256: d601c4342f096834401ef3e58bd6306df034e16df9aa231a93b74ef1f1b22b52
+Section: Tweaks
+Description: Stop AirDrop from automatically installing .ipa files
+Author: iCraze
+Name: Fuck Off AirDrop
+
 Package: com.icraze.mobilebackupfix
 Version: 1.0
 Architecture: iphoneos-arm64e
@@ -3886,6 +3934,102 @@ Section: Tweaks
 Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
 Author: iCraze
 Name: MobileBackupFix
+
+Package: com.icraze.nosettingsads
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.icraze.nosettingsads_1.0_iphoneos-arm.deb
+Size: 3970
+MD5sum: c1692489e2e5378ea7c7a038754c52b8
+SHA1: cc89c4fdc0419c4d7077c2a5127b8da5e77121a3
+SHA256: bdaa0bcf0dfcf75934ff513940c5006817746f5eb956a1eaed73e2085d15c50d
+Section: Tweaks
+Description: Remove iCloud ads from the Settings app
+Author: iCraze
+Name: NoSettingsAds
+
+Package: com.icraze.nosettingsads
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.icraze.nosettingsads_1.0_iphoneos-arm64e.deb
+Size: 3678
+MD5sum: 1e483689f30e84b5917a704411578831
+SHA1: 76bf5e4c8b7409de997787a56cdfcbd37b0fc5cb
+SHA256: 5b7be06b8e09d15ca261cf133ffb49edd032b5fef28db3df2aca0a3dae53c7c2
+Section: Tweaks
+Description: Remove iCloud ads from the Settings app
+Author: iCraze
+Name: NoSettingsAds
+
+Package: com.icraze.nosettingsads
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.icraze.nosettingsads_1.0_iphoneos-arm64.deb
+Size: 4054
+MD5sum: d0c91ae5696aedeca8588844a7404959
+SHA1: 8a155fdc72f128db3850c5c2c28ee4f949c39c37
+SHA256: df6ee8471aa2e52d56dc7dd5aa96620c82eccb48198f12c3ccaceb0c3e26fa04
+Section: Tweaks
+Description: Remove iCloud ads from the Settings app
+Author: iCraze
+Name: NoSettingsAds
+
+Package: com.icraze.notitapdelay
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.icraze.notitapdelay_1.0_iphoneos-arm64e.deb
+Size: 3798
+MD5sum: cdf5522c5da8990d7b512de7c3a960e9
+SHA1: 48b641ecee2a105e451f2dd64b73506b8c188e16
+SHA256: 9262a9d7b3f2d63613f4c4601e9757fa4e1a86f2f2a23a97ee0ba53c284d8afc
+Section: Tweaks
+Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
+Author: iCraze
+Name: NotiTapDelay
+
+Package: com.icraze.notitapdelay
+Version: 1.2
+Architecture: iphoneos-arm
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.icraze.notitapdelay_1.2_iphoneos-arm.deb
+Size: 3962
+MD5sum: 68f57f894fd93c95bb13fe81ac0bc6f0
+SHA1: e0e3e65b097d26bbf79b8ff8ee92faf16d390923
+SHA256: e185df6c2b8df7260180330bf30b3467e9d57af3cf7ef4c0d533b09dabcc6622
+Section: Tweaks
+Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
+Author: iCraze
+Name: NotiTapDelay
+
+Package: com.icraze.notitapdelay
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.icraze.notitapdelay_1.2_iphoneos-arm64.deb
+Size: 4054
+MD5sum: fc5b31bd6c5e669eb415e4ad2ab6e831
+SHA1: f673757570264b7f22da574924f2dbc96825776f
+SHA256: c05817f5cbf2d19a13c1700fc3e003d809ff2d9d7b38619649e06b6486008c78
+Section: Tweaks
+Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
+Author: iCraze
+Name: NotiTapDelay
 
 Package: com.iosdump.memorycontrol
 Version: 1.3
@@ -4860,6 +5004,44 @@ Section: Tweaks
 Description: MCP server for AI-driven iOS device control. Supports HID buttons, touch, screenshots, clipboard, app management, accessibility tree, and text input.
 Author: witchan
 Name: iOS MCP
+
+Package: cz.kolbi.appenumguard
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: Kolbicz
+Installed-Size: 168
+Depends: firmware (>= 15.0), firmware (<< 18.5)
+Conflicts: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Replaces: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Provides: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Filename: ./debs/cz.kolbi.appenumguard_1.2_iphoneos-arm64.deb
+Size: 4262
+MD5sum: b175e1b0e0c7a280685e75be68a6c34d
+SHA1: dcf52cddd537b429da6ec20e88361093c74e9a13
+SHA256: f416d9b7db95c566312f65d590a9a919124dd195d6fe8d2118287b11a76f34da
+Section: Tweaks
+Description: SpringBoard-side mitigation for CVE-2025-31207 on rootless and rootHide jailbreaks.
+Author: Kolbicz
+Name: AppEnumGuard
+
+Package: cz.kolbi.appenumguard
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: Kolbicz
+Installed-Size: 72
+Depends: firmware (>= 15.0), firmware (<< 18.5)
+Conflicts: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Replaces: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Provides: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Filename: ./debs/cz.kolbi.appenumguard_1.2_iphoneos-arm64e.deb
+Size: 3454
+MD5sum: d4c47d024f6d15e94a7f2a3391ef35bb
+SHA1: eade2a1f5439ca34b59b54eaf32c48c81b6e3ef5
+SHA256: 677d5c336a3d5ffab42c475677af85b53531133745d1e4345586aa9fef0c17e8
+Section: Tweaks
+Description: SpringBoard-side mitigation for CVE-2025-31207 on rootless and rootHide jailbreaks.
+Author: Kolbicz
+Name: AppEnumGuard
 
 Package: dev.px86.encore-lite
 Version: 0.4.9
