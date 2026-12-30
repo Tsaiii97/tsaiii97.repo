@@ -2330,6 +2330,41 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 Name: SiriProMax
 
+Package: com.crctdd.siripromax
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 7336
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.3_iphoneos-arm64.deb
+Size: 1387338
+MD5sum: e31a0d6765f1c3fb1de88d26eae0c0bf
+SHA1: e8cd1447a5c9a3e033b0ca82c01139ae72eba122
+SHA256: 7440c326f79a04ba171262f29e1e9314abb3c1993f41458dedd0eea98a1fd33d
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
+Package: com.crctdd.siripromax
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 7336
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.3_iphoneos-arm64e.deb
+Size: 1389482
+MD5sum: 29e89dacc6cc62c891ccd6cba3cc841a
+SHA1: d267aa2e7f8480e2d56683aea20496e2bf8adafb
+SHA256: 6126b8345e0264fac20f1a76c34070d306c430673ab6c7ead5626881d200f9d1
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
 Package: com.crctdd.stayalivelite
 Version: 0.4.3
 Architecture: iphoneos-arm64e
@@ -5303,6 +5338,72 @@ Size: 7798068
 MD5sum: bb6087dae8cb74a7db79bbdd9f991056
 SHA1: c560f0c945e45168f09370db800cca42139ba0fb
 SHA256: a80331d7b5187e110d2c6bc4c7d8b3f405684f196a5c1ff142d46bc1aee186f2
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.6
+Architecture: iphoneos-arm
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 49862
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.6_iphoneos-arm.deb
+Size: 8004696
+MD5sum: ddbfb5c4a503e7b942ddb7295055f8b6
+SHA1: e7f1dd0ff0691c9f3baec5f9b399b744f29d77a5
+SHA256: aa4c9fb004906517028fab86cb0fa1cafc99fcf52c9be1e20a6362657d7b661d
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.6
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78271
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.6_iphoneos-arm64.deb
+Size: 10164584
+MD5sum: f0c8ce9f33ae99b09fa6ed71c2b24968
+SHA1: ca28c440056d8cfcb419fb49a49132edbd0fc7e4
+SHA256: d5580bddc73b864e603ec265543c8c2c407d4f77f5938a240624d0c715514897
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.6
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78272
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.6_iphoneos-arm64e.deb
+Size: 10168760
+MD5sum: 920c3f55430136561a6d1d8a44206e37
+SHA1: 1767b9e27f9cbcd787136ff3a1df6b755f1541a8
+SHA256: 335253e2ddfc013a51a037dfacca04f559ab0584a19e3cf3119376e0bd9a139a
 Section: Tweaks
 Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
