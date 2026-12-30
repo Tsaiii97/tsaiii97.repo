@@ -2225,6 +2225,41 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 Name: SiriProMax
 
+Package: com.crctdd.siripromax
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 7272
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.2_iphoneos-arm64.deb
+Size: 1380252
+MD5sum: df20c9121d2ad0a25ce1b355e389d264
+SHA1: 8b7549e06b4c9d54bf093a5717ee7883c6e62999
+SHA256: a94381fdf31669517c76defefc37d2a3995189f2cb6ad897c2ae10bef0650333
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
+Package: com.crctdd.siripromax
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 7272
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.2_iphoneos-arm64e.deb
+Size: 1381900
+MD5sum: 1f7fd3634197c869c8d47173ee5c22c5
+SHA1: 5284dffede7a243097117e5e19fb45e358a75973
+SHA256: 33180d16a65de6061cc9cb5bd07ebcd6cab1d4e790570b649e7b9701e2f5cb3b
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
 Package: com.crctdd.stayalivelite
 Version: 0.4.3
 Architecture: iphoneos-arm64e
@@ -4018,54 +4053,6 @@ Description: Remove iCloud ads from the Settings app
 Author: iCraze
 Name: NoSettingsAds
 
-Package: com.icraze.notitapdelay
-Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: iCraze
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.icraze.notitapdelay_1.0_iphoneos-arm64e.deb
-Size: 3798
-MD5sum: cdf5522c5da8990d7b512de7c3a960e9
-SHA1: 48b641ecee2a105e451f2dd64b73506b8c188e16
-SHA256: 9262a9d7b3f2d63613f4c4601e9757fa4e1a86f2f2a23a97ee0ba53c284d8afc
-Section: Tweaks
-Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
-Author: iCraze
-Name: NotiTapDelay
-
-Package: com.icraze.notitapdelay
-Version: 1.2
-Architecture: iphoneos-arm
-Maintainer: iCraze
-Installed-Size: 136
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.icraze.notitapdelay_1.2_iphoneos-arm.deb
-Size: 3962
-MD5sum: 68f57f894fd93c95bb13fe81ac0bc6f0
-SHA1: e0e3e65b097d26bbf79b8ff8ee92faf16d390923
-SHA256: e185df6c2b8df7260180330bf30b3467e9d57af3cf7ef4c0d533b09dabcc6622
-Section: Tweaks
-Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
-Author: iCraze
-Name: NotiTapDelay
-
-Package: com.icraze.notitapdelay
-Version: 1.2
-Architecture: iphoneos-arm64
-Maintainer: iCraze
-Installed-Size: 136
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.icraze.notitapdelay_1.2_iphoneos-arm64.deb
-Size: 4054
-MD5sum: fc5b31bd6c5e669eb415e4ad2ab6e831
-SHA1: f673757570264b7f22da574924f2dbc96825776f
-SHA256: c05817f5cbf2d19a13c1700fc3e003d809ff2d9d7b38619649e06b6486008c78
-Section: Tweaks
-Description: Disable tapping notification banners for the first 0.5 seconds of it appearing. This helps avoid accidental clicks.
-Author: iCraze
-Name: NotiTapDelay
-
 Package: com.iosdump.memorycontrol
 Version: 1.3
 Architecture: iphoneos-arm
@@ -4735,6 +4722,25 @@ Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This v
 Author: TIGI Software
 Name: Filza File Manager 64-bit
 
+Package: com.tsangbaby.dragenablerx
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: Tsangbaby
+Installed-Size: 772
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: xyz.skitty.dragenabler, com.tsangbaby.dragenabler
+Replaces: com.tsangbaby.dragenabler
+Provides: com.tsangbaby.dragenabler
+Filename: ./debs/com.tsangbaby.dragenablerx_1.0.3_iphoneos-arm64e.deb
+Size: 168092
+MD5sum: d1aef43678d2c11c5822247dbe20ea9f
+SHA1: d8b767493f66fdb00094b4897a5812af284c0c79
+SHA256: 6d82fee10be5692d0e556d88cd04913e55d05f32061399db84f49b241e5844c9
+Section: Tweaks
+Description: 微信 / QQ 拖放增强：长按聊天里的文字、表情、文件拖到其他 App；把相册、Safari、文件里的图片、文字、视频拖进聊天发送；全屏查看图片和视频也能直接拖出。支持 iOS 15 及以上，RootHide / Rootless。
+Author: Tsangbaby
+Name: DragEnablerX
+
 Package: com.tsangbaby.merrychristmas
 Version: 0.4.2
 Architecture: iphoneos-arm64e
@@ -5079,39 +5085,21 @@ Author: Kolbicz
 Name: AppEnumGuard
 
 Package: dev.px86.encore-lite
-Version: 0.4.9
-Architecture: iphoneos-arm
-Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Installed-Size: 15391
-Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Filename: ./debs/dev.px86.encore-lite_0.4.9_iphoneos-arm.deb
-Size: 2681180
-MD5sum: d8db65ddaafd8c54bda16f436641791b
-SHA1: 675a78d861beb8a8f5c677f0f447556816940146
-SHA256: 436703cee7ed63b15e70eb09bde6ff7820fb3f414f01b3ec42e595918a5ca99b
-Section: Tweaks
-Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
- Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
- then adapts it on the phone so it opens. This takes a moment after each
- install or update, and opening the app before that says so. Not every app
- works.
-Author: px86
-Name: Encore Lite
-
-Package: dev.px86.encore-lite
-Version: 0.4.9
+Version: 0.6.5
 Architecture: iphoneos-arm64e
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Installed-Size: 15408
-Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Filename: ./debs/dev.px86.encore-lite_0.4.9_iphoneos-arm64e.deb
-Size: 2686044
-MD5sum: f7a6af2b121360915935921b31a48200
-SHA1: d61934a04913ef56d87e3933ca89b456a7121000
-SHA256: 1730288426dfc566831e7fb7efb3ba5ef76f0c87f4a81bf534f0fb63f59b9a90
+Installed-Size: 76294
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.5_iphoneos-arm64e.deb
+Size: 9913496
+MD5sum: b5703e92e00a3f55bbeb188f82974f85
+SHA1: 9b6e9a22fc82d87777c8039c97982e79ca790104
+SHA256: a2390f23c4713cbd62238b337966de29dc70cc24e8853cb60b60c7fd1ee89ac8
 Section: Tweaks
-Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
- Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
@@ -5119,19 +5107,43 @@ Author: px86
 Name: Encore Lite
 
 Package: dev.px86.encore-lite
-Version: 0.4.9
+Version: 0.6.5
 Architecture: iphoneos-arm64
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Installed-Size: 15407
-Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Filename: ./debs/dev.px86.encore-lite_0.4.9_iphoneos-arm64.deb
-Size: 2685776
-MD5sum: 651905bc470ba700820b453764f50fc5
-SHA1: 3503722809fbae4a3b2496c528fc0ad4de578477
-SHA256: 22acf1e1581e3f0f9335e5d3a532ff39abe8853bccafe7ebb3e02b6175000512
+Installed-Size: 76293
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.5_iphoneos-arm64.deb
+Size: 9904452
+MD5sum: 484109a2447fef0faef64e418ac7cf30
+SHA1: 27bb2b01ee6cfaa4f9719a5e86657e80ab687946
+SHA256: a4a3f9f18be49f53db31d6202fee887821b85d0be4febfe09fffdc48b48b355c
 Section: Tweaks
-Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
- Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.5
+Architecture: iphoneos-arm
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 48145
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.5_iphoneos-arm.deb
+Size: 7798068
+MD5sum: bb6087dae8cb74a7db79bbdd9f991056
+SHA1: c560f0c945e45168f09370db800cca42139ba0fb
+SHA256: a80331d7b5187e110d2c6bc4c7d8b3f405684f196a5c1ff142d46bc1aee186f2
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
