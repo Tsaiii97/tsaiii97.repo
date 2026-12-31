@@ -1210,6 +1210,41 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
 Name: HideIsland
 
+Package: com.crctdd.hideisland
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 876
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
+Filename: ./debs/com.crctdd.hideisland_0.0.3_iphoneos-arm64.deb
+Size: 148404
+MD5sum: e92427acdb08cb7699d4508abd2ce1f6
+SHA1: 36d9906dc5e656eec3d74cb8e805e1a378dbf02c
+SHA256: a8143ec85277c0cb5e602c4dfce207e01576d42a23dd578786fbb41befc4c830
+Section: Tweaks
+Description: 禁止上岛。(支持iOS 16-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
+Name: HideIsland
+
+Package: com.crctdd.hideisland
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 876
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
+Filename: ./debs/com.crctdd.hideisland_0.0.3_iphoneos-arm64e.deb
+Size: 148588
+MD5sum: e181ce6470475fae1f4960e2b772f654
+SHA1: e6a8d8f83d53afc39a79960a030f9a93a405d505
+SHA256: 80ba3f50e98d2a603612dbe8c28adaec32693e3d4e6f61871b16d156fa5718a0
+Section: Tweaks
+Description: 禁止上岛。(支持iOS 16-17)
+Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
+Name: HideIsland
+
 Package: com.crctdd.icon105
 Version: 0.0.1
 Architecture: iphoneos-arm64e
@@ -2361,6 +2396,41 @@ SHA256: 6126b8345e0264fac20f1a76c34070d306c430673ab6c7ead5626881d200f9d1
 Section: Tweaks
 Description: 让Siri接入AI (支持iOS 15-17)
 Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
+Package: com.crctdd.siripromax
+Version: 1.0.5
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 8120
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.5_iphoneos-arm64e.deb
+Size: 1539852
+MD5sum: 53eeacacf6af6793deebcf098fb4f4b7
+SHA1: e6b0d48ec07a26ca9c6e225eccf66625b923d452
+SHA256: 4684d43e4d90d50bbd00b4db151bdf613af722dffd22d29a4f2bba3da0fb3875
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
+Package: com.crctdd.siripromax
+Version: 1.0.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 8120
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.5_iphoneos-arm64.deb
+Size: 1541248
+MD5sum: 028ebd59dc4be5a23c19c9a36de8fe25
+SHA1: 4717ec101feb385df70a82c5afd805826b2a9e06
+SHA256: d34da87f5a90393b3afb165fbbd4f987c3f84e10f28c1fa9955c836d6cdfe7c3
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
 Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 Name: SiriProMax
