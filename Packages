@@ -5717,6 +5717,24 @@ Description: Optional process and tweak configuration for libhooker on RootHide 
 Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 Name: libhooker Configurator
 
+Package: org.coolstar.libhooker-configurator
+Version: 1.6.3.7
+Architecture: iphoneos-arm64e
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.7.1)
+Filename: ./debs/org.coolstar.libhooker-configurator_1.6.3.7_iphoneos-arm64e.deb
+Size: 788844
+MD5sum: 45baa0b98de1eddee2d1188d9af94cf3
+SHA1: 504884949162d6a912c5be1dbab7d442cc682c87
+SHA256: 497ca07a5c5b1680bfbeab2e0b60d659b084bf5f46100083847da9057634f116
+Section: Tweaks
+Priority: optional
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
+Name: libhooker Configurator
+
 Package: org.coolstar.sileo
 Version: 2.5.1-15
 Architecture: iphoneos-arm64e
