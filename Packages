@@ -107,24 +107,6 @@ Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.stopautolaunchapps
 
 Package: codes.aurora.kayoko
 Version: 3.6.1
-Architecture: iphoneos-arm64e
-Maintainer: Lessica <82flex@gmail.com>
-Installed-Size: 1212
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
-Filename: ./debs/codes.aurora.kayoko_3.6.1_iphoneos-arm64e.deb
-Size: 167598
-MD5sum: 06f9fc29f8b046fbfa3e7aacb3601f08
-SHA1: 99642e823819e4486227bc70954dc6cb956145f4
-SHA256: 319e67bc3af1e573851282a0ace5532e4fe4435904ab4befb78f49a40889b4e9
-Section: Tweaks
-Description: Clipboard manager for iOS.
-Author: Alexandra Aurora Göttlicher
-Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
-Name: Hello Kayoko
-Sileodepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
-
-Package: codes.aurora.kayoko
-Version: 3.6.1
 Architecture: iphoneos-arm64
 Maintainer: Lessica <82flex@gmail.com>
 Installed-Size: 1228
@@ -141,21 +123,23 @@ Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
 Name: Hello Kayoko
 Sileodepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
 
-Package: com.0xkuj.3dappversionspoofer
-Version: 2.0.3
+Package: codes.aurora.kayoko
+Version: 3.6.1
 Architecture: iphoneos-arm64e
-Maintainer: 0xkuj
-Installed-Size: 432
-Depends: firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.0xkuj.3dappversionspoofer_2.0.3_iphoneos-arm64e.deb
-Size: 34308
-MD5sum: 33cc1a855ac9dd13e3e4de3de53792f6
-SHA1: a5a3807238fa1b530362e8eebd93ec086acdcdd0
-SHA256: 4d97b9b76ee13acee03b4b8d2e27f80440097dc62d84c9ccdcbadc053f60cb32
+Maintainer: Lessica <82flex@gmail.com>
+Installed-Size: 1212
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Filename: ./debs/codes.aurora.kayoko_3.6.1_iphoneos-arm64e.deb
+Size: 167598
+MD5sum: 06f9fc29f8b046fbfa3e7aacb3601f08
+SHA1: 99642e823819e4486227bc70954dc6cb956145f4
+SHA256: 319e67bc3af1e573851282a0ace5532e4fe4435904ab4befb78f49a40889b4e9
 Section: Tweaks
-Description: A tweak to add app spoofing capabilities right from your 3D menu and prefs
-Author: 0xkuj
-Name: 3DAppVersionSpoofer
+Description: Clipboard manager for iOS.
+Author: Alexandra Aurora Göttlicher
+Icon: https://apt.002599.xyz/web/icon/codes.aurora.kayoko.png
+Name: Hello Kayoko
+Sileodepiction: https://apt.002599.xyz/web/codes.aurora.kayoko
 
 Package: com.0xkuj.3dappversionspoofer
 Version: 2.0.3
@@ -168,6 +152,22 @@ Size: 33974
 MD5sum: 5ab2756eb57100376f62dc7ca6e23cd5
 SHA1: 76b38b0970fd2dcad808e5e66263c4eceef0a66d
 SHA256: c6a8ecc2a40c9d8affbfed0bee5e6c8967488812f328bd732264beaa27e93d05
+Section: Tweaks
+Description: A tweak to add app spoofing capabilities right from your 3D menu and prefs
+Author: 0xkuj
+Name: 3DAppVersionSpoofer
+
+Package: com.0xkuj.3dappversionspoofer
+Version: 2.0.3
+Architecture: iphoneos-arm64e
+Maintainer: 0xkuj
+Installed-Size: 432
+Depends: firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.0xkuj.3dappversionspoofer_2.0.3_iphoneos-arm64e.deb
+Size: 34308
+MD5sum: 33cc1a855ac9dd13e3e4de3de53792f6
+SHA1: a5a3807238fa1b530362e8eebd93ec086acdcdd0
+SHA256: 4d97b9b76ee13acee03b4b8d2e27f80440097dc62d84c9ccdcbadc053f60cb32
 Section: Tweaks
 Description: A tweak to add app spoofing capabilities right from your 3D menu and prefs
 Author: 0xkuj
@@ -247,22 +247,6 @@ Name: Apple File Conduit "2" (RootHide)
 
 Package: com.crctdd.audioboost
 Version: 0.0.2
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 1252
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.audioboost_0.0.2_iphoneos-arm64.deb
-Size: 236366
-MD5sum: e76ed5a18ee929c8e15e8c72a3e76a65
-SHA1: 77826eae0caeace45bd22da18523477ba1554e6e
-SHA256: f26a96422f65b22c08a72afb82d12816ba3e1b38acb469bac3c0c714b8b0c182
-Section: Tweaks
-Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
-Author: crctdd
-Name: AudioBoost
-
-Package: com.crctdd.audioboost
-Version: 0.0.2
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 1252
@@ -275,6 +259,22 @@ SHA256: 92afc0d794367d338fc85385a384801f85b9479fbaa0bb20ba3d999efc2bd130
 Section: Tweaks
 Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
 Tag: supports::roothide
+Author: crctdd
+Name: AudioBoost
+
+Package: com.crctdd.audioboost
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.audioboost_0.0.2_iphoneos-arm64.deb
+Size: 236366
+MD5sum: e76ed5a18ee929c8e15e8c72a3e76a65
+SHA1: 77826eae0caeace45bd22da18523477ba1554e6e
+SHA256: f26a96422f65b22c08a72afb82d12816ba3e1b38acb469bac3c0c714b8b0c182
+Section: Tweaks
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
 Author: crctdd
 Name: AudioBoost
 
@@ -313,6 +313,22 @@ Name: AudioBoost
 
 Package: com.crctdd.audioboost
 Version: 0.0.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.audioboost_0.0.5_iphoneos-arm64.deb
+Size: 241108
+MD5sum: ea063dcdca7fdcb50963545c8ce664b0
+SHA1: ff05b3659af74d5b2e441c9cdc21593eeed9d1af
+SHA256: 34a75ff85c03412fb4d82d9e5b4cae5a2d48d4c53cbf7db54bec3fe2387ca50f
+Section: Tweaks
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Author: crctdd
+Name: AudioBoost
+
+Package: com.crctdd.audioboost
+Version: 0.0.5
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 1252
@@ -325,22 +341,6 @@ SHA256: e6783f02ecf43e0c243b4f6fe18d78d258bd3be03d0b0ef68b82b4d6ccd13f54
 Section: Tweaks
 Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
 Tag: supports::roothide
-Author: crctdd
-Name: AudioBoost
-
-Package: com.crctdd.audioboost
-Version: 0.0.5
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 1252
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.audioboost_0.0.5_iphoneos-arm64.deb
-Size: 241108
-MD5sum: ea063dcdca7fdcb50963545c8ce664b0
-SHA1: ff05b3659af74d5b2e441c9cdc21593eeed9d1af
-SHA256: 34a75ff85c03412fb4d82d9e5b4cae5a2d48d4c53cbf7db54bec3fe2387ca50f
-Section: Tweaks
-Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
 Author: crctdd
 Name: AudioBoost
 
@@ -378,22 +378,6 @@ Name: Auto Copy Verify
 
 Package: com.crctdd.bluetoothactive
 Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 92
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.bluetoothactive_0.0.1_iphoneos-arm64e.deb
-Size: 7204
-MD5sum: c3d3e90f35b8637624a3967894c16bee
-SHA1: b0573290662dea33970b382593b47ed4652fda03
-SHA256: 94d1f8041085ef0178b6217086a8b1d3540397bfd3b0b0b5befbddab0b28af81
-Section: Tweaks
-Description: 增强蓝牙活跃性；无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: BluetoothActive
-
-Package: com.crctdd.bluetoothactive
-Version: 0.0.1
 Architecture: iphoneos-arm64
 Maintainer: crctdd
 Installed-Size: 204
@@ -403,6 +387,22 @@ Size: 9132
 MD5sum: fc26572722744d172340c198ae216987
 SHA1: aed29c7af9887710f572cb7c01dd59842d8af9d1
 SHA256: f86ca11a74d999a09d48f1aac9d00880ce9e0ec534ad2c4e9d3b85a8cc86b545
+Section: Tweaks
+Description: 增强蓝牙活跃性；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: BluetoothActive
+
+Package: com.crctdd.bluetoothactive
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 92
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.bluetoothactive_0.0.1_iphoneos-arm64e.deb
+Size: 7204
+MD5sum: c3d3e90f35b8637624a3967894c16bee
+SHA1: b0573290662dea33970b382593b47ed4652fda03
+SHA256: 94d1f8041085ef0178b6217086a8b1d3540397bfd3b0b0b5befbddab0b28af81
 Section: Tweaks
 Description: 增强蓝牙活跃性；无设置项。(支持iOS 15-17)
 Author: crctdd
@@ -622,23 +622,6 @@ Name: Crane Drop Down
 
 Package: com.crctdd.dasx
 Version: 0.0.5
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 200
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Conflicts: cn.zqbb.stopautolaunchapps
-Filename: ./debs/com.crctdd.dasx_0.0.5_iphoneos-arm64.deb
-Size: 6756
-MD5sum: 2126a27cb7cb039ad51438e420acc763
-SHA1: facbdc868ef150fe7149b86c8b80174645d504de
-SHA256: cb868151f8f0453dd3ec765189e420bbe1bd453579f614969ef35d4dbcfd5017
-Section: Tweaks
-Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: DasX
-
-Package: com.crctdd.dasx
-Version: 0.0.5
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 200
@@ -649,6 +632,23 @@ Size: 6700
 MD5sum: a6e15d515c98aec87c498287626f654c
 SHA1: 703566172416323654df3c31344e350d23e5b009
 SHA256: 92a021d35e4addd4b9d623bda68ce725db20ba8dda2b2edc433c8634b8cc89a4
+Section: Tweaks
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: DasX
+
+Package: com.crctdd.dasx
+Version: 0.0.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 200
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Filename: ./debs/com.crctdd.dasx_0.0.5_iphoneos-arm64.deb
+Size: 6756
+MD5sum: 2126a27cb7cb039ad51438e420acc763
+SHA1: facbdc868ef150fe7149b86c8b80174645d504de
+SHA256: cb868151f8f0453dd3ec765189e420bbe1bd453579f614969ef35d4dbcfd5017
 Section: Tweaks
 Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
 Author: crctdd
@@ -688,22 +688,6 @@ Name: 快速清除通话短信记录
 
 Package: com.crctdd.detent
 Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 468
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.ccsupport
-Filename: ./debs/com.crctdd.detent_0.0.1_iphoneos-arm64.deb
-Size: 53518
-MD5sum: 5795d41692212d179d1106464326d4c5
-SHA1: a7299e28fef646a4d914bc74c3bb7ba120430b94
-SHA256: 919ece8381cc452bf62ecb0f3aaf94d711a570e2274427d1d7e4925b3f0fc9bc
-Section: Tweaks
-Description: 控制中心增加铃声模块、参数百分比、震动；无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: Detent
-
-Package: com.crctdd.detent
-Version: 0.0.1
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 468
@@ -718,21 +702,21 @@ Description: 控制中心增加铃声模块、参数百分比、震动；无设�
 Author: crctdd
 Name: Detent
 
-Package: com.crctdd.device-privacy
+Package: com.crctdd.detent
 Version: 0.0.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 208
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: ./debs/com.crctdd.device-privacy_0.0.1_iphoneos-arm64e.deb
-Size: 17960
-MD5sum: c1a49f3c367a003b4f0be27dc776b05c
-SHA1: 719927f9ed18bf71b7d0a488ed17b3c58d9f3279
-SHA256: 4e3c0936e54e73559d21fc85a6e5a97f3fab30e4fa35206e2f6c58e6864b8592
+Installed-Size: 468
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0), com.opa334.ccsupport
+Filename: ./debs/com.crctdd.detent_0.0.1_iphoneos-arm64.deb
+Size: 53518
+MD5sum: 5795d41692212d179d1106464326d4c5
+SHA1: a7299e28fef646a4d914bc74c3bb7ba120430b94
+SHA256: 919ece8381cc452bf62ecb0f3aaf94d711a570e2274427d1d7e4925b3f0fc9bc
 Section: Tweaks
-Description: 默认隐藏 设置-通用-关于本机 序列号 / 无线局域网地址 / 蓝牙 / IMEI / ICCID，单击条目恢复显示；无设置项。(支持iOS 15-17)
+Description: 控制中心增加铃声模块、参数百分比、震动；无设置项。(支持iOS 15-17)
 Author: crctdd
-Name: Device Privacy
+Name: Detent
 
 Package: com.crctdd.device-privacy
 Version: 0.0.1
@@ -750,21 +734,21 @@ Description: 默认隐藏 设置-通用-关于本机 序列号 / 无线局域网
 Author: crctdd
 Name: Device Privacy
 
-Package: com.crctdd.disablecallpop
+Package: com.crctdd.device-privacy
 Version: 0.0.1
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
-Installed-Size: 88
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.disablecallpop_0.0.1_iphoneos-arm64e.deb
-Size: 3266
-MD5sum: e10f15a2d46972af2975b18a36892027
-SHA1: 9bcf9fed1ae1eed754793b80b870dcc080bf579e
-SHA256: 3768c56e6504c32c4bc78ac12fade2524c84f8357a6dc3b6977980e0144bd138
+Installed-Size: 208
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: ./debs/com.crctdd.device-privacy_0.0.1_iphoneos-arm64e.deb
+Size: 17960
+MD5sum: c1a49f3c367a003b4f0be27dc776b05c
+SHA1: 719927f9ed18bf71b7d0a488ed17b3c58d9f3279
+SHA256: 4e3c0936e54e73559d21fc85a6e5a97f3fab30e4fa35206e2f6c58e6864b8592
 Section: Tweaks
-Description: 禁用闪信弹窗通知；无设置项。(支持iOS 15-17)
+Description: 默认隐藏 设置-通用-关于本机 序列号 / 无线局域网地址 / 蓝牙 / IMEI / ICCID，单击条目恢复显示；无设置项。(支持iOS 15-17)
 Author: crctdd
-Name: Disable CallPoP
+Name: Device Privacy
 
 Package: com.crctdd.disablecallpop
 Version: 0.0.1
@@ -777,6 +761,22 @@ Size: 4024
 MD5sum: 1d0dfa85e9129e9d6a50b831fa74a374
 SHA1: ad9d46ec8cf02fb02984dad81d75f33d49630b3c
 SHA256: e76704cfb5b6bad41be51c8fa1e9e4cc9b862f0173dd706b8d9c040b8f345727
+Section: Tweaks
+Description: 禁用闪信弹窗通知；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: Disable CallPoP
+
+Package: com.crctdd.disablecallpop
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 88
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.disablecallpop_0.0.1_iphoneos-arm64e.deb
+Size: 3266
+MD5sum: e10f15a2d46972af2975b18a36892027
+SHA1: 9bcf9fed1ae1eed754793b80b870dcc080bf579e
+SHA256: 3768c56e6504c32c4bc78ac12fade2524c84f8357a6dc3b6977980e0144bd138
 Section: Tweaks
 Description: 禁用闪信弹窗通知；无设置项。(支持iOS 15-17)
 Author: crctdd
@@ -912,22 +912,6 @@ Name: Disable Dynamic Island
 
 Package: com.crctdd.disabledynamicisland
 Version: 0.0.2
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 76
-Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.disabledynamicisland_0.0.2_iphoneos-arm64e.deb
-Size: 6948
-MD5sum: c534387214c121cdc899f0e3f0003778
-SHA1: ceb208cac86fd9f4bb884d096ab26ffac7c9634b
-SHA256: fae46d2624dce4091d5b63017621d09e8cb40e78cdee2c4109df1d0f2ee08ac0
-Section: Tweaks
-Description: 跟灵动岛说再见！禁用上岛行为，除了时钟 / 电话 / 身份验证 不禁用；无设置项。(支持iOS 16-17 带灵动岛的设备)
-Author: crctdd
-Name: Disable Dynamic Island
-
-Package: com.crctdd.disabledynamicisland
-Version: 0.0.2
 Architecture: iphoneos-arm64
 Maintainer: crctdd
 Installed-Size: 172
@@ -937,6 +921,22 @@ Size: 9248
 MD5sum: 9aedd3280c1821cf0d28c16a6661f11e
 SHA1: 0bef31c82fcd2bfe81e70856c1dcd527f8676f7b
 SHA256: 2a7a552e5070c33220f73a6c711c6f97485c80ea5e08fa6c5117a743507048ae
+Section: Tweaks
+Description: 跟灵动岛说再见！禁用上岛行为，除了时钟 / 电话 / 身份验证 不禁用；无设置项。(支持iOS 16-17 带灵动岛的设备)
+Author: crctdd
+Name: Disable Dynamic Island
+
+Package: com.crctdd.disabledynamicisland
+Version: 0.0.2
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 76
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.disabledynamicisland_0.0.2_iphoneos-arm64e.deb
+Size: 6948
+MD5sum: c534387214c121cdc899f0e3f0003778
+SHA1: ceb208cac86fd9f4bb884d096ab26ffac7c9634b
+SHA256: fae46d2624dce4091d5b63017621d09e8cb40e78cdee2c4109df1d0f2ee08ac0
 Section: Tweaks
 Description: 跟灵动岛说再见！禁用上岛行为，除了时钟 / 电话 / 身份验证 不禁用；无设置项。(支持iOS 16-17 带灵动岛的设备)
 Author: crctdd
@@ -976,6 +976,22 @@ Name: Disable Dynamic Island
 
 Package: com.crctdd.dockdaoying
 Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.dockdaoying_0.0.1_iphoneos-arm64.deb
+Size: 7222
+MD5sum: c3f09a49f372aa5436dcdfcb0aa10f1b
+SHA1: 9ccfadf181a70ee5e82cebc2cf29513bac482dba
+SHA256: 3ab03e2e3f27ad002d19b7586fe671724d06a922158f316d6155bc3cdf8a28be
+Section: Tweaks
+Description: 桌面底栏透明 / 图标倒影；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 桌面底栏倒影
+
+Package: com.crctdd.dockdaoying
+Version: 0.0.1
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 172
@@ -990,21 +1006,43 @@ Description: 桌面底栏透明 / 图标倒影；无设置项。(支持iOS 15-17
 Author: crctdd
 Name: 桌面底栏倒影
 
-Package: com.crctdd.dockdaoying
-Version: 0.0.1
+Package: com.crctdd.drop
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1360
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.iosdump.drop
+Replaces: com.iosdump.drop
+Filename: ./debs/com.crctdd.drop_1.0.0_iphoneos-arm64e.deb
+Size: 304978
+MD5sum: f744bdbe750533fb865e672de885cb90
+SHA1: 51076f926b90723efab9db1901ef23183e68ba65
+SHA256: 8f2e8d13891372d0b8f2096237db9cf96324d52fa497da6e1b8f1c2cfa6be234
+Section: Tweaks
+Description: 灵动岛液态水滴通知动画，设置实时生效无需注销
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/main/tweak-icon/niubidrop.png
+Name: NiubiDrop
+
+Package: com.crctdd.drop
+Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 172
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.dockdaoying_0.0.1_iphoneos-arm64.deb
-Size: 7222
-MD5sum: c3f09a49f372aa5436dcdfcb0aa10f1b
-SHA1: 9ccfadf181a70ee5e82cebc2cf29513bac482dba
-SHA256: 3ab03e2e3f27ad002d19b7586fe671724d06a922158f316d6155bc3cdf8a28be
+Installed-Size: 1360
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.iosdump.drop
+Replaces: com.iosdump.drop
+Filename: ./debs/com.crctdd.drop_1.0.0_iphoneos-arm64.deb
+Size: 305208
+MD5sum: 4cdaa8713d991d9a9c103e87012cec00
+SHA1: 46988946efef7e1c83c44a1b0b8922b5b1d56f0f
+SHA256: cc76fab12962880b2ab19675e6ae61d865847500ca1f7fcc888c534628557b49
 Section: Tweaks
-Description: 桌面底栏透明 / 图标倒影；无设置项。(支持iOS 15-17)
+Description: 灵动岛液态水滴通知动画，设置实时生效无需注销
 Author: crctdd
-Name: 桌面底栏倒影
+Icon: https://raw.githubusercontent.com/crctdd/iconx/main/tweak-icon/niubidrop.png
+Name: NiubiDrop
 
 Package: com.crctdd.fileenhan
 Version: 0.0.1
@@ -1040,25 +1078,6 @@ Name: FileEnhan
 
 Package: com.crctdd.filzarename
 Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 208
-Depends: firmware (>= 15.0), firmware (<< 18.0)
-Conflicts: com.crctdd.filzadebname
-Replaces: com.crctdd.filzadebname
-Filename: ./debs/com.crctdd.filzarename_0.0.1_iphoneos-arm64.deb
-Size: 22888
-MD5sum: 61ab625133c4787e2810871bde34cc49
-SHA1: db431f40079e4598e2c4badb8e9d65586be4a3f4
-SHA256: cface8d07dac3a77bc3776e6379540f6639c6f840a13bfb0e850297e7402e191
-Section: Tweaks
-Priority: optional
-Description: 在Filza内的.deb/.ipa/.tipa安装包长按可规范命名。
-Author: crctdd
-Name: Filza Rename
-
-Package: com.crctdd.filzarename
-Version: 0.0.1
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 96
@@ -1070,6 +1089,25 @@ Size: 17000
 MD5sum: 6f6a337ba2b043aa4bf58ce471438506
 SHA1: d6f9b48b659a22967d8cf833fbfdf11893bcdfd9
 SHA256: bc41f7acdae11db2ea806950267dfaa0e506214aa3732924dc6a20d12bae0a63
+Section: Tweaks
+Priority: optional
+Description: 在Filza内的.deb/.ipa/.tipa安装包长按可规范命名。
+Author: crctdd
+Name: Filza Rename
+
+Package: com.crctdd.filzarename
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 208
+Depends: firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.crctdd.filzadebname
+Replaces: com.crctdd.filzadebname
+Filename: ./debs/com.crctdd.filzarename_0.0.1_iphoneos-arm64.deb
+Size: 22888
+MD5sum: 61ab625133c4787e2810871bde34cc49
+SHA1: db431f40079e4598e2c4badb8e9d65586be4a3f4
+SHA256: cface8d07dac3a77bc3776e6379540f6639c6f840a13bfb0e850297e7402e191
 Section: Tweaks
 Priority: optional
 Description: 在Filza内的.deb/.ipa/.tipa安装包长按可规范命名。
@@ -1142,6 +1180,24 @@ Name: GIFMake
 
 Package: com.crctdd.hideisland
 Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 872
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
+Filename: ./debs/com.crctdd.hideisland_0.0.1_iphoneos-arm64e.deb
+Size: 145998
+MD5sum: 7250a326d0f98e2909d8c3b9860e2a3e
+SHA1: 633cc9e2f4b26cbfdca649cf86b55594e5a350dd
+SHA256: 1052bee9b7186e5de78fd408cf55ce55a9806b7f2a1eaf26045d536520c85e3f
+Section: Tweaks
+Description: 禁止上岛。(支持iOS 16-17)
+Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
+Name: HideIsland
+
+Package: com.crctdd.hideisland
+Version: 0.0.1
 Architecture: iphoneos-arm64
 Maintainer: crctdd
 Installed-Size: 872
@@ -1158,19 +1214,18 @@ Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/
 Name: HideIsland
 
 Package: com.crctdd.hideisland
-Version: 0.0.1
-Architecture: iphoneos-arm64e
+Version: 0.0.2
+Architecture: iphoneos-arm64
 Maintainer: crctdd
 Installed-Size: 872
 Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
-Filename: ./debs/com.crctdd.hideisland_0.0.1_iphoneos-arm64e.deb
-Size: 145998
-MD5sum: 7250a326d0f98e2909d8c3b9860e2a3e
-SHA1: 633cc9e2f4b26cbfdca649cf86b55594e5a350dd
-SHA256: 1052bee9b7186e5de78fd408cf55ce55a9806b7f2a1eaf26045d536520c85e3f
+Filename: ./debs/com.crctdd.hideisland_0.0.2_iphoneos-arm64.deb
+Size: 147746
+MD5sum: 9c71621d50cd771ace8c4e8116fb8652
+SHA1: 78dec475600ed8c1076de37f553bce1c9f832617
+SHA256: 71d86e2c1658b362a05ae8f1eed9d97d5a5abc8993e05a6de845823c0ff3a088
 Section: Tweaks
 Description: 禁止上岛。(支持iOS 16-17)
-Tag: supports::roothide
 Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
 Name: HideIsland
@@ -1189,23 +1244,6 @@ SHA256: c48761cd5027edd343955591dd02c4f591ca9e89eec2b8ef32eb44abc8e1bb55
 Section: Tweaks
 Description: 禁止上岛。(支持iOS 16-17)
 Tag: supports::roothide
-Author: crctdd
-Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
-Name: HideIsland
-
-Package: com.crctdd.hideisland
-Version: 0.0.2
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 872
-Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
-Filename: ./debs/com.crctdd.hideisland_0.0.2_iphoneos-arm64.deb
-Size: 147746
-MD5sum: 9c71621d50cd771ace8c4e8116fb8652
-SHA1: 78dec475600ed8c1076de37f553bce1c9f832617
-SHA256: 71d86e2c1658b362a05ae8f1eed9d97d5a5abc8993e05a6de845823c0ff3a088
-Section: Tweaks
-Description: 禁止上岛。(支持iOS 16-17)
 Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
 Name: HideIsland
@@ -1245,6 +1283,43 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
 Name: HideIsland
 
+Package: com.crctdd.hideisland
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 1008
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
+Conflicts: com.crctdd.disabledynamicisland, com.nathan.dynamicnotland, com.nathan.dynamichiderecordland, com.root.noicisland
+Filename: ./debs/com.crctdd.hideisland_1.0.0_iphoneos-arm64e.deb
+Size: 187794
+MD5sum: cb16c3d91d49e3f659333b14e54a1fb1
+SHA1: 5c1494dbe0d97e028f38b1192830837f8699fc02
+SHA256: c5bf0204e68c5778195fe13c4cda42671ae204905083b6cc4318e4899ade0a0e
+Section: Tweaks
+Description: 禁止上岛 / 优化灵动岛动画。(支持iOS 16-17)
+Tag: supports::roothide
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
+Name: HideIsland
+
+Package: com.crctdd.hideisland
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 1008
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.11), firmware (<= 17.4.0)
+Conflicts: com.crctdd.disabledynamicisland, com.nathan.dynamicnotland, com.nathan.dynamichiderecordland, com.root.noicisland
+Filename: ./debs/com.crctdd.hideisland_1.0.0_iphoneos-arm64.deb
+Size: 188868
+MD5sum: fb77bdb5a3f337dbe9703431dda9d920
+SHA1: e56b24b1f018cc56eb1e60e2a4f0cd83cfd9d572
+SHA256: e8ff3844501713c317f3b3a8424a3e269b75a7e41c623b76c7b5963e4835a3ea
+Section: Tweaks
+Description: 禁止上岛 / 优化灵动岛动画。(支持iOS 16-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/hideisland.png
+Name: HideIsland
+
 Package: com.crctdd.icon105
 Version: 0.0.1
 Architecture: iphoneos-arm64e
@@ -1279,22 +1354,6 @@ Name: 图标放大1.05
 
 Package: com.crctdd.icon11
 Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 168
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.icon11_0.0.1_iphoneos-arm64e.deb
-Size: 4456
-MD5sum: f00f493c6a7c7e94ab60a61003d143b9
-SHA1: 35ba7b54c1bb89e1e850b5eb54c18fd23d4e44fe
-SHA256: c5cc7b502bd129dce52644c12f49ce5a64bda2b8e1560accbc2cd930e8e67c10
-Section: Tweaks
-Description: 将桌面图标放大至1.1倍；无设置项。(支持iOS 15-17)
-Author: crctdd
-Name: 图标放大1.1
-
-Package: com.crctdd.icon11
-Version: 0.0.1
 Architecture: iphoneos-arm64
 Maintainer: crctdd
 Installed-Size: 168
@@ -1309,21 +1368,21 @@ Description: 将桌面图标放大至1.1倍；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: 图标放大1.1
 
-Package: com.crctdd.invisinotif
+Package: com.crctdd.icon11
 Version: 0.0.1
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 168
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.invisinotif_0.0.1_iphoneos-arm64.deb
-Size: 4290
-MD5sum: 22a497abd0600fbfd6ad765b7336ec0f
-SHA1: c7c3cded86f34abaef2b3a8547bdc295609d59dc
-SHA256: 2d2270e7f817c5b1e0ec0782b6824f5256cb8cac26521676a97d213b4ae40e26
+Filename: ./debs/com.crctdd.icon11_0.0.1_iphoneos-arm64e.deb
+Size: 4456
+MD5sum: f00f493c6a7c7e94ab60a61003d143b9
+SHA1: 35ba7b54c1bb89e1e850b5eb54c18fd23d4e44fe
+SHA256: c5cc7b502bd129dce52644c12f49ce5a64bda2b8e1560accbc2cd930e8e67c10
 Section: Tweaks
-Description: 半透明通知；无设置项。(支持iOS 15-17)
+Description: 将桌面图标放大至1.1倍；无设置项。(支持iOS 15-17)
 Author: crctdd
-Name: Invisinotif
+Name: 图标放大1.1
 
 Package: com.crctdd.invisinotif
 Version: 0.0.1
@@ -1341,22 +1400,21 @@ Description: 半透明通知；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: Invisinotif
 
-Package: com.crctdd.ios27animation
-Version: 0.1.5
+Package: com.crctdd.invisinotif
+Version: 0.0.1
 Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 204
-Depends: mobilesubstrate, firmware (>= 15.0)
-Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
-Filename: ./debs/com.crctdd.ios27animation_0.1.5_iphoneos-arm64.deb
-Size: 21568
-MD5sum: 912d0f696ab303eb0c6d4d316d8138ea
-SHA1: 8e2ea2931d68362f9b6b060c2b8b008acccff802
-SHA256: 9d40cb64a5699a5dba2483439c708073b1b9fd895bc419267e6abf30d261eab4
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.invisinotif_0.0.1_iphoneos-arm64.deb
+Size: 4290
+MD5sum: 22a497abd0600fbfd6ad765b7336ec0f
+SHA1: c7c3cded86f34abaef2b3a8547bdc295609d59dc
+SHA256: 2d2270e7f817c5b1e0ec0782b6824f5256cb8cac26521676a97d213b4ae40e26
 Section: Tweaks
-Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Description: 半透明通知；无设置项。(支持iOS 15-17)
 Author: crctdd
-Name: iOS27 Animation
+Name: Invisinotif
 
 Package: com.crctdd.ios27animation
 Version: 0.1.5
@@ -1375,21 +1433,22 @@ Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: iOS27 Animation
 
-Package: com.crctdd.jyfypbj
-Version: 0.0.1
+Package: com.crctdd.ios27animation
+Version: 0.1.5
 Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 168
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.jyfypbj_0.0.1_iphoneos-arm64.deb
-Size: 6462
-MD5sum: 8bdee9271dc47da193773807d52266c7
-SHA1: c60c97906326cf258209d740a2677f0b37cdbd9b
-SHA256: 9692f9e63123996966a98693b5f9a6c262cfcf5bd4e15cd966dee1a7c076667e
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: ./debs/com.crctdd.ios27animation_0.1.5_iphoneos-arm64.deb
+Size: 21568
+MD5sum: 912d0f696ab303eb0c6d4d316d8138ea
+SHA1: 8e2ea2931d68362f9b6b060c2b8b008acccff802
+SHA256: 9d40cb64a5699a5dba2483439c708073b1b9fd895bc419267e6abf30d261eab4
 Section: Tweaks
-Description: 禁用负一屏编辑；无设置项。(支持iOS 15-17)
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
 Author: crctdd
-Name: 禁用负一屏编辑
+Name: iOS27 Animation
 
 Package: com.crctdd.jyfypbj
 Version: 0.0.1
@@ -1407,21 +1466,21 @@ Description: 禁用负一屏编辑；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: 禁用负一屏编辑
 
-Package: com.crctdd.kbyj1
+Package: com.crctdd.jyfypbj
 Version: 0.0.1
 Architecture: iphoneos-arm64
 Maintainer: crctdd
 Installed-Size: 168
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.kbyj1_0.0.1_iphoneos-arm64.deb
-Size: 3232
-MD5sum: 5db409b79bf6593ba06387ab57d05e20
-SHA1: ed0bd79dd3bc3fc50caabb304b430f25a44fe14f
-SHA256: 20e4208009cd473f61dfee14cf87a10ba1e8d2c5a0bbc67942d05c1b9c8aa14f
+Filename: ./debs/com.crctdd.jyfypbj_0.0.1_iphoneos-arm64.deb
+Size: 6462
+MD5sum: 8bdee9271dc47da193773807d52266c7
+SHA1: c60c97906326cf258209d740a2677f0b37cdbd9b
+SHA256: 9692f9e63123996966a98693b5f9a6c262cfcf5bd4e15cd966dee1a7c076667e
 Section: Tweaks
-Description: 系统键盘圆角；无设置项。(支持iOS 15-17)
+Description: 禁用负一屏编辑；无设置项。(支持iOS 15-17)
 Author: crctdd
-Name: 系统键盘圆角
+Name: 禁用负一屏编辑
 
 Package: com.crctdd.kbyj1
 Version: 0.0.1
@@ -1439,21 +1498,21 @@ Description: 系统键盘圆角；无设置项。(支持iOS 15-17)
 Author: crctdd
 Name: 系统键盘圆角
 
-Package: com.crctdd.kzzxyxmk
+Package: com.crctdd.kbyj1
 Version: 0.0.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 172
+Installed-Size: 168
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.kzzxyxmk_0.0.1_iphoneos-arm64e.deb
-Size: 13020
-MD5sum: 5075bfae97f40ebe0ec51f9c09e27e90
-SHA1: f02797377d986f535dda4be62cffeed910ba05fd
-SHA256: 35d3708d99534370f6e9db32dc3a2c64bf10773997af701ed91b56f18a8a43d7
+Filename: ./debs/com.crctdd.kbyj1_0.0.1_iphoneos-arm64.deb
+Size: 3232
+MD5sum: 5db409b79bf6593ba06387ab57d05e20
+SHA1: ed0bd79dd3bc3fc50caabb304b430f25a44fe14f
+SHA256: 20e4208009cd473f61dfee14cf87a10ba1e8d2c5a0bbc67942d05c1b9c8aa14f
 Section: Tweaks
-Description: 控制中心圆形模块；无设置项。(支持iOS 15-17)
+Description: 系统键盘圆角；无设置项。(支持iOS 15-17)
 Author: crctdd
-Name: 控制中心圆形模块
+Name: 系统键盘圆角
 
 Package: com.crctdd.kzzxyxmk
 Version: 0.0.1
@@ -1466,6 +1525,22 @@ Size: 13050
 MD5sum: c1c2f4f2416b332d25c602aebb21348e
 SHA1: 4eb5ddca97a386d2d5bb908274a806971385815a
 SHA256: b587884c6d44aa826e3c69cad44871b0fb0ab883076f465916f2c8452f4976db
+Section: Tweaks
+Description: 控制中心圆形模块；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: 控制中心圆形模块
+
+Package: com.crctdd.kzzxyxmk
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.kzzxyxmk_0.0.1_iphoneos-arm64e.deb
+Size: 13020
+MD5sum: 5075bfae97f40ebe0ec51f9c09e27e90
+SHA1: f02797377d986f535dda4be62cffeed910ba05fd
+SHA256: 35d3708d99534370f6e9db32dc3a2c64bf10773997af701ed91b56f18a8a43d7
 Section: Tweaks
 Description: 控制中心圆形模块；无设置项。(支持iOS 15-17)
 Author: crctdd
@@ -1507,23 +1582,6 @@ Name: MemTrim
 
 Package: com.crctdd.memtrim
 Version: 0.0.2
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 388
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.memtrim_0.0.2_iphoneos-arm64e.deb
-Size: 71676
-MD5sum: 13868da5467edc7ebef48f4887a8f14b
-SHA1: c4051eeb9b5a21c1533871afb252185b66c806a6
-SHA256: 2bb22166f174bb72bae2d0487d6dffcb475fc3f847c43ae5961a9125478cfc97
-Section: Tweaks
-Homepage: https://crctdd.github.io/repo/
-Description: 优化并释放部分运行内存。(支持iOS 15-17)
-Author: crctdd
-Name: MemTrim
-
-Package: com.crctdd.memtrim
-Version: 0.0.2
 Architecture: iphoneos-arm64
 Maintainer: crctdd
 Installed-Size: 820
@@ -1533,6 +1591,23 @@ Size: 125198
 MD5sum: 37a2f6b78bad2d98266bd577b816aa97
 SHA1: 832c2a0d172b83fe1cc49b2bcfa25950d4080738
 SHA256: 24d6babe21eceacfffd06c4c26bb36e5f9077408f12b22cd8e53c5fd5baf1db5
+Section: Tweaks
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Author: crctdd
+Name: MemTrim
+
+Package: com.crctdd.memtrim
+Version: 0.0.2
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 388
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.memtrim_0.0.2_iphoneos-arm64e.deb
+Size: 71676
+MD5sum: 13868da5467edc7ebef48f4887a8f14b
+SHA1: c4051eeb9b5a21c1533871afb252185b66c806a6
+SHA256: 2bb22166f174bb72bae2d0487d6dffcb475fc3f847c43ae5961a9125478cfc97
 Section: Tweaks
 Homepage: https://crctdd.github.io/repo/
 Description: 优化并释放部分运行内存。(支持iOS 15-17)
@@ -1805,22 +1880,6 @@ Name: 系统相册视频进度条
 
 Package: com.crctdd.mobileslideshowhook
 Version: 0.0.5
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 240
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.mobileslideshowhook_0.0.5_iphoneos-arm64e.deb
-Size: 31938
-MD5sum: 0f73596973877a7305956c4fe83059e5
-SHA1: 67f442d19169e16222d52316f092ca088e4a7a37
-SHA256: 65d7edf17f07184e69dfb91e79fa14ec82afcbb4019955b319afd22ea4be9732
-Section: Tweaks
-Description: 系统相册增加视频进度条 (支持iOS 15-17)
-Author: crctdd
-Name: 系统相册视频进度条
-
-Package: com.crctdd.mobileslideshowhook
-Version: 0.0.5
 Architecture: iphoneos-arm64
 Maintainer: crctdd
 Installed-Size: 240
@@ -1835,21 +1894,21 @@ Description: 系统相册增加视频进度条 (支持iOS 15-17)
 Author: crctdd
 Name: 系统相册视频进度条
 
-Package: com.crctdd.nctapclear
-Version: 0.0.2
-Architecture: iphoneos-arm64
+Package: com.crctdd.mobileslideshowhook
+Version: 0.0.5
+Architecture: iphoneos-arm64e
 Maintainer: crctdd
-Installed-Size: 172
+Installed-Size: 240
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.nctapclear_0.0.2_iphoneos-arm64.deb
-Size: 16050
-MD5sum: d2e1f9b35859ea912d55175e944e32c9
-SHA1: effd3df6ccbe531a6603abf50f8a279af091423c
-SHA256: f8a1716a0767c77ecb44b5786e38680736f58ae17f36676fb760927c2e9d3012
+Filename: ./debs/com.crctdd.mobileslideshowhook_0.0.5_iphoneos-arm64e.deb
+Size: 31938
+MD5sum: 0f73596973877a7305956c4fe83059e5
+SHA1: 67f442d19169e16222d52316f092ca088e4a7a37
+SHA256: 65d7edf17f07184e69dfb91e79fa14ec82afcbb4019955b319afd22ea4be9732
 Section: Tweaks
-Description: 双指双击通知中心任意部位清除全部通知；无设置项。(支持iOS 15-17)
+Description: 系统相册增加视频进度条 (支持iOS 15-17)
 Author: crctdd
-Name: NCTapClear
+Name: 系统相册视频进度条
 
 Package: com.crctdd.nctapclear
 Version: 0.0.2
@@ -1862,6 +1921,22 @@ Size: 15938
 MD5sum: 142bcdcd2455df822aedc7b1625f1d46
 SHA1: 802ced8741564ab9bb0e4c71753a3318ebe8293d
 SHA256: 32c7fc9ba8519de638404983e94b05d50f0423d45fb7ba34a998ddc1358db211
+Section: Tweaks
+Description: 双指双击通知中心任意部位清除全部通知；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: NCTapClear
+
+Package: com.crctdd.nctapclear
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.nctapclear_0.0.2_iphoneos-arm64.deb
+Size: 16050
+MD5sum: d2e1f9b35859ea912d55175e944e32c9
+SHA1: effd3df6ccbe531a6603abf50f8a279af091423c
+SHA256: f8a1716a0767c77ecb44b5786e38680736f58ae17f36676fb760927c2e9d3012
 Section: Tweaks
 Description: 双指双击通知中心任意部位清除全部通知；无设置项。(支持iOS 15-17)
 Author: crctdd
@@ -1933,23 +2008,6 @@ Name: Optimize Safari
 
 Package: com.crctdd.optimizesystem
 Version: 0.0.1
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 456
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: com.doimty.fixrepairsystempower
-Filename: ./debs/com.crctdd.optimizesystem_0.0.1_iphoneos-arm64.deb
-Size: 55628
-MD5sum: 25f182b5017e6612a37a4154bdec38aa
-SHA1: 92a0dd97752d9894f22fdf88148cb4cce95d51a3
-SHA256: 62876fefe95068716fcd0aea605737264a2146557bf1323abdd6984f0f157828
-Section: Tweaks
-Description: 各种优化 (支持iOS 15-17)
-Author: crctdd
-Name: Optimize System
-
-Package: com.crctdd.optimizesystem
-Version: 0.0.1
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 456
@@ -1966,24 +2024,22 @@ Tag: supports::roothide
 Author: crctdd
 Name: Optimize System
 
-Package: com.crctdd.pyvideo
-Version: 0.0.7
-Architecture: iphoneos-arm64e
+Package: com.crctdd.optimizesystem
+Version: 0.0.1
+Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 6528
-Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
-Conflicts: com.crctdd.pyvideo-reynard
-Filename: ./debs/com.crctdd.pyvideo_0.0.7_iphoneos-arm64e.deb
-Size: 2885236
-MD5sum: 041b99dbc11459fde2163084a170120b
-SHA1: bf466e61e2c8a9448603fe61d0d7a2d7bd619ce8
-SHA256: a6e6e3162acd83b412cd634507269ee41b3c120b1fb4ce49649dc6ca88124a83
+Installed-Size: 456
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.doimty.fixrepairsystempower
+Filename: ./debs/com.crctdd.optimizesystem_0.0.1_iphoneos-arm64.deb
+Size: 55628
+MD5sum: 25f182b5017e6612a37a4154bdec38aa
+SHA1: 92a0dd97752d9894f22fdf88148cb4cce95d51a3
+SHA256: 62876fefe95068716fcd0aea605737264a2146557bf1323abdd6984f0f157828
 Section: Tweaks
-Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
- \
- 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Description: 各种优化 (支持iOS 15-17)
 Author: crctdd
-Name: PyVideo
+Name: Optimize System
 
 Package: com.crctdd.pyvideo
 Version: 0.0.7
@@ -1997,6 +2053,25 @@ Size: 2889360
 MD5sum: 2b4ec18f471473eac0339d965cd7350a
 SHA1: a8137cf524ff1021be04ad5b35fe4eb21b2fd930
 SHA256: 8f5c5aec9dd4dbd9021345871f1c95209ae18268b21ef0604f530bb00ad1cab9
+Section: Tweaks
+Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
+ \
+ 长按浏览器右下角的标签页按钮，选择“下载视频”。
+Author: crctdd
+Name: PyVideo
+
+Package: com.crctdd.pyvideo
+Version: 0.0.7
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 6528
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy (>= 1.1.6)
+Conflicts: com.crctdd.pyvideo-reynard
+Filename: ./debs/com.crctdd.pyvideo_0.0.7_iphoneos-arm64e.deb
+Size: 2885236
+MD5sum: 041b99dbc11459fde2163084a170120b
+SHA1: bf466e61e2c8a9448603fe61d0d7a2d7bd619ce8
+SHA256: a6e6e3162acd83b412cd634507269ee41b3c120b1fb4ce49649dc6ca88124a83
 Section: Tweaks
 Description: 获取浏览器当前页面的视频并下载，Safari / Reynard 可用；无设置项。(支持iOS 15-17)\
  \
@@ -2070,22 +2145,6 @@ Name: SharingX
 
 Package: com.crctdd.sharingx
 Version: 0.0.2
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 204
-Depends: mobilesubstrate, firmware (>= 17.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.sharingx_0.0.2_iphoneos-arm64.deb
-Size: 10418
-MD5sum: d0f444040e31f4acf6b2a88100111cbe
-SHA1: 02e524494cc6fc1d58ff04dde43a2ad148e3d731
-SHA256: 57a7939ca0f2c707a913df2401d335d27e6809ce23eef213f4bed5fc0297e5e0
-Section: Tweaks
-Description: iOS17接收隔空投送弹出系统分享面板 (照片/视频 除外)，不直接跳转；无设置项。(仅iOS 17.0+使用)
-Author: crctdd
-Name: SharingX
-
-Package: com.crctdd.sharingx
-Version: 0.0.2
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 92
@@ -2095,6 +2154,22 @@ Size: 7980
 MD5sum: 471eabd104971afba358211865b0517b
 SHA1: a54d6dccdea7b8e7550e5be46fc1bbabea05f550
 SHA256: 588620e46b9a2b44d8dbf2d778a164238c6c951987625507edc26b37db3b2214
+Section: Tweaks
+Description: iOS17接收隔空投送弹出系统分享面板 (照片/视频 除外)，不直接跳转；无设置项。(仅iOS 17.0+使用)
+Author: crctdd
+Name: SharingX
+
+Package: com.crctdd.sharingx
+Version: 0.0.2
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 204
+Depends: mobilesubstrate, firmware (>= 17.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.sharingx_0.0.2_iphoneos-arm64.deb
+Size: 10418
+MD5sum: d0f444040e31f4acf6b2a88100111cbe
+SHA1: 02e524494cc6fc1d58ff04dde43a2ad148e3d731
+SHA256: 57a7939ca0f2c707a913df2401d335d27e6809ce23eef213f4bed5fc0297e5e0
 Section: Tweaks
 Description: iOS17接收隔空投送弹出系统分享面板 (照片/视频 除外)，不直接跳转；无设置项。(仅iOS 17.0+使用)
 Author: crctdd
@@ -2198,22 +2273,6 @@ Name: ShortBar
 
 Package: com.crctdd.shorbar
 Version: 1.0.8
-Architecture: iphoneos-arm64e
-Maintainer: crctdd
-Installed-Size: 904
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.shorbar_1.0.8_iphoneos-arm64e.deb
-Size: 157896
-MD5sum: b50c9fbb2dddb9eb9f001f17f52353d7
-SHA1: ba38c7fb48b2db29e56f9e0f4d82ccd0958ae0e9
-SHA256: 708d18ed5a39640f8e7690a18b1c25d679b94dfdb60a6580adc05553be026071
-Section: Tweaks
-Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
-Author: crctdd
-Name: ShortBar
-
-Package: com.crctdd.shorbar
-Version: 1.0.8
 Architecture: iphoneos-arm64
 Maintainer: crctdd
 Installed-Size: 872
@@ -2223,6 +2282,22 @@ Size: 157220
 MD5sum: a0b38d0a6e369c9c18f7f51517db8b21
 SHA1: b6960f9b8dc781fded8bd67458390590df697d94
 SHA256: c0054a021e9a438b608221ed7b7e4fd8a0389e91365243eecd4be2cdb5d5d9d0
+Section: Tweaks
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Author: crctdd
+Name: ShortBar
+
+Package: com.crctdd.shorbar
+Version: 1.0.8
+Architecture: iphoneos-arm64e
+Maintainer: crctdd
+Installed-Size: 904
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.shorbar_1.0.8_iphoneos-arm64e.deb
+Size: 157896
+MD5sum: b50c9fbb2dddb9eb9f001f17f52353d7
+SHA1: ba38c7fb48b2db29e56f9e0f4d82ccd0958ae0e9
+SHA256: 708d18ed5a39640f8e7690a18b1c25d679b94dfdb60a6580adc05553be026071
 Section: Tweaks
 Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Author: crctdd
@@ -2262,6 +2337,23 @@ Name: ShortBar
 
 Package: com.crctdd.siripromax
 Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.0_iphoneos-arm64.deb
+Size: 1219004
+MD5sum: f855b6145d361182f666177d8c61ab5a
+SHA1: dc141c18ce3dbf2023e944c05a1d87027bb27cf3
+SHA256: 306e36b9d3642428d3d430467a3b13dcd61f31b417c1cf3ed2c1ed57324b68af
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
+Package: com.crctdd.siripromax
+Version: 1.0.0
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 5956
@@ -2274,23 +2366,6 @@ SHA256: e63e1749c874bf3ceb9d915603425231d1a5945f0861b4df97e03d1ea7c66526
 Section: Tweaks
 Description: 让Siri接入AI (支持iOS 15-17)
 Tag: supports::roothide
-Author: crctdd
-Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
-Name: SiriProMax
-
-Package: com.crctdd.siripromax
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 5956
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.siripromax_1.0.0_iphoneos-arm64.deb
-Size: 1219004
-MD5sum: f855b6145d361182f666177d8c61ab5a
-SHA1: dc141c18ce3dbf2023e944c05a1d87027bb27cf3
-SHA256: 306e36b9d3642428d3d430467a3b13dcd61f31b417c1cf3ed2c1ed57324b68af
-Section: Tweaks
-Description: 让Siri接入AI (支持iOS 15-17)
 Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 Name: SiriProMax
@@ -2402,6 +2477,23 @@ Name: SiriProMax
 
 Package: com.crctdd.siripromax
 Version: 1.0.5
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 8120
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.siripromax_1.0.5_iphoneos-arm64.deb
+Size: 1541248
+MD5sum: 028ebd59dc4be5a23c19c9a36de8fe25
+SHA1: 4717ec101feb385df70a82c5afd805826b2a9e06
+SHA256: d34da87f5a90393b3afb165fbbd4f987c3f84e10f28c1fa9955c836d6cdfe7c3
+Section: Tweaks
+Description: 让Siri接入AI (支持iOS 15-17)
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+Name: SiriProMax
+
+Package: com.crctdd.siripromax
+Version: 1.0.5
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 8120
@@ -2418,38 +2510,38 @@ Author: crctdd
 Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 Name: SiriProMax
 
-Package: com.crctdd.siripromax
-Version: 1.0.5
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 8120
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.siripromax_1.0.5_iphoneos-arm64.deb
-Size: 1541248
-MD5sum: 028ebd59dc4be5a23c19c9a36de8fe25
-SHA1: 4717ec101feb385df70a82c5afd805826b2a9e06
-SHA256: d34da87f5a90393b3afb165fbbd4f987c3f84e10f28c1fa9955c836d6cdfe7c3
-Section: Tweaks
-Description: 让Siri接入AI (支持iOS 15-17)
-Author: crctdd
-Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
-Name: SiriProMax
-
-Package: com.crctdd.stayalivelite
-Version: 0.4.3
+Package: com.crctdd.springflow
+Version: 0.0.1
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
-Installed-Size: 1328
-Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader, com.opa334.ccsupport
-Filename: ./debs/com.crctdd.stayalivelite_0.4.3_iphoneos-arm64e.deb
-Size: 203170
-MD5sum: b4e329c353587cabe8e8f6205e0a370f
-SHA1: 434e436e91d4c7abbd42c8d845cd0b04813da7e4
-SHA256: 47ceadf2bf4abb1ce6abdcb24131a3edf8a56bea8e04161a50c2e70cf2eab4cf
+Installed-Size: 172
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
+Filename: ./debs/com.crctdd.springflow_0.0.1_iphoneos-arm64e.deb
+Size: 7838
+MD5sum: 47d1628ecfdc07accad4ecf8a914061a
+SHA1: 828467e128bd42f9f731253623732a60c2bc21f1
+SHA256: 8b26868de010f2b6eeff6c02f12323b4dd6d6138d32ae63960c6d8321b90c513
 Section: Tweaks
-Description: 轻量后台守护插件，支持多种运行方式与任务角色性能控制，让app后台运行更稳定。(支持ios15-17)
+Description: 优化打开应用 / 返回桌面的过渡动画；无设置项。(支持iOS 15-17)
+Tag: supports::roothide
 Author: crctdd
-Name: StayAlive Lite
+Name: SpringFlow
+
+Package: com.crctdd.springflow
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 172
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate
+Filename: ./debs/com.crctdd.springflow_0.0.1_iphoneos-arm64.deb
+Size: 7898
+MD5sum: 2e3c6c6438816402c24e0e038bd3b8e9
+SHA1: 99425858eb5d9df1adb15bc62b30cafe0d555efe
+SHA256: 6c7dca13b2756b755b1eded5c9f46a9b4ac2a5f8aa2bceac46cf839b2f77859d
+Section: Tweaks
+Description: 优化打开应用 / 返回桌面的过渡动画；无设置项。(支持iOS 15-17)
+Author: crctdd
+Name: SpringFlow
 
 Package: com.crctdd.stayalivelite
 Version: 0.4.3
@@ -2467,21 +2559,21 @@ Description: 轻量后台守护插件，支持多种运行方式与任务角色�
 Author: crctdd
 Name: StayAlive Lite
 
-Package: com.crctdd.stream-mcp
-Version: 0.0.1
-Architecture: iphoneos-arm64
+Package: com.crctdd.stayalivelite
+Version: 0.4.3
+Architecture: iphoneos-arm64e
 Maintainer: crctdd
-Installed-Size: 840
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.stream-mcp_0.0.1_iphoneos-arm64.deb
-Size: 142742
-MD5sum: b10405339075fd2163ad6bb25ef3c3ad
-SHA1: 20d81d001a6dd466f59d75502c9e242fbd58b7b3
-SHA256: f3f2fe61c7a1f7a2ea0e225c6452c616750d01c9f1d237fe89b65e821e868ac0
+Installed-Size: 1328
+Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader, com.opa334.ccsupport
+Filename: ./debs/com.crctdd.stayalivelite_0.4.3_iphoneos-arm64e.deb
+Size: 203170
+MD5sum: b4e329c353587cabe8e8f6205e0a370f
+SHA1: 434e436e91d4c7abbd42c8d845cd0b04813da7e4
+SHA256: 47ceadf2bf4abb1ce6abdcb24131a3edf8a56bea8e04161a50c2e70cf2eab4cf
 Section: Tweaks
-Description: 在Stream 1.0.6版本测试。
+Description: 轻量后台守护插件，支持多种运行方式与任务角色性能控制，让app后台运行更稳定。(支持ios15-17)
 Author: crctdd
-Name: Stream MCP
+Name: StayAlive Lite
 
 Package: com.crctdd.stream-mcp
 Version: 0.0.1
@@ -2494,6 +2586,22 @@ Size: 142438
 MD5sum: 9104171df02b38ec72ae6c3454cad00f
 SHA1: 4f7299af6b011873699ff6c06a28d3da9dcab68e
 SHA256: 5410ee54d0f826a1ddf448eb02fe70294d13b6871d2a23e5af91eb7c07ce3843
+Section: Tweaks
+Description: 在Stream 1.0.6版本测试。
+Author: crctdd
+Name: Stream MCP
+
+Package: com.crctdd.stream-mcp
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
+Installed-Size: 840
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.stream-mcp_0.0.1_iphoneos-arm64.deb
+Size: 142742
+MD5sum: b10405339075fd2163ad6bb25ef3c3ad
+SHA1: 20d81d001a6dd466f59d75502c9e242fbd58b7b3
+SHA256: f3f2fe61c7a1f7a2ea0e225c6452c616750d01c9f1d237fe89b65e821e868ac0
 Section: Tweaks
 Description: 在Stream 1.0.6版本测试。
 Author: crctdd
@@ -2695,22 +2803,6 @@ Name: TapLink
 
 Package: com.crctdd.taplink
 Version: 0.0.6
-Architecture: iphoneos-arm64
-Maintainer: crctdd
-Installed-Size: 960
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.taplink_0.0.6_iphoneos-arm64.deb
-Size: 146346
-MD5sum: ac1ec08692400ff5624bb9e0ca013d4b
-SHA1: ce608c7d6fe6624ec820e0bd5815da2fdaec796f
-SHA256: 4795fc1eaa6fa1c4e68a41ecca09afd8382d35ced43d22f408d3245279be4d4f
-Section: Tweaks
-Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
-Author: crctdd
-Name: TapLink
-
-Package: com.crctdd.taplink
-Version: 0.0.6
 Architecture: iphoneos-arm64e
 Maintainer: crctdd
 Installed-Size: 960
@@ -2726,16 +2818,16 @@ Author: crctdd
 Name: TapLink
 
 Package: com.crctdd.taplink
-Version: 0.0.9
+Version: 0.0.6
 Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 1112
+Installed-Size: 960
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.crctdd.taplink_0.0.9_iphoneos-arm64.deb
-Size: 195348
-MD5sum: 25b83231003a70a81ab4abdc43cc079b
-SHA1: f406160534b824e97a3c6264d452ae4415a54461
-SHA256: 527ae429b1498274f7d43ee94db629b00a4a03c5d020606a310bd91279085bfe
+Filename: ./debs/com.crctdd.taplink_0.0.6_iphoneos-arm64.deb
+Size: 146346
+MD5sum: ac1ec08692400ff5624bb9e0ca013d4b
+SHA1: ce608c7d6fe6624ec820e0bd5815da2fdaec796f
+SHA256: 4795fc1eaa6fa1c4e68a41ecca09afd8382d35ced43d22f408d3245279be4d4f
 Section: Tweaks
 Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
 Author: crctdd
@@ -2757,21 +2849,21 @@ Description: 通过悬浮触发点，将点击映射到指定位置，内置多�
 Author: crctdd
 Name: TapLink
 
-Package: com.crctdd.yxzs
-Version: 0.0.1
-Architecture: iphoneos-arm64e
+Package: com.crctdd.taplink
+Version: 0.0.9
+Architecture: iphoneos-arm64
 Maintainer: crctdd
-Installed-Size: 172
-Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.yxzs_0.0.1_iphoneos-arm64e.deb
-Size: 12254
-MD5sum: 362e1309f4c637a1282f2a2b96e191cc
-SHA1: 86e6493920ebbe5d7e436ef48867612ddc18c93f
-SHA256: 77d69c8e7f010712b346d3066138a16a50cb1b2e96fa6cea88c23e99daf726aa
+Installed-Size: 1112
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.crctdd.taplink_0.0.9_iphoneos-arm64.deb
+Size: 195348
+MD5sum: 25b83231003a70a81ab4abdc43cc079b
+SHA1: f406160534b824e97a3c6264d452ae4415a54461
+SHA256: 527ae429b1498274f7d43ee94db629b00a4a03c5d020606a310bd91279085bfe
 Section: Tweaks
-Description: App运行指示，隐藏App / 小组件名称；无设置项。(支持iOS 15-17)
+Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
 Author: crctdd
-Name: 运行指示
+Name: TapLink
 
 Package: com.crctdd.yxzs
 Version: 0.0.1
@@ -2789,21 +2881,21 @@ Description: App运行指示，隐藏App / 小组件名称；无设置项。(支
 Author: crctdd
 Name: 运行指示
 
-Package: com.crctdd.zdsqhzh-ferry
+Package: com.crctdd.yxzs
 Version: 0.0.1
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: crctdd
-Installed-Size: 168
+Installed-Size: 172
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
-Filename: ./debs/com.crctdd.zdsqhzh-ferry_0.0.1_iphoneos-arm64.deb
-Size: 11350
-MD5sum: 6ad342aed476def1c0a7cdff496ee553
-SHA1: b1a2c4f7fa05aa74c6df83e206868edc210326cf
-SHA256: 699869a6d1b025fbc7f5a13cfd49b3668c253086fe55b538b02de9f78d61b4b2
+Filename: ./debs/com.crctdd.yxzs_0.0.1_iphoneos-arm64e.deb
+Size: 12254
+MD5sum: 362e1309f4c637a1282f2a2b96e191cc
+SHA1: 86e6493920ebbe5d7e436ef48867612ddc18c93f
+SHA256: 77d69c8e7f010712b346d3066138a16a50cb1b2e96fa6cea88c23e99daf726aa
 Section: Tweaks
-Description: 仅对Ferry生效；返回桌面自动收起画中画，打开App不显示把手弹出动画。(支持iOS 15-17)
+Description: App运行指示，隐藏App / 小组件名称；无设置项。(支持iOS 15-17)
 Author: crctdd
-Name: 自动收起画中画 (Ferry)
+Name: 运行指示
 
 Package: com.crctdd.zdsqhzh-ferry
 Version: 0.0.1
@@ -2821,21 +2913,21 @@ Description: 仅对Ferry生效；返回桌面自动收起画中画，打开App�
 Author: crctdd
 Name: 自动收起画中画 (Ferry)
 
-Package: com.doimty.fiona
-Version: 0.2
-Architecture: iphoneos-arm64e
-Maintainer: doimty
+Package: com.crctdd.zdsqhzh-ferry
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Maintainer: crctdd
 Installed-Size: 168
-Depends: firmware (>= 15.0)
-Filename: ./debs/com.doimty.fiona_0.2_iphoneos-arm64e.deb
-Size: 2898
-MD5sum: 565eaf9b65d83989ffb9fadfc75e2af9
-SHA1: bd7a960d3e1e775624e95344e1049c7b0eba0c77
-SHA256: afd456d7672c7f40be99dd5c729a8fcaaeaf8f0a3a42d1d2c9b44b7a999235b7
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: ./debs/com.crctdd.zdsqhzh-ferry_0.0.1_iphoneos-arm64.deb
+Size: 11350
+MD5sum: 6ad342aed476def1c0a7cdff496ee553
+SHA1: b1a2c4f7fa05aa74c6df83e206868edc210326cf
+SHA256: 699869a6d1b025fbc7f5a13cfd49b3668c253086fe55b538b02de9f78d61b4b2
 Section: Tweaks
-Description: 锁屏时保持 WiFi 连接。无开关，安装即生效；
-Author: doimty
-Name: Fiona
+Description: 仅对Ferry生效；返回桌面自动收起画中画，打开App不显示把手弹出动画。(支持iOS 15-17)
+Author: crctdd
+Name: 自动收起画中画 (Ferry)
 
 Package: com.doimty.fiona
 Version: 0.2
@@ -2848,6 +2940,22 @@ Size: 2964
 MD5sum: 71e159d9a3fba32ac70642a1dbf5ad58
 SHA1: 5dda7589eca88d8b8feef0516efe8826b7ecda65
 SHA256: 792c871b02c902e8e7a6255f3366f101f75e936bd982c947bb4b26e0be4416f9
+Section: Tweaks
+Description: 锁屏时保持 WiFi 连接。无开关，安装即生效；
+Author: doimty
+Name: Fiona
+
+Package: com.doimty.fiona
+Version: 0.2
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 168
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.doimty.fiona_0.2_iphoneos-arm64e.deb
+Size: 2898
+MD5sum: 565eaf9b65d83989ffb9fadfc75e2af9
+SHA1: bd7a960d3e1e775624e95344e1049c7b0eba0c77
+SHA256: afd456d7672c7f40be99dd5c729a8fcaaeaf8f0a3a42d1d2c9b44b7a999235b7
 Section: Tweaks
 Description: 锁屏时保持 WiFi 连接。无开关，安装即生效；
 Author: doimty
@@ -2887,22 +2995,6 @@ Name: Fiona
 
 Package: com.doimty.fiona
 Version: 0.4-2
-Architecture: iphoneos-arm64
-Maintainer: doimty
-Installed-Size: 304
-Depends: firmware (>= 15.0)
-Filename: ./debs/com.doimty.fiona_0.4-2_iphoneos-arm64.deb
-Size: 5838
-MD5sum: c4238b6ee6eefa513cbe30337818723d
-SHA1: e4d82a26b517950c8323dbb20fad6dbfbb81c662
-SHA256: 1079367fb65f28c1b08679e58b6e52793ffa33c534e9fba99c46512a462c96aa
-Section: Tweaks
-Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
-Author: doimty
-Name: Fiona
-
-Package: com.doimty.fiona
-Version: 0.4-2
 Architecture: iphoneos-arm64e
 Maintainer: doimty
 Installed-Size: 304
@@ -2912,6 +3004,22 @@ Size: 5770
 MD5sum: 5f3e6fac587221f03a469275763b8737
 SHA1: dfe3c8c7a570c4ab4acc020cdbbd1f9b7361e667
 SHA256: 04d34b5dc2f760773a89cfcf0b4ba4fbd83291a4086753aa27e9e25e6c8a6dfb
+Section: Tweaks
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Author: doimty
+Name: Fiona
+
+Package: com.doimty.fiona
+Version: 0.4-2
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.doimty.fiona_0.4-2_iphoneos-arm64.deb
+Size: 5838
+MD5sum: c4238b6ee6eefa513cbe30337818723d
+SHA1: e4d82a26b517950c8323dbb20fad6dbfbb81c662
+SHA256: 1079367fb65f28c1b08679e58b6e52793ffa33c534e9fba99c46512a462c96aa
 Section: Tweaks
 Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
 Author: doimty
@@ -2951,22 +3059,6 @@ Name: Fiona
 
 Package: com.doimty.fiona
 Version: 0.4-4
-Architecture: iphoneos-arm64e
-Maintainer: doimty
-Installed-Size: 304
-Depends: firmware (>= 15.0)
-Filename: ./debs/com.doimty.fiona_0.4-4_iphoneos-arm64e.deb
-Size: 5096
-MD5sum: 1d14408d1f5969d4bc1c18a17d985de1
-SHA1: 82ecd8d602a4e8e076ccf16bba1c3de5802aac49
-SHA256: 29d0bca9e53e56120f82c64319d2d406d93d264c89c555e8713d0c6c6122d8ed
-Section: Tweaks
-Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
-Author: doimty
-Name: Fiona
-
-Package: com.doimty.fiona
-Version: 0.4-4
 Architecture: iphoneos-arm64
 Maintainer: doimty
 Installed-Size: 304
@@ -2976,6 +3068,22 @@ Size: 5158
 MD5sum: 7af5500a0720280e705d3574eb18ce3a
 SHA1: 48e435b6dfb96e0f1d89b26ce597310af78ec139
 SHA256: 3a6040ced9b060fc753568b6925b1f158ad40fb5b0cbd57f22f93e784113b7e6
+Section: Tweaks
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Author: doimty
+Name: Fiona
+
+Package: com.doimty.fiona
+Version: 0.4-4
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: ./debs/com.doimty.fiona_0.4-4_iphoneos-arm64e.deb
+Size: 5096
+MD5sum: 1d14408d1f5969d4bc1c18a17d985de1
+SHA1: 82ecd8d602a4e8e076ccf16bba1c3de5802aac49
+SHA256: 29d0bca9e53e56120f82c64319d2d406d93d264c89c555e8713d0c6c6122d8ed
 Section: Tweaks
 Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
 Author: doimty
@@ -3072,25 +3180,6 @@ Name: insulation
 
 Package: com.doimty.insulation
 Version: 0.1.43.5
-Architecture: iphoneos-arm64
-Maintainer: doimty
-Installed-Size: 920
-Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.be-huge.insulation
-Replaces: com.be-huge.insulation
-Provides: com.be-huge.insulation
-Filename: ./debs/com.doimty.insulation_0.1.43.5_iphoneos-arm64.deb
-Size: 107020
-MD5sum: dbf6991ab6dc1637e8c27f6dc2dd99e8
-SHA1: b3bca6f2f1bc4e725b9f97e60bee41bb87ed36c1
-SHA256: dd3fbf44cfdf1702c1cdef7b90a06ae02af25dfb92e43e2a8535f5ab31f9dd9a
-Section: Tweaks
-Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
-Author: be-huge & doimty
-Name: insulation
-
-Package: com.doimty.insulation
-Version: 0.1.43.5
 Architecture: iphoneos-arm64e
 Maintainer: doimty
 Installed-Size: 916
@@ -3109,19 +3198,19 @@ Author: be-huge & doimty
 Name: insulation
 
 Package: com.doimty.insulation
-Version: 0.1.43.6
-Architecture: iphoneos-arm64e
+Version: 0.1.43.5
+Architecture: iphoneos-arm64
 Maintainer: doimty
-Installed-Size: 916
+Installed-Size: 920
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
 Conflicts: com.be-huge.insulation
 Replaces: com.be-huge.insulation
 Provides: com.be-huge.insulation
-Filename: ./debs/com.doimty.insulation_0.1.43.6_iphoneos-arm64e.deb
-Size: 104898
-MD5sum: 7ee992db5a14c5c8dcaa0c28e4578ce1
-SHA1: ad02828231f924ee5120a516347e4e277023d80e
-SHA256: 8f58ae91259974f1ee0ca1e7d6bfcc1972e362269fce822818c8c38f5abe029e
+Filename: ./debs/com.doimty.insulation_0.1.43.5_iphoneos-arm64.deb
+Size: 107020
+MD5sum: dbf6991ab6dc1637e8c27f6dc2dd99e8
+SHA1: b3bca6f2f1bc4e725b9f97e60bee41bb87ed36c1
+SHA256: dd3fbf44cfdf1702c1cdef7b90a06ae02af25dfb92e43e2a8535f5ab31f9dd9a
 Section: Tweaks
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
 Author: be-huge & doimty
@@ -3141,6 +3230,25 @@ Size: 107212
 MD5sum: 6c8d6537cf8a403d295f33913ae2bcb9
 SHA1: 1b593521eb173bfcd988ff1115270732462e7a0a
 SHA256: 7e1c96bb88da17082bd10542456db4f06169cefefa1058b7f631715a6e1484bd
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 0.1.43.6
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 916
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_0.1.43.6_iphoneos-arm64e.deb
+Size: 104898
+MD5sum: 7ee992db5a14c5c8dcaa0c28e4578ce1
+SHA1: ad02828231f924ee5120a516347e4e277023d80e
+SHA256: 8f58ae91259974f1ee0ca1e7d6bfcc1972e362269fce822818c8c38f5abe029e
 Section: Tweaks
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
 Author: be-huge & doimty
@@ -3167,26 +3275,6 @@ Name: insulation
 
 Package: com.doimty.insulation
 Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: doimty
-Installed-Size: 968
-Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
-Recommends: com.opa334.ccsupport
-Conflicts: com.be-huge.insulation
-Replaces: com.be-huge.insulation
-Provides: com.be-huge.insulation
-Filename: ./debs/com.doimty.insulation_1.0.0_iphoneos-arm64e.deb
-Size: 116666
-MD5sum: 0a602d4265eaef0cddf67921c580a68c
-SHA1: 7d945eea2d6c561f7895f096fd147ea91b2328e0
-SHA256: da68a3a4604a185aeb7159e68e8d75387a435186f70f0257c16d1fd8df9b4041
-Section: Tweaks
-Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
-Author: be-huge & doimty
-Name: insulation
-
-Package: com.doimty.insulation
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: doimty
 Installed-Size: 968
@@ -3200,6 +3288,26 @@ Size: 119452
 MD5sum: bb585fccfd6f09824945b35d8fbcb3d8
 SHA1: 1c923524f9737c972e736ada5a760dcedfef8305
 SHA256: 5fbba4b381a80a4eb4d256fb22600bd5d2046f74a2903ceba682814d5ddb4ffc
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 968
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: ./debs/com.doimty.insulation_1.0.0_iphoneos-arm64e.deb
+Size: 116666
+MD5sum: 0a602d4265eaef0cddf67921c580a68c
+SHA1: 7d945eea2d6c561f7895f096fd147ea91b2328e0
+SHA256: da68a3a4604a185aeb7159e68e8d75387a435186f70f0257c16d1fd8df9b4041
 Section: Tweaks
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
 Author: be-huge & doimty
@@ -3242,22 +3350,6 @@ Name: MntKit
 
 Package: com.doimty.mntkit
 Version: 3.2.3
-Architecture: iphoneos-arm64
-Maintainer: doimty
-Installed-Size: 2388
-Depends: firmware (>= 15.0), unrar
-Filename: ./debs/com.doimty.mntkit_3.2.3_iphoneos-arm64.deb
-Size: 568200
-MD5sum: 1a68fd84a6545fe177bd03e2e27eb352
-SHA1: 5de80b21e6213a822c6c875720d022f3e0278d3b
-SHA256: 3207998034aeee584d1bafe91ac9c4f13d68f9e8ce4754f41fb72801744b5410
-Section: Tweaks
-Description: Cover system directories with writable mirrors (bindfs), managed by a root daemon.
-Author: doimty
-Name: MntKit
-
-Package: com.doimty.mntkit
-Version: 3.2.3
 Architecture: iphoneos-arm64e
 Maintainer: doimty
 Installed-Size: 2388
@@ -3267,6 +3359,22 @@ Size: 569216
 MD5sum: 8ca1218c0135739c44e2d0c1365e23d6
 SHA1: a27a516f45f596259d93649bed835ab6a6e9d3b4
 SHA256: e7d52f41530d0721fb4c4873aac9927dcfd29907bbd4b5a9a699b36e382267ba
+Section: Tweaks
+Description: Cover system directories with writable mirrors (bindfs), managed by a root daemon.
+Author: doimty
+Name: MntKit
+
+Package: com.doimty.mntkit
+Version: 3.2.3
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 2388
+Depends: firmware (>= 15.0), unrar
+Filename: ./debs/com.doimty.mntkit_3.2.3_iphoneos-arm64.deb
+Size: 568200
+MD5sum: 1a68fd84a6545fe177bd03e2e27eb352
+SHA1: 5de80b21e6213a822c6c875720d022f3e0278d3b
+SHA256: 3207998034aeee584d1bafe91ac9c4f13d68f9e8ce4754f41fb72801744b5410
 Section: Tweaks
 Description: Cover system directories with writable mirrors (bindfs), managed by a root daemon.
 Author: doimty
@@ -3306,22 +3414,6 @@ Name: NR Manager
 
 Package: com.doimty.nrmanager
 Version: 2.0.6
-Architecture: iphoneos-arm64
-Maintainer: doimty
-Installed-Size: 1136
-Depends: mobilesubstrate, com.opa334.ccsupport
-Filename: ./debs/com.doimty.nrmanager_2.0.6_iphoneos-arm64.deb
-Size: 176996
-MD5sum: cf5ca4822c2e1d41a891a63275854549
-SHA1: c4636dbceeb745f44b7e6ec50354ecd0ac17a682
-SHA256: d22538227b9b3c44b069d587fc57fa6800a52a526ee47b1992b844f3cbff3b7d
-Section: Control Center (Modules)
-Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
-Author: doimty
-Name: NR Manager
-
-Package: com.doimty.nrmanager
-Version: 2.0.6
 Architecture: iphoneos-arm64e
 Maintainer: doimty
 Installed-Size: 1152
@@ -3337,16 +3429,16 @@ Author: doimty
 Name: NR Manager
 
 Package: com.doimty.nrmanager
-Version: 2.0.9
-Architecture: iphoneos-arm64e
+Version: 2.0.6
+Architecture: iphoneos-arm64
 Maintainer: doimty
-Installed-Size: 1548
+Installed-Size: 1136
 Depends: mobilesubstrate, com.opa334.ccsupport
-Filename: ./debs/com.doimty.nrmanager_2.0.9_iphoneos-arm64e.deb
-Size: 236718
-MD5sum: e42e612d051174566d71b54d09c8daac
-SHA1: 361a9102e58bc9df4f3b3e9a7fb24053b3bc01e6
-SHA256: 05a7401eca9340c599b6bc2d0a9ea4565eccfc22d291efa47f25846aca0c692f
+Filename: ./debs/com.doimty.nrmanager_2.0.6_iphoneos-arm64.deb
+Size: 176996
+MD5sum: cf5ca4822c2e1d41a891a63275854549
+SHA1: c4636dbceeb745f44b7e6ec50354ecd0ac17a682
+SHA256: d22538227b9b3c44b069d587fc57fa6800a52a526ee47b1992b844f3cbff3b7d
 Section: Control Center (Modules)
 Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
 Author: doimty
@@ -3368,22 +3460,21 @@ Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollb
 Author: doimty
 Name: NR Manager
 
-Package: com.doimty.promotion
-Version: 1.0.11
-Architecture: iphoneos-arm64
+Package: com.doimty.nrmanager
+Version: 2.0.9
+Architecture: iphoneos-arm64e
 Maintainer: doimty
-Installed-Size: 108
-Depends: mobilesubstrate
-Filename: ./debs/com.doimty.promotion_1.0.11_iphoneos-arm64.deb
-Size: 16710
-MD5sum: 25325a3c9a3b24dead546d42869d0b79
-SHA1: 5694e3949b3c33f2cfc809c24987b438d7abbb7f
-SHA256: a0d8465cf376eccfd60f39eaba986b89325d082e53fac4da9dae24fed8db5e7d
-Section: Tweaks
-Description: Force global 120Hz ProMotion on iPhone 13 Pro+. Bypasses the 80Hz system cap and maintains 120Hz in apps that block tweak injection via a persistent keepalive DisplayLink.
-Tag: supports::roothide
+Installed-Size: 1548
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/com.doimty.nrmanager_2.0.9_iphoneos-arm64e.deb
+Size: 236718
+MD5sum: e42e612d051174566d71b54d09c8daac
+SHA1: 361a9102e58bc9df4f3b3e9a7fb24053b3bc01e6
+SHA256: 05a7401eca9340c599b6bc2d0a9ea4565eccfc22d291efa47f25846aca0c692f
+Section: Control Center (Modules)
+Description: Per-SIM 5G NR / 4G LTE band restriction with automatic safety rollback, and a live serving-band Control Center tile.
 Author: doimty
-Name: ProMotion 120Hz
+Name: NR Manager
 
 Package: com.doimty.promotion
 Version: 1.0.11
@@ -3398,6 +3489,23 @@ SHA1: b2698740b46b77ab64d60d16e6044716b3a3adba
 SHA256: 440bf37bc3cdd0ccc5a0c823e861a4c514f4423e91dc2649ebb2e801c3596900
 Section: Tweaks
 Description: Force global 120Hz ProMotion, bypass the 80Hz system cap. iPhone 13 Pro and above only.
+Tag: supports::roothide
+Author: doimty
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.11
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 108
+Depends: mobilesubstrate
+Filename: ./debs/com.doimty.promotion_1.0.11_iphoneos-arm64.deb
+Size: 16710
+MD5sum: 25325a3c9a3b24dead546d42869d0b79
+SHA1: 5694e3949b3c33f2cfc809c24987b438d7abbb7f
+SHA256: a0d8465cf376eccfd60f39eaba986b89325d082e53fac4da9dae24fed8db5e7d
+Section: Tweaks
+Description: Force global 120Hz ProMotion on iPhone 13 Pro+. Bypasses the 80Hz system cap and maintains 120Hz in apps that block tweak injection via a persistent keepalive DisplayLink.
 Tag: supports::roothide
 Author: doimty
 Name: ProMotion 120Hz
@@ -3439,6 +3547,23 @@ Name: ProMotion 120Hz
 
 Package: com.doimty.promotion
 Version: 1.0.14-1
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 236
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: ./debs/com.doimty.promotion_1.0.14-1_iphoneos-arm64.deb
+Size: 27900
+MD5sum: f1785e4cd8c3cb23b9bd2930c3163901
+SHA1: d7938042544ac91bc6cf5140f3cb671cf11c873e
+SHA256: 60ba8d1f216b55f4e7ae9592ec3f5faa62a0cf40fb445696d083fd42876f5b63
+Section: Tweaks
+Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests and a persistent SpringBoard keepalive.
+Author: doimty
+Name: ProMotion 120Hz
+
+Package: com.doimty.promotion
+Version: 1.0.14-1
 Architecture: iphoneos-arm64e
 Maintainer: doimty
 Installed-Size: 108
@@ -3452,23 +3577,6 @@ SHA256: b96bfa462178b034897400cec04cdbd334a27453f8582f6738de0dc6e7c741ff
 Section: Tweaks
 Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests and a persistent SpringBoard keepalive.
 Tag: supports::roothide
-Author: doimty
-Name: ProMotion 120Hz
-
-Package: com.doimty.promotion
-Version: 1.0.14-1
-Architecture: iphoneos-arm64
-Maintainer: doimty
-Installed-Size: 236
-Depends: firmware (>= 15.0), mobilesubstrate
-Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
-Filename: ./debs/com.doimty.promotion_1.0.14-1_iphoneos-arm64.deb
-Size: 27900
-MD5sum: f1785e4cd8c3cb23b9bd2930c3163901
-SHA1: d7938042544ac91bc6cf5140f3cb671cf11c873e
-SHA256: 60ba8d1f216b55f4e7ae9592ec3f5faa62a0cf40fb445696d083fd42876f5b63
-Section: Tweaks
-Description: High-refresh policy tweak for supported iPhone Pro models, with app and system refresh requests and a persistent SpringBoard keepalive.
 Author: doimty
 Name: ProMotion 120Hz
 
@@ -3786,26 +3894,6 @@ Name: Vedette
 
 Package: com.doimty.vedette
 Version: 1.1.14-9
-Architecture: iphoneos-arm64
-Maintainer: doimty
-Installed-Size: 1532
-Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
-Conflicts: com.udevs.vedette
-Replaces: com.udevs.vedette
-Filename: ./debs/com.doimty.vedette_1.1.14-9_iphoneos-arm64.deb
-Size: 279872
-MD5sum: 2eb550a890cca79a62a471af417a914e
-SHA1: 45dc3d9b4dbb3ffa3241e23ff3bb512f137be0e8
-SHA256: bcf14660456067521737839a18aadb27c391bcf5b490a9d12d28480644b4c3d9
-Section: Tweaks
-Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
-Author: udevs
-Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
-Icon: https://doimty.github.io/icons/com.doimty.vedette.png
-Name: Vedette
-
-Package: com.doimty.vedette
-Version: 1.1.14-9
 Architecture: iphoneos-arm64e
 Maintainer: doimty
 Installed-Size: 1532
@@ -3825,18 +3913,18 @@ Icon: https://doimty.github.io/icons/com.doimty.vedette.png
 Name: Vedette
 
 Package: com.doimty.vedette
-Version: 1.1.15-1
+Version: 1.1.14-9
 Architecture: iphoneos-arm64
 Maintainer: doimty
-Installed-Size: 1688
+Installed-Size: 1532
 Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
 Conflicts: com.udevs.vedette
 Replaces: com.udevs.vedette
-Filename: ./debs/com.doimty.vedette_1.1.15-1_iphoneos-arm64.deb
-Size: 325068
-MD5sum: 4c4fd6d7f6ba836c2835e44804f4d0f6
-SHA1: 163b7a39a74e1f8806a48eb84fe86d4d30cd163e
-SHA256: cb99bdc07ee6fef7eeeeddebd93bd7a784c05a84362784ce06d00b96a8ef32eb
+Filename: ./debs/com.doimty.vedette_1.1.14-9_iphoneos-arm64.deb
+Size: 279872
+MD5sum: 2eb550a890cca79a62a471af417a914e
+SHA1: 45dc3d9b4dbb3ffa3241e23ff3bb512f137be0e8
+SHA256: bcf14660456067521737839a18aadb27c391bcf5b490a9d12d28480644b4c3d9
 Section: Tweaks
 Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
 Author: udevs
@@ -3857,6 +3945,26 @@ Size: 321592
 MD5sum: 5a522d708cb73140bdd4a5a13d826e3f
 SHA1: 4bfc92b409c53d84555e0036dd393cd2955d92c0
 SHA256: 7795a05df22dd496c80119a9bbe079f885f02f4d1b9b0130e3c23fb1721508e9
+Section: Tweaks
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Author: udevs
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Name: Vedette
+
+Package: com.doimty.vedette
+Version: 1.1.15-1
+Architecture: iphoneos-arm64
+Maintainer: doimty
+Installed-Size: 1688
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: ./debs/com.doimty.vedette_1.1.15-1_iphoneos-arm64.deb
+Size: 325068
+MD5sum: 4c4fd6d7f6ba836c2835e44804f4d0f6
+SHA1: 163b7a39a74e1f8806a48eb84fe86d4d30cd163e
+SHA256: cb99bdc07ee6fef7eeeeddebd93bd7a784c05a84362784ce06d00b96a8ef32eb
 Section: Tweaks
 Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
 Author: udevs
@@ -4038,22 +4146,6 @@ Name: Veil
 
 Package: com.icraze.boringsslcertfix
 Version: 1.2
-Architecture: iphoneos-arm64
-Maintainer: iCraze
-Installed-Size: 136
-Depends: mobilesubstrate, firmware (>= 12.0)
-Filename: ./debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm64.deb
-Size: 3078
-MD5sum: f32c0cb5bf0ab547672a206fd335e818
-SHA1: d0015870d21f087f20717691ab4739bdf4e8c080
-SHA256: a475c513c6e95e4f5d024eeebcc78fab4371d32d215a7fa098b42190a2e04dee
-Section: Tweaks
-Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
-Author: iCraze
-Name: BoringSSLCertFix
-
-Package: com.icraze.boringsslcertfix
-Version: 1.2
 Architecture: iphoneos-arm
 Maintainer: iCraze
 Installed-Size: 136
@@ -4084,6 +4176,22 @@ Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validati
 Author: iCraze
 Name: BoringSSLCertFix
 
+Package: com.icraze.boringsslcertfix
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: iCraze
+Installed-Size: 136
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debs/com.icraze.boringsslcertfix_1.2_iphoneos-arm64.deb
+Size: 3078
+MD5sum: f32c0cb5bf0ab547672a206fd335e818
+SHA1: d0015870d21f087f20717691ab4739bdf4e8c080
+SHA256: a475c513c6e95e4f5d024eeebcc78fab4371d32d215a7fa098b42190a2e04dee
+Section: Tweaks
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
 Package: com.icraze.fuckoffairdrop
 Version: 1.0
 Architecture: iphoneos-arm
@@ -4102,22 +4210,6 @@ Name: Fuck Off AirDrop
 
 Package: com.icraze.fuckoffairdrop
 Version: 1.0
-Architecture: iphoneos-arm64e
-Maintainer: iCraze
-Installed-Size: 168
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.icraze.fuckoffairdrop_1.0_iphoneos-arm64e.deb
-Size: 2874
-MD5sum: 51dd62db38d427b833a07f9bc9991d05
-SHA1: 1d90b10189940a59b62b6043a65147969610d29f
-SHA256: 8bf600f7e2f34b657cb0b4d6e30d16ad99384e1edd577f951c27bdaecf97f5c8
-Section: Tweaks
-Description: Stop AirDrop from automatically installing .ipa files
-Author: iCraze
-Name: Fuck Off AirDrop
-
-Package: com.icraze.fuckoffairdrop
-Version: 1.0
 Architecture: iphoneos-arm64
 Maintainer: iCraze
 Installed-Size: 168
@@ -4127,6 +4219,22 @@ Size: 2656
 MD5sum: 359ff2c8439d811274f3cddd099a15a2
 SHA1: 6140eec5f9fa1137b56fc958834188435d77c4e4
 SHA256: d601c4342f096834401ef3e58bd6306df034e16df9aa231a93b74ef1f1b22b52
+Section: Tweaks
+Description: Stop AirDrop from automatically installing .ipa files
+Author: iCraze
+Name: Fuck Off AirDrop
+
+Package: com.icraze.fuckoffairdrop
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.icraze.fuckoffairdrop_1.0_iphoneos-arm64e.deb
+Size: 2874
+MD5sum: 51dd62db38d427b833a07f9bc9991d05
+SHA1: 1d90b10189940a59b62b6043a65147969610d29f
+SHA256: 8bf600f7e2f34b657cb0b4d6e30d16ad99384e1edd577f951c27bdaecf97f5c8
 Section: Tweaks
 Description: Stop AirDrop from automatically installing .ipa files
 Author: iCraze
@@ -4150,22 +4258,6 @@ Name: MobileBackupFix
 
 Package: com.icraze.mobilebackupfix
 Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: iCraze
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: ./debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64.deb
-Size: 3484
-MD5sum: b3da8fdbf1704b8744ea108148bed57b
-SHA1: 120b04f690b21d9c85584ea7c35627c5e2c744a9
-SHA256: 58cc920f479cb054350f02bf1ebffa702d9e22b33630cd0f0df40a37f2791d90
-Section: Tweaks
-Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
-Author: iCraze
-Name: MobileBackupFix
-
-Package: com.icraze.mobilebackupfix
-Version: 1.0
 Architecture: iphoneos-arm
 Maintainer: iCraze
 Installed-Size: 168
@@ -4180,21 +4272,21 @@ Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
 Author: iCraze
 Name: MobileBackupFix
 
-Package: com.icraze.nosettingsads
+Package: com.icraze.mobilebackupfix
 Version: 1.0
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: iCraze
 Installed-Size: 168
 Depends: mobilesubstrate
-Filename: ./debs/com.icraze.nosettingsads_1.0_iphoneos-arm.deb
-Size: 3970
-MD5sum: c1692489e2e5378ea7c7a038754c52b8
-SHA1: cc89c4fdc0419c4d7077c2a5127b8da5e77121a3
-SHA256: bdaa0bcf0dfcf75934ff513940c5006817746f5eb956a1eaed73e2085d15c50d
+Filename: ./debs/com.icraze.mobilebackupfix_1.0_iphoneos-arm64.deb
+Size: 3484
+MD5sum: b3da8fdbf1704b8744ea108148bed57b
+SHA1: 120b04f690b21d9c85584ea7c35627c5e2c744a9
+SHA256: 58cc920f479cb054350f02bf1ebffa702d9e22b33630cd0f0df40a37f2791d90
 Section: Tweaks
-Description: Remove iCloud ads from the Settings app
+Description: Backport of the iOS 27.3.1 MobileBackup SQLite handling fix
 Author: iCraze
-Name: NoSettingsAds
+Name: MobileBackupFix
 
 Package: com.icraze.nosettingsads
 Version: 1.0
@@ -4228,21 +4320,21 @@ Description: Remove iCloud ads from the Settings app
 Author: iCraze
 Name: NoSettingsAds
 
-Package: com.iosdump.memorycontrol
-Version: 1.3
+Package: com.icraze.nosettingsads
+Version: 1.0
 Architecture: iphoneos-arm
-Maintainer: iosdump
-Installed-Size: 780
-Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/com.iosdump.memorycontrol_1.3_iphoneos-arm.deb
-Size: 92030
-MD5sum: ba5755b2c0832d94f937b6c3aa312cf8
-SHA1: 903c361807983fd8c20a7ada8d1c924852e33985
-SHA256: d87b1a110f54d9da9d294052cc564856d23f3619d23e6997ba31d340abf7909d
+Maintainer: iCraze
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.icraze.nosettingsads_1.0_iphoneos-arm.deb
+Size: 3970
+MD5sum: c1692489e2e5378ea7c7a038754c52b8
+SHA1: cc89c4fdc0419c4d7077c2a5127b8da5e77121a3
+SHA256: bdaa0bcf0dfcf75934ff513940c5006817746f5eb956a1eaed73e2085d15c50d
 Section: Tweaks
-Description: iOS 14-17 进程内存与优先级调整
-Author: iosdump
-Name: MemoryControlX
+Description: Remove iCloud ads from the Settings app
+Author: iCraze
+Name: NoSettingsAds
 
 Package: com.iosdump.memorycontrol
 Version: 1.3
@@ -4255,6 +4347,22 @@ Size: 90378
 MD5sum: 3ab1a52ff1aec2b32642d32097f120ec
 SHA1: 16fe4dcf00d0db90beb81fd77c5f254b3c2a5056
 SHA256: c3f4dc8efc4a5a7f789fcb69d35efb97c1cb51154f213881fc11328691acec65
+Section: Tweaks
+Description: iOS 14-17 进程内存与优先级调整
+Author: iosdump
+Name: MemoryControlX
+
+Package: com.iosdump.memorycontrol
+Version: 1.3
+Architecture: iphoneos-arm
+Maintainer: iosdump
+Installed-Size: 780
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/com.iosdump.memorycontrol_1.3_iphoneos-arm.deb
+Size: 92030
+MD5sum: ba5755b2c0832d94f937b6c3aa312cf8
+SHA1: 903c361807983fd8c20a7ada8d1c924852e33985
+SHA256: d87b1a110f54d9da9d294052cc564856d23f3619d23e6997ba31d340abf7909d
 Section: Tweaks
 Description: iOS 14-17 进程内存与优先级调整
 Author: iosdump
@@ -4275,6 +4383,22 @@ Section: Tweaks
 Description: iOS 14-17 进程内存与优先级调整
 Author: iosdump
 Name: MemoryControlX
+
+Package: com.iosdump.screenrecordnostatusbar
+Version: 0.1
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: ./debs/com.iosdump.screenrecordnostatusbar_0.1_iphoneos-arm64e.deb
+Size: 5544
+MD5sum: b059901226309364e1de5b2bb65e924b
+SHA1: 178ca76d18411b2e9ed22dba50594aa6775318b8
+SHA256: 36c8a814c849266df270f068140bededa6337dabca63eb186dd9c8ecafc1344b
+Section: Tweaks
+Description: iOS 14-17 录屏时全程隐藏状态栏，无设置项。(防止某些人盯着状态栏猜用户)
+Author: iosdump
+Name: ScreenRecordNoStatusBar
 
 Package: com.iosdump.screenrecordnostatusbar
 Version: 0.1
@@ -4308,21 +4432,21 @@ Description: iOS 14-17 录屏时全程隐藏状态栏，无设置项。(防止�
 Author: iosdump
 Name: ScreenRecordNoStatusBar
 
-Package: com.iosdump.screenrecordnostatusbar
+Package: com.iosdump.screenshotnostatusbar
 Version: 0.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: iosdump
 Installed-Size: 168
 Depends: mobilesubstrate
-Filename: ./debs/com.iosdump.screenrecordnostatusbar_0.1_iphoneos-arm64e.deb
-Size: 5544
-MD5sum: b059901226309364e1de5b2bb65e924b
-SHA1: 178ca76d18411b2e9ed22dba50594aa6775318b8
-SHA256: 36c8a814c849266df270f068140bededa6337dabca63eb186dd9c8ecafc1344b
+Filename: ./debs/com.iosdump.screenshotnostatusbar_0.1_iphoneos-arm64.deb
+Size: 5176
+MD5sum: 9c9dcf47918497fe2dd5a850a1e1b4bf
+SHA1: 371b3c0b230789d8f7801d9a9daf0824844199fc
+SHA256: 25115e1544a390b2f85f7db02e43c5f12d38901c9418dde52f2665c1664b9989
 Section: Tweaks
-Description: iOS 14-17 录屏时全程隐藏状态栏，无设置项。(防止某些人盯着状态栏猜用户)
+Description: iOS 14-17 截图时隐藏状态栏，无设置项。(防止某些人盯着状态栏猜用户)
 Author: iosdump
-Name: ScreenRecordNoStatusBar
+Name: ScreenshotNoStatusBar
 
 Package: com.iosdump.screenshotnostatusbar
 Version: 0.1
@@ -4356,34 +4480,18 @@ Description: iOS 14-17 截图时隐藏状态栏，无设置项。(防止某些�
 Author: iosdump
 Name: ScreenshotNoStatusBar
 
-Package: com.iosdump.screenshotnostatusbar
-Version: 0.1
-Architecture: iphoneos-arm64
-Maintainer: iosdump
-Installed-Size: 168
-Depends: mobilesubstrate
-Filename: ./debs/com.iosdump.screenshotnostatusbar_0.1_iphoneos-arm64.deb
-Size: 5176
-MD5sum: 9c9dcf47918497fe2dd5a850a1e1b4bf
-SHA1: 371b3c0b230789d8f7801d9a9daf0824844199fc
-SHA256: 25115e1544a390b2f85f7db02e43c5f12d38901c9418dde52f2665c1664b9989
-Section: Tweaks
-Description: iOS 14-17 截图时隐藏状态栏，无设置项。(防止某些人盯着状态栏猜用户)
-Author: iosdump
-Name: ScreenshotNoStatusBar
-
 Package: com.iosdump.shellx
 Version: 12.0
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: iosdump
-Installed-Size: 11788
+Installed-Size: 11756
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
-Filename: ./debs/com.iosdump.shellx_12.0_iphoneos-arm.deb
-Size: 3052752
-MD5sum: a1e8d0a470581cef251a5b8b8ce8482f
-SHA1: e85404f691662aa91bebebcc518f2ad92a8151c5
-SHA256: 4a15f323eb4f3a2efd5a8b4be59e16c8724ced2e514f0448fcc14812b1d33d26
+Filename: ./debs/com.iosdump.shellx_12.0_iphoneos-arm64e.deb
+Size: 3057438
+MD5sum: d15d781cefbdf7005a71085f89065483
+SHA1: 34f9b4d75986d6fa85021ff46b910a6e9baf90b6
+SHA256: d00b953b768ec95e2d032721ab8f819fdc87f66b8331126780f4c847911626fb
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4408,16 +4516,16 @@ Name: SHELLX
 
 Package: com.iosdump.shellx
 Version: 12.0
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: iosdump
-Installed-Size: 11756
+Installed-Size: 11788
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
-Filename: ./debs/com.iosdump.shellx_12.0_iphoneos-arm64e.deb
-Size: 3057438
-MD5sum: d15d781cefbdf7005a71085f89065483
-SHA1: 34f9b4d75986d6fa85021ff46b910a6e9baf90b6
-SHA256: d00b953b768ec95e2d032721ab8f819fdc87f66b8331126780f4c847911626fb
+Filename: ./debs/com.iosdump.shellx_12.0_iphoneos-arm.deb
+Size: 3052752
+MD5sum: a1e8d0a470581cef251a5b8b8ce8482f
+SHA1: e85404f691662aa91bebebcc518f2ad92a8151c5
+SHA256: 4a15f323eb4f3a2efd5a8b4be59e16c8724ced2e514f0448fcc14812b1d33d26
 Section: Tweaks
 Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
 Author: iosdump
@@ -4477,23 +4585,6 @@ Name: iData
 
 Package: com.nan.bindfs
 Version: 0.7.1
-Architecture: iphoneos-arm64
-Maintainer: 无尽伤痛都锁进黑夜 & Grok & zhaonan
-Depends: firmware (>> 14.0), preferenceloader
-Conflicts: mobilesubstrate (= 999)
-Filename: ./debs/com.nan.bindfs_0.7.1_iphoneos-arm64.deb
-Size: 42340
-MD5sum: 6a5ab67c3ff2f413c36c8edb3a16ba5d
-SHA1: 331b378488028730216fba1e978c43a9a8cf3444
-SHA256: 93e28d9e5d9f5a2773a6fb6e907c008a696123dc4ba5a9d2c90ef73b558d9c40
-Section: System
-Description: bindfs 挂载工具
-Author: 无尽伤痛都锁进黑夜 & Grok & zhaonan
-Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
-Name: mount_bindfs
-
-Package: com.nan.bindfs
-Version: 0.7.1
 Architecture: iphoneos-arm64e
 Maintainer: 无尽伤痛都锁进黑夜 & Grok & zhaonan
 Depends: firmware (>> 14.0), preferenceloader
@@ -4503,6 +4594,23 @@ Size: 39252
 MD5sum: 90b0556f7bf6c64ca3ffcef8ed7f5fa6
 SHA1: 1b8f4ce4721a0a61fefda2cfd148466a5b293083
 SHA256: 5ae4823b735cc151f796d7a8c719033504a0877fffc835abbd8caf0fe44e4640
+Section: System
+Description: bindfs 挂载工具
+Author: 无尽伤痛都锁进黑夜 & Grok & zhaonan
+Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
+Name: mount_bindfs
+
+Package: com.nan.bindfs
+Version: 0.7.1
+Architecture: iphoneos-arm64
+Maintainer: 无尽伤痛都锁进黑夜 & Grok & zhaonan
+Depends: firmware (>> 14.0), preferenceloader
+Conflicts: mobilesubstrate (= 999)
+Filename: ./debs/com.nan.bindfs_0.7.1_iphoneos-arm64.deb
+Size: 42340
+MD5sum: 6a5ab67c3ff2f413c36c8edb3a16ba5d
+SHA1: 331b378488028730216fba1e978c43a9a8cf3444
+SHA256: 93e28d9e5d9f5a2773a6fb6e907c008a696123dc4ba5a9d2c90ef73b558d9c40
 Section: System
 Description: bindfs 挂载工具
 Author: 无尽伤痛都锁进黑夜 & Grok & zhaonan
@@ -4559,6 +4667,22 @@ Name: 巨魔R
 
 Package: com.opa334.trollstorelite
 Version: 2.1.1
+Architecture: iphoneos-arm
+Maintainer: opa334
+Installed-Size: 592
+Depends: ldid
+Filename: ./debs/com.opa334.trollstorelite_2.1.1_iphoneos-arm.deb
+Size: 213316
+MD5sum: 1a8f866aa0c989683cb37810ff4699d1
+SHA1: 399c181fc020f7bc55d6da0b008ef9842f9e6450
+SHA256: 15901a97f599bf38f4e919ec782f63b66d0a3d87cccecf04184c62ea70578aba
+Section: Applications
+Description: TrollStore for jailbroken iOS
+Author: opa334
+Name: TrollStore Lite
+
+Package: com.opa334.trollstorelite
+Version: 2.1.1
 Architecture: iphoneos-arm64
 Maintainer: opa334
 Installed-Size: 592
@@ -4590,16 +4714,16 @@ Author: opa334
 Name: TrollStore Lite (RootHide)
 
 Package: com.opa334.trollstorelite
-Version: 2.1.1
-Architecture: iphoneos-arm
+Version: 2.1.1-260903
+Architecture: iphoneos-arm64
 Maintainer: opa334
-Installed-Size: 592
+Installed-Size: 8140
 Depends: ldid
-Filename: ./debs/com.opa334.trollstorelite_2.1.1_iphoneos-arm.deb
-Size: 213316
-MD5sum: 1a8f866aa0c989683cb37810ff4699d1
-SHA1: 399c181fc020f7bc55d6da0b008ef9842f9e6450
-SHA256: 15901a97f599bf38f4e919ec782f63b66d0a3d87cccecf04184c62ea70578aba
+Filename: ./debs/com.opa334.trollstorelite_2.1.1-260903_iphoneos-arm64.deb
+Size: 2217716
+MD5sum: 3423268c5da0306a4f4ece69e3a33cd1
+SHA1: 1385d6a0f943a838e9bd3bf36e2db037bb6e7d67
+SHA256: 26f28629e2d461c5045eb735b6487a5d3d15cb122ac672a28f0f67b7ff2190c3
 Section: Applications
 Description: TrollStore for jailbroken iOS
 Author: opa334
@@ -4622,18 +4746,18 @@ Author: opa334
 Name: TrollStore Lite (RootHide)
 
 Package: com.opa334.trollstorelite
-Version: 2.1.1-260903
+Version: 2.1.1-260910
 Architecture: iphoneos-arm64
 Maintainer: opa334
 Installed-Size: 8140
 Depends: ldid
-Filename: ./debs/com.opa334.trollstorelite_2.1.1-260903_iphoneos-arm64.deb
-Size: 2217716
-MD5sum: 3423268c5da0306a4f4ece69e3a33cd1
-SHA1: 1385d6a0f943a838e9bd3bf36e2db037bb6e7d67
-SHA256: 26f28629e2d461c5045eb735b6487a5d3d15cb122ac672a28f0f67b7ff2190c3
+Filename: ./debs/com.opa334.trollstorelite_2.1.1-260910_iphoneos-arm64.deb
+Size: 2217896
+MD5sum: f27da2075c784e20d2566f8656314551
+SHA1: 67aff058a00f9f468912fb295b7f1df856bbcd6b
+SHA256: 1277544de31c1de93c588036d541f357e13f1103517e843e193bf995aa7c2cf5
 Section: Applications
-Description: TrollStore for jailbroken iOS
+Description: TrollStore for jailbroken iOS (iosdump魔改版)
 Author: opa334
 Name: TrollStore Lite
 
@@ -4652,22 +4776,6 @@ Section: Applications
 Description: TrollStore for RootHide jailbroken iOS (iosdump魔改版)
 Author: opa334
 Name: TrollStore Lite (RootHide)
-
-Package: com.opa334.trollstorelite
-Version: 2.1.1-260910
-Architecture: iphoneos-arm64
-Maintainer: opa334
-Installed-Size: 8140
-Depends: ldid
-Filename: ./debs/com.opa334.trollstorelite_2.1.1-260910_iphoneos-arm64.deb
-Size: 2217896
-MD5sum: f27da2075c784e20d2566f8656314551
-SHA1: 67aff058a00f9f468912fb295b7f1df856bbcd6b
-SHA256: 1277544de31c1de93c588036d541f357e13f1103517e843e193bf995aa7c2cf5
-Section: Applications
-Description: TrollStore for jailbroken iOS (iosdump魔改版)
-Author: opa334
-Name: TrollStore Lite
 
 Package: com.opa334.trollstorelite
 Version: 2.1.1-261003
@@ -4701,21 +4809,6 @@ Name: TrollStore Lite (RootHide)
 
 Package: com.opa334.trollstorelite
 Version: 2.1.1-261004
-Architecture: iphoneos-arm64e
-Maintainer: opa334
-Installed-Size: 11424
-Filename: ./debs/com.opa334.trollstorelite_2.1.1-261004_iphoneos-arm64e.deb
-Size: 3679836
-MD5sum: 27b0c1be99321bd4b213406ffd558e6f
-SHA1: 233d0c080dedaafd2edd27ad0113dd551967df34
-SHA256: d70fe65e9e9448f7bea6050ba96b4bae5b59c18c878f55b602f0c4ac76d7a220
-Section: Applications
-Description: A modified TrollStore by iosdump for jailbroken iOS
-Author: opa334&iosdump
-Name: TrollStore Lite (RootHide)
-
-Package: com.opa334.trollstorelite
-Version: 2.1.1-261004
 Architecture: iphoneos-arm64
 Maintainer: opa334
 Installed-Size: 11424
@@ -4728,6 +4821,21 @@ Section: Applications
 Description: A modified TrollStore by iosdump for jailbroken iOS
 Author: opa334&iosdump
 Name: TrollStore Lite
+
+Package: com.opa334.trollstorelite
+Version: 2.1.1-261004
+Architecture: iphoneos-arm64e
+Maintainer: opa334
+Installed-Size: 11424
+Filename: ./debs/com.opa334.trollstorelite_2.1.1-261004_iphoneos-arm64e.deb
+Size: 3679836
+MD5sum: 27b0c1be99321bd4b213406ffd558e6f
+SHA1: 233d0c080dedaafd2edd27ad0113dd551967df34
+SHA256: d70fe65e9e9448f7bea6050ba96b4bae5b59c18c878f55b602f0c4ac76d7a220
+Section: Applications
+Description: A modified TrollStore by iosdump for jailbroken iOS
+Author: opa334&iosdump
+Name: TrollStore Lite (RootHide)
 
 Package: com.roothide.manager
 Version: 1.3.9
@@ -4767,24 +4875,6 @@ Support: https://github.com/roothide/RootHideManagerApp
 
 Package: com.sini921.zoomanimation
 Version: 0.0.1-13
-Architecture: iphoneos-arm64
-Maintainer: SINI
-Installed-Size: 472
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.sini921.zoomanimation_0.0.1-13_iphoneos-arm64.deb
-Size: 59272
-MD5sum: 1ad66a86651d725b5ef70165af03e49f
-SHA1: 69522aee0fcf15189ec174027b94dd5b051e2a40
-SHA256: 20ca192ecdd0e3983332e0735dfdc14fcbb86488b9a92a0f033b5495d92b8dfc
-Section: 越狱插件
-Description: 桌面动画，可选动画样式，调节动画幅度。
-Author: SINI
-Icon: https://sini921.github.io/repo/sileodepiction/icon/zoomanimation.png
-Name: ZoomAnimation(rootless)
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.json
-
-Package: com.sini921.zoomanimation
-Version: 0.0.1-13
 Architecture: iphoneos-arm64e
 Maintainer: SINI
 Installed-Size: 472
@@ -4799,6 +4889,24 @@ Description: 桌面动画，可选动画样式，调节动画幅度。
 Author: SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/zoomanimation.png
 Name: ZoomAnimation(roothide)
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.json
+
+Package: com.sini921.zoomanimation
+Version: 0.0.1-13
+Architecture: iphoneos-arm64
+Maintainer: SINI
+Installed-Size: 472
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.sini921.zoomanimation_0.0.1-13_iphoneos-arm64.deb
+Size: 59272
+MD5sum: 1ad66a86651d725b5ef70165af03e49f
+SHA1: 69522aee0fcf15189ec174027b94dd5b051e2a40
+SHA256: 20ca192ecdd0e3983332e0735dfdc14fcbb86488b9a92a0f033b5495d92b8dfc
+Section: 越狱插件
+Description: 桌面动画，可选动画样式，调节动画幅度。
+Author: SINI
+Icon: https://sini921.github.io/repo/sileodepiction/icon/zoomanimation.png
+Name: ZoomAnimation(rootless)
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/zoomanimation/js.json
 
 Package: com.tigisoftware.filza64bit
@@ -5118,25 +5226,6 @@ Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.merrychrist
 
 Package: com.tsangbaby.pp
 Version: 1.1.7
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Installed-Size: 556
-Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
-Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
-Filename: ./debs/com.tsangbaby.pp_1.1.7_iphoneos-arm64.deb
-Size: 107114
-MD5sum: 5e8a8315d19aecdb1cf3f820cd1a1c5a
-SHA1: 1659b76298202a6393df2d87bf9a0c07ab0f3da4
-SHA256: 584022296715a0fcd38e8cfb38202e9557c4a2b03ecc5a97a16561598dc64796
-Section: Tweaks
-Description: Beautiful battery but pp.
-Author: Tsangbaby
-Icon: https://tsangbaby.github.io/Icon/PP.png
-Name: PP Battery
-Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
-
-Package: com.tsangbaby.pp
-Version: 1.1.7
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
 Installed-Size: 556
@@ -5147,6 +5236,25 @@ Size: 105512
 MD5sum: f9a13eacf0b714a3ba76b5263ee5f6b7
 SHA1: fb5a1d4d5d2e13d9933746c4372daa68d7ee2d9d
 SHA256: cceae7fde9cb8a1eea963f09eda012dd73b2f9c11f7aa3217df2b7c3ce4b236c
+Section: Tweaks
+Description: Beautiful battery but pp.
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/PP.png
+Name: PP Battery
+Sileodepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pp/depiction.json
+
+Package: com.tsangbaby.pp
+Version: 1.1.7
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 556
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Conflicts: dev.traurige.batterybuddy, love.litten.batterybuddy
+Filename: ./debs/com.tsangbaby.pp_1.1.7_iphoneos-arm64.deb
+Size: 107114
+MD5sum: 5e8a8315d19aecdb1cf3f820cd1a1c5a
+SHA1: 1659b76298202a6393df2d87bf9a0c07ab0f3da4
+SHA256: 584022296715a0fcd38e8cfb38202e9557c4a2b03ecc5a97a16561598dc64796
 Section: Tweaks
 Description: Beautiful battery but pp.
 Author: Tsangbaby
@@ -5189,6 +5297,22 @@ Name: ReynardDefault
 
 Package: com.tsangbaby.stayput
 Version: 0.2.1
+Architecture: iphoneos-arm64
+Maintainer: Tsangbaby
+Installed-Size: 428
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.tsangbaby.stayput_0.2.1_iphoneos-arm64.deb
+Size: 35544
+MD5sum: f17b23aa368c1c9b53435036aa106c76
+SHA1: 5246def52fe1f2e5399280580dd89c65ed927dde
+SHA256: 20f3ddb59474c71cf20e0211f03eddcf40da798f1e296a7febb939e5fb977035
+Section: Tweaks
+Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
+Author: Tsangbaby
+Name: StayPut
+
+Package: com.tsangbaby.stayput
+Version: 0.2.1
 Architecture: iphoneos-arm64e
 Maintainer: Tsangbaby
 Installed-Size: 428
@@ -5199,22 +5323,6 @@ Size: 35412
 MD5sum: 8571be7da65eceb84881ca425e6f48a8
 SHA1: 81e52526c1bb7bdd2b3ff09081ddaedc59515e4a
 SHA256: 34a74b7995022b1ef490e3db362dd11b9a2702027675902210792ddb832451fa
-Section: Tweaks
-Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
-Author: Tsangbaby
-Name: StayPut
-
-Package: com.tsangbaby.stayput
-Version: 0.2.1
-Architecture: iphoneos-arm64
-Maintainer: Tsangbaby
-Installed-Size: 428
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.tsangbaby.stayput_0.2.1_iphoneos-arm64.deb
-Size: 35544
-MD5sum: f17b23aa368c1c9b53435036aa106c76
-SHA1: 5246def52fe1f2e5399280580dd89c65ed927dde
-SHA256: 20f3ddb59474c71cf20e0211f03eddcf40da798f1e296a7febb939e5fb977035
 Section: Tweaks
 Description: The simplest, most convenient App Store update blocker out there — it beats every other one, and there are no settings to configure. Manage everything right inside the App Store (Account page → 屏蔽更新, or long-press the App Store icon). Blocked apps never show in Updates, are not counted in the badge, and are never auto-updated.
 Author: Tsangbaby
@@ -5315,25 +5423,6 @@ Name: iOS MCP
 
 Package: cz.kolbi.appenumguard
 Version: 1.2
-Architecture: iphoneos-arm64
-Maintainer: Kolbicz
-Installed-Size: 168
-Depends: firmware (>= 15.0), firmware (<< 18.5)
-Conflicts: kolbi.cz.appenumguard, com.christoph.appenumerationfix
-Replaces: kolbi.cz.appenumguard, com.christoph.appenumerationfix
-Provides: kolbi.cz.appenumguard, com.christoph.appenumerationfix
-Filename: ./debs/cz.kolbi.appenumguard_1.2_iphoneos-arm64.deb
-Size: 4262
-MD5sum: b175e1b0e0c7a280685e75be68a6c34d
-SHA1: dcf52cddd537b429da6ec20e88361093c74e9a13
-SHA256: f416d9b7db95c566312f65d590a9a919124dd195d6fe8d2118287b11a76f34da
-Section: Tweaks
-Description: SpringBoard-side mitigation for CVE-2025-31207 on rootless and rootHide jailbreaks.
-Author: Kolbicz
-Name: AppEnumGuard
-
-Package: cz.kolbi.appenumguard
-Version: 1.2
 Architecture: iphoneos-arm64e
 Maintainer: Kolbicz
 Installed-Size: 72
@@ -5346,6 +5435,25 @@ Size: 3454
 MD5sum: d4c47d024f6d15e94a7f2a3391ef35bb
 SHA1: eade2a1f5439ca34b59b54eaf32c48c81b6e3ef5
 SHA256: 677d5c336a3d5ffab42c475677af85b53531133745d1e4345586aa9fef0c17e8
+Section: Tweaks
+Description: SpringBoard-side mitigation for CVE-2025-31207 on rootless and rootHide jailbreaks.
+Author: Kolbicz
+Name: AppEnumGuard
+
+Package: cz.kolbi.appenumguard
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: Kolbicz
+Installed-Size: 168
+Depends: firmware (>= 15.0), firmware (<< 18.5)
+Conflicts: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Replaces: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Provides: kolbi.cz.appenumguard, com.christoph.appenumerationfix
+Filename: ./debs/cz.kolbi.appenumguard_1.2_iphoneos-arm64.deb
+Size: 4262
+MD5sum: b175e1b0e0c7a280685e75be68a6c34d
+SHA1: dcf52cddd537b429da6ec20e88361093c74e9a13
+SHA256: f416d9b7db95c566312f65d590a9a919124dd195d6fe8d2118287b11a76f34da
 Section: Tweaks
 Description: SpringBoard-side mitigation for CVE-2025-31207 on rootless and rootHide jailbreaks.
 Author: Kolbicz
@@ -5364,28 +5472,6 @@ Size: 9913496
 MD5sum: b5703e92e00a3f55bbeb188f82974f85
 SHA1: 9b6e9a22fc82d87777c8039c97982e79ca790104
 SHA256: a2390f23c4713cbd62238b337966de29dc70cc24e8853cb60b60c7fd1ee89ac8
-Section: Tweaks
-Description: Run App Store apps that need a newer iOS, up to iOS 27.
- Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
- then adapts it on the phone so it opens. This takes a moment after each
- install or update, and opening the app before that says so. Not every app
- works.
-Author: px86
-Name: Encore Lite
-
-Package: dev.px86.encore-lite
-Version: 0.6.5
-Architecture: iphoneos-arm64
-Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Installed-Size: 76293
-Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Conflicts: dev.px86.encore-lite17
-Replaces: dev.px86.encore-lite17
-Filename: ./debs/dev.px86.encore-lite_0.6.5_iphoneos-arm64.deb
-Size: 9904452
-MD5sum: 484109a2447fef0faef64e418ac7cf30
-SHA1: 27bb2b01ee6cfaa4f9719a5e86657e80ab687946
-SHA256: a4a3f9f18be49f53db31d6202fee887821b85d0be4febfe09fffdc48b48b355c
 Section: Tweaks
 Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
@@ -5418,18 +5504,18 @@ Author: px86
 Name: Encore Lite
 
 Package: dev.px86.encore-lite
-Version: 0.6.6
-Architecture: iphoneos-arm
+Version: 0.6.5
+Architecture: iphoneos-arm64
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Installed-Size: 49862
+Installed-Size: 76293
 Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
 Conflicts: dev.px86.encore-lite17
 Replaces: dev.px86.encore-lite17
-Filename: ./debs/dev.px86.encore-lite_0.6.6_iphoneos-arm.deb
-Size: 8004696
-MD5sum: ddbfb5c4a503e7b942ddb7295055f8b6
-SHA1: e7f1dd0ff0691c9f3baec5f9b399b744f29d77a5
-SHA256: aa4c9fb004906517028fab86cb0fa1cafc99fcf52c9be1e20a6362657d7b661d
+Filename: ./debs/dev.px86.encore-lite_0.6.5_iphoneos-arm64.deb
+Size: 9904452
+MD5sum: 484109a2447fef0faef64e418ac7cf30
+SHA1: 27bb2b01ee6cfaa4f9719a5e86657e80ab687946
+SHA256: a4a3f9f18be49f53db31d6202fee887821b85d0be4febfe09fffdc48b48b355c
 Section: Tweaks
 Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
@@ -5474,6 +5560,160 @@ Size: 10168760
 MD5sum: 920c3f55430136561a6d1d8a44206e37
 SHA1: 1767b9e27f9cbcd787136ff3a1df6b755f1541a8
 SHA256: 335253e2ddfc013a51a037dfacca04f559ab0584a19e3cf3119376e0bd9a139a
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.6
+Architecture: iphoneos-arm
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 49862
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.6_iphoneos-arm.deb
+Size: 8004696
+MD5sum: ddbfb5c4a503e7b942ddb7295055f8b6
+SHA1: e7f1dd0ff0691c9f3baec5f9b399b744f29d77a5
+SHA256: aa4c9fb004906517028fab86cb0fa1cafc99fcf52c9be1e20a6362657d7b661d
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.8
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78877
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.8_iphoneos-arm64e.deb
+Size: 10230492
+MD5sum: 5e6115a874219de2cd1809ee655ad142
+SHA1: 7270a49023488509aff6006b7d0a698f649a7de3
+SHA256: 3b8c4c3923bfe1de797d68c60da1ead17639b8bc90435ee3608b3b31d10b377c
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.8
+Architecture: iphoneos-arm
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 50123
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.8_iphoneos-arm.deb
+Size: 8053912
+MD5sum: 654be3317d22dbd21d31175f991f2949
+SHA1: 4f4f66ba4e100b7058429afa2495d964f8c53c10
+SHA256: 0bc80b4fd8d67e8c71b2b4e727da3f2124d85e913a0c5050148c9e0ba9b0f4e9
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.8
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 78876
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.8_iphoneos-arm64.deb
+Size: 10229848
+MD5sum: f7b456b83110dd7b9bcbbf356e9982be
+SHA1: 7cddcdd30db82abdaa5e26c7cae3fbb5d789f635
+SHA256: 74afa40d26cca83a2ee459f7f8e73c680d324872d18d5c296486220fc9dd1ac0
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.9
+Architecture: iphoneos-arm64e
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 84575
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.9_iphoneos-arm64e.deb
+Size: 10600376
+MD5sum: a2a502bc85ad24fbd36ebbfb889c729a
+SHA1: d29997a1736c809176b780f2c830e170a33da52a
+SHA256: 755f9ebaa64c1f13ceb139191c9fe5555f929d1155038722307a9c3f42f5c939
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.9
+Architecture: iphoneos-arm64
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 84574
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.9_iphoneos-arm64.deb
+Size: 10605908
+MD5sum: 8e5f1c671e86e6066ce4387fbfded868
+SHA1: 3937f117aceeb7b2d7d37cb2b88199bfeb3a992b
+SHA256: c0743c684e878d98e58ea0a0ce28cab95ea25846aa0ae942a0e8730f275c55f9
+Section: Tweaks
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Author: px86
+Name: Encore Lite
+
+Package: dev.px86.encore-lite
+Version: 0.6.9
+Architecture: iphoneos-arm
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 51678
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: ./debs/dev.px86.encore-lite_0.6.9_iphoneos-arm.deb
+Size: 8232852
+MD5sum: cd427b6ba4e551f16d6f00a8072819c6
+SHA1: 9a5f665869831c9cd949a10adcaf490e2e609957
+SHA256: 318df3ec8cb46d00800768153181832d1fc8d1f78b087bb724e6cdfbea890405
 Section: Tweaks
 Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
@@ -5808,15 +6048,15 @@ Name: Frida
 
 Package: re.frida.server
 Version: 17.25.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm
 Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
-Installed-Size: 78466
+Installed-Size: 78476
 Conflicts: re.frida.server64
-Filename: ./debs/re.frida.server_17.25.1_iphoneos-arm64e.deb
-Size: 23526852
-MD5sum: 0384d04d2ad3074f966759e50eb47fe7
-SHA1: db7280dbe1c26cca6daa3fd358bbb2bef82973d8
-SHA256: fe9f71535a7e99d28c2e62dc4cb8fa966ffbb84246fcece7ec9ebac5fd815027
+Filename: ./debs/re.frida.server_17.25.1_iphoneos-arm.deb
+Size: 23543156
+MD5sum: e7042c6d546d4b2d6f2e269a05056da1
+SHA1: 7624f860c8691411925bae4d0b5d5ee1b56976ee
+SHA256: d8822d2ac7cff0cbb95a1e6b29e7fd9c204f0503c9c2e3f35853b5134d58a980
 Section: Development
 Priority: optional
 Homepage: https://frida.re/
@@ -5844,15 +6084,15 @@ Name: Frida
 
 Package: re.frida.server
 Version: 17.25.1
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64e
 Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
-Installed-Size: 78476
+Installed-Size: 78466
 Conflicts: re.frida.server64
-Filename: ./debs/re.frida.server_17.25.1_iphoneos-arm.deb
-Size: 23543156
-MD5sum: e7042c6d546d4b2d6f2e269a05056da1
-SHA1: 7624f860c8691411925bae4d0b5d5ee1b56976ee
-SHA256: d8822d2ac7cff0cbb95a1e6b29e7fd9c204f0503c9c2e3f35853b5134d58a980
+Filename: ./debs/re.frida.server_17.25.1_iphoneos-arm64e.deb
+Size: 23526852
+MD5sum: 0384d04d2ad3074f966759e50eb47fe7
+SHA1: db7280dbe1c26cca6daa3fd358bbb2bef82973d8
+SHA256: fe9f71535a7e99d28c2e62dc4cb8fa966ffbb84246fcece7ec9ebac5fd815027
 Section: Development
 Priority: optional
 Homepage: https://frida.re/
@@ -5862,15 +6102,15 @@ Name: Frida
 
 Package: re.frida.server
 Version: 17.32.1
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
-Installed-Size: 80264
+Installed-Size: 80272
 Conflicts: re.frida.server64
-Filename: ./debs/re.frida.server_17.32.1_iphoneos-arm64e.deb
-Size: 24143144
-MD5sum: 54006592f2a7a330819f43510c15d33b
-SHA1: ebdcb1e0b6f3900924c097e8b5a25c8264b2929e
-SHA256: 29ab99fdbcb4bf0e2e450217f8f9a5d55fa0d1f42408c916e7a3e7270c00d459
+Filename: ./debs/re.frida.server_17.32.1_iphoneos-arm64.deb
+Size: 24141932
+MD5sum: 58b74e7102293e75a4ee46fb010b5673
+SHA1: 95b1e8120911adf0dda9db7b97de2a4d0297c24d
+SHA256: fbc57c2af9a1b452cc8207c0a7da9e22a7a1f07a69a980ed6e4e8375f3ee3015
 Section: Development
 Priority: optional
 Homepage: https://frida.re/
@@ -5898,15 +6138,15 @@ Name: Frida
 
 Package: re.frida.server
 Version: 17.32.1
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
-Installed-Size: 80272
+Installed-Size: 80264
 Conflicts: re.frida.server64
-Filename: ./debs/re.frida.server_17.32.1_iphoneos-arm64.deb
-Size: 24141932
-MD5sum: 58b74e7102293e75a4ee46fb010b5673
-SHA1: 95b1e8120911adf0dda9db7b97de2a4d0297c24d
-SHA256: fbc57c2af9a1b452cc8207c0a7da9e22a7a1f07a69a980ed6e4e8375f3ee3015
+Filename: ./debs/re.frida.server_17.32.1_iphoneos-arm64e.deb
+Size: 24143144
+MD5sum: 54006592f2a7a330819f43510c15d33b
+SHA1: ebdcb1e0b6f3900924c097e8b5a25c8264b2929e
+SHA256: 29ab99fdbcb4bf0e2e450217f8f9a5d55fa0d1f42408c916e7a3e7270c00d459
 Section: Development
 Priority: optional
 Homepage: https://frida.re/
@@ -5973,28 +6213,6 @@ Name: CocoaTop
 
 Package: ws.hbang.newterm3
 Version: 3.0~beta1
-Architecture: iphoneos-arm64
-Maintainer: HASHBANG Productions <support@hbang.ws>
-Installed-Size: 14899
-Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
-Conflicts: ws.hbang.newterm, ws.hbang.newterm2
-Replaces: ws.hbang.newterm, ws.hbang.newterm2
-Filename: ./debs/ws.hbang.newterm3_3.0~beta1_iphoneos-arm64.deb
-Size: 3836904
-MD5sum: fed66db963cb17131b239dc6deb7058c
-SHA1: 4c9327fb9cd3ccdade8247bab90bcf12338b6be2
-SHA256: cbd965fbdc25634e4e447ba4609598a67a0f354a63fce2dbf9e0dce99042b055
-Section: Terminal Support
-Description: Powerful terminal app for iOS
-Tag: compatible_min::ios14.0
-Author: HASHBANG Productions <support@hbang.ws>
-Depiction: https://chariz.com/get/newterm-beta
-Icon: https://img.chariz.cloud/icon/newterm-beta/icon@3x.png
-Name: NewTerm 3 Beta
-Support: https://hashbang.productions/support/
-
-Package: ws.hbang.newterm3
-Version: 3.0~beta1
 Architecture: iphoneos-arm
 Maintainer: HASHBANG Productions <support@hbang.ws>
 Installed-Size: 14891
@@ -6006,6 +6224,28 @@ Size: 3833846
 MD5sum: adc326ee5d441247dc761046930f4c82
 SHA1: df6f8413fb57223021ba387e10f65b72cd842257
 SHA256: ca11f5cce4b152d5917d6db1b23ad3ba52bf8f91ec300738e0860415c9809f1b
+Section: Terminal Support
+Description: Powerful terminal app for iOS
+Tag: compatible_min::ios14.0
+Author: HASHBANG Productions <support@hbang.ws>
+Depiction: https://chariz.com/get/newterm-beta
+Icon: https://img.chariz.cloud/icon/newterm-beta/icon@3x.png
+Name: NewTerm 3 Beta
+Support: https://hashbang.productions/support/
+
+Package: ws.hbang.newterm3
+Version: 3.0~beta1
+Architecture: iphoneos-arm64
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Installed-Size: 14899
+Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
+Conflicts: ws.hbang.newterm, ws.hbang.newterm2
+Replaces: ws.hbang.newterm, ws.hbang.newterm2
+Filename: ./debs/ws.hbang.newterm3_3.0~beta1_iphoneos-arm64.deb
+Size: 3836904
+MD5sum: fed66db963cb17131b239dc6deb7058c
+SHA1: 4c9327fb9cd3ccdade8247bab90bcf12338b6be2
+SHA256: cbd965fbdc25634e4e447ba4609598a67a0f354a63fce2dbf9e0dce99042b055
 Section: Terminal Support
 Description: Powerful terminal app for iOS
 Tag: compatible_min::ios14.0
